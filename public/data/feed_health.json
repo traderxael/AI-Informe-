@@ -1,9 +1,9 @@
 {
- "generado": "2026-11-27T20:47:32",
+ "generado": "2026-11-28T19:40:36",
  "total_feeds": 33,
- "ok": 33,
- "vacios": 0,
- "rotos": 0,
+ "ok": 30,
+ "vacios": 2,
+ "rotos": 1,
  "feeds": [
   {
    "nombre": "OpenAI",
@@ -92,9 +92,9 @@
   {
    "nombre": "Ars Technica AI",
    "url": "https://arstechnica.com/ai/feed/",
-   "items": 20,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "error",
+   "detalle": "sin respuesta"
   },
   {
    "nombre": "Synced",
@@ -120,16 +120,16 @@
   {
    "nombre": "arXiv cs.AI",
    "url": "https://rss.arxiv.org/rss/cs.AI",
-   "items": 398,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "vacio",
+   "detalle": "0 items (892 B): b'<?xml version=\\'1.0\\' encoding=\\'UTF-8\\'?>\\n<rss xmlns:arxiv=\"htt'"
   },
   {
    "nombre": "arXiv cs.CL",
    "url": "https://rss.arxiv.org/rss/cs.CL",
-   "items": 177,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "vacio",
+   "detalle": "0 items (892 B): b'<?xml version=\\'1.0\\' encoding=\\'UTF-8\\'?>\\n<rss xmlns:arxiv=\"htt'"
   },
   {
    "nombre": "The Verge",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-11-27T20:47:30"
+  "actualizado": "2026-11-28T19:40:09"
  }
 }
