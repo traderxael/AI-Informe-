@@ -1,24 +1,126 @@
 {
-  "generated_at": "2026-11-28T19:39:07.713843+00:00",
+  "generated_at": "2026-11-29T20:02:20.589784+00:00",
   "count": 20,
   "sources": [
-    "Cointelegraph",
+    "DeepMind",
     "Google AI",
-    "Google News — IA Alemania",
     "Google News — IA Francia",
     "Google News — IA LATAM",
     "Google News — IA Rusia",
     "Google News — IA global",
     "Hugging Face",
     "MarkTechPost",
+    "OpenAI",
     "QbitAI",
     "TechCrunch AI"
   ],
   "signals": [
     {
+      "id": "e3a42d7932eb",
+      "title": "«El problema fundamental es el modelo económico»: OpenAI, líder caído en la carrera por la IA, ¿podrá recuperar el control?",
+      "summary": "El principal obstáculo de OpenAI es su modelo de negocio; la empresa, antes líder en IA, busca recuperar su posición.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEhkbXE3SjV6VklXOU5KOGUyU2N0dU56dDdPNHBSN1VJM3dGNWpZejM3WkJUWDl1ODV5a0lpTWhDTERwYzdCak13cFFyUFl0OG9hSml2RUlXTTdjbjQzSVJWR0wyUUljeUotZmdDenc2T2hBckxTM2J5RGo0YVZmSXcxZFd0TXhEQnNad1A1Z3RIYXZfOTc3NmlOMXROTzVEb1NibWE0TDgxNHhYYWRsZ3h2aWQ5OHZmR0U5dGRfTEdEeEhxczdYbzB3UjA1Sm5Ic3Z0MHNEdjVLN1NjNmtsTHlxYlFBSmRrLWI5MDVpUmdoalMyWXlRU1BVWQ?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Figaro",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-11-29T16:53:47+00:00",
+      "title_orig": "« Le problème fondamental est le modèle économique » : leader déchu dans la course à l’IA, OpenAI peut-il reprendre la main ?",
+      "summary_orig": ""
+    },
+    {
+      "id": "77df11028c3e",
+      "title": "En Tayikistán, ChatGPT es más conocido que el propio término «inteligencia artificial». Y uno de cada cuatro adultos utiliza los servicios de IA — Asiais.ru",
+      "summary": "En Tayikistán, ChatGPT supera al término «inteligencia artificial» en reconocimiento y usa uno de cada cuatro adultos servicios de IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5b0JfbFE1bUpsY3hCejZYbTROblRyN240UmJSajkydUNrZjJKdUpLTEFNX1FHaVRYY3NhNWpwQW5DZ1dfdXRraHh3Q0hQZw?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "Asiais.ru",
+      "region": "west",
+      "country": "russia",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-11-29T13:34:05+00:00",
+      "title_orig": "ChatGPT в Таджикистане знают больше, чем сам термин «искусственный интеллект». А ИИ-сервисами пользуется каждый четвертый взрослый житель — Asiais.ru",
+      "summary_orig": ""
+    },
+    {
+      "id": "3ebea0fe50ed",
+      "title": "En Tayikistán, ChatGPT es más conocido que el propio término «inteligencia artificial». Y uno de cada cuatro adultos utiliza los servicios de IA.",
+      "summary": "En Tayikistán, ChatGPT supera al término “inteligencia artificial” en reconocimiento y usa un adulto de cada cuatro los servicios de IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkNVLVRvODVjT1owR0oxV3BEbThPQkdsMnVfOWEzYXdvWTBnR0gwNlFTUXpvRk1HRXFhRW1rZGltZFhZNzg3UTZrYk5qYWxDbU1CN0RXbm5hY0pJTzMwMVZpTHpDMUVEanNic25PSkRrakN6SmFVLWtDTzZmZ05tZGVyT3BpRzNNWWNGY2V3VGVxZXVGRFdfelpqZFJIaHJCODZuVGx4OTQ3cjFSQm9WOA?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "Азия-Плюс",
+      "region": "west",
+      "country": "russia",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-11-29T08:00:00+00:00",
+      "title_orig": "ChatGPT в Таджикистане знают больше, чем сам термин «искусственный интеллект». А ИИ-сервисами пользуется каждый четвертый взрослый житель",
+      "summary_orig": ""
+    },
+    {
+      "id": "57613bedcd28",
+      "title": "¡Se acabó la era del anonimato de los revisores! Claude puede averiguar quién es quién con una sola frase.",
+      "summary": "Parece que Claude lo va a arruinar.",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513627.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-11-29T04:20:03+00:00",
+      "title_orig": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "summary_orig": "怕是要被Claude给搅黄了"
+    },
+    {
+      "id": "74f6822caba1",
+      "title": "Hace poco, Anthropic ha negado la «investigación sobre la intoxicación de la IA»: Bueno... Claude a veces comete errores.",
+      "summary": "Musk: es urgente implementar un mecanismo contra los infiltrados.",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513611.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-11-29T03:30:12+00:00",
+      "title_orig": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "summary_orig": "马斯克：亟需反内鬼机制"
+    },
+    {
+      "id": "82207b12919d",
+      "title": "Anthropic niega que Claude esté «entrenado para sabotear el trabajo»",
+      "summary": "Anthropic intenta responder a las acusaciones de que su chatbot Claude sabotea ciertos tipos de trabajo.",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-11-28T20:45:00+00:00",
+      "title_orig": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary_orig": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
       "id": "5abb7c783700",
       "title": "La nueva contrademanda de OpenAI acusa a Apple de «presionar ilegalmente a los proveedores»",
-      "summary": "Después de que Apple demandara a OpenAI este verano, la empresa respondió con una contrademanda propia.",
+      "summary": "Tras la demanda de Apple contra OpenAI este verano, OpenAI respondió con una contrademanda propia.",
       "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "sourceLabel": "TechCrunch AI",
       "publisher": "",
@@ -33,26 +135,9 @@
       "summary_orig": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
     },
     {
-      "id": "42bb74a4880b",
-      "title": "Inteligencia artificial: OpenAI contraataca legalmente a Apple",
-      "summary": "OpenAI ha presentado una demanda contra Apple, acusándola de infringir patentes de IA y solicitando una orden judicial para detener la venta de sus dispositivos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTBEeHRPN3czNnktbVV1R1dYeTRvV2lUVV9LUDctNGVVZmZRUjV6RmltTUFBbHZhc0JTMUZHTE9XSjRhNThDQUF1WjYzSjNkYTBrNy1ZVHFBWFNIYUljdUt4dGZCREVHRkhhQ1JQbXUtV29laVNVTGV6YWhETmlWX2xxelc1M3VtN0ZWcUZwSkRmeHRYaEwwbmhxM0V0dDEzMTU3NGhxa2Q0UmUzZzBlaHJaNTYzVjhtQ3JLVHJ6bw?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "RFI",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-11-28T16:36:32+00:00",
-      "title_orig": "Intelligence artificielle: OpenAI contre-attaque en justice face à Apple",
-      "summary_orig": ""
-    },
-    {
       "id": "e8e1df333700",
-      "title": "¡Tibo de Google enseña personalmente cómo abrir Gemini 4 Neon desde dentro! Paso 1: Eliminar todas las reglas antiguas",
-      "summary": "¡Los que se cambiaron a Gemini en los últimos dos días tienen suerte!",
+      "title": "¡Tibo de Google explica personalmente cómo abrir Gemini 4 Neon desde dentro! Paso 1: Eliminar todas las reglas antiguas",
+      "summary": "¡Los que se cambiaron a Gemini en estos dos días tienen suerte!",
       "sourceUrl": "https://www.qbitai.com/2026/11/513555.html",
       "sourceLabel": "QbitAI",
       "publisher": "",
@@ -67,71 +152,20 @@
       "summary_orig": "这两天转投Gemini的有福了！"
     },
     {
-      "id": "e5fe0a224a12",
-      "title": "Los cofundadores de xAI, Zhang Guodong y Dai Zihang, emprenden y crean una máquina del tiempo de Internet en 90 días",
-      "summary": "Esto es solo un calentamiento.",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513507.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "grok"
-      ],
-      "source": "lab",
-      "published": "2026-11-28T12:53:02+00:00",
-      "title_orig": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "summary_orig": "这还只是热身"
-    },
-    {
-      "id": "ae2e90e03a2d",
-      "title": "El matemático nacido en los años 90 que demostró la hipótesis de Riemann con Claude ha recibido amenazas de muerte",
-      "summary": "Para probar la hipótesis de Riemann, lleva más de diez años preparándose.",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513463.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-28T12:25:48+00:00",
-      "title_orig": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "summary_orig": "为了证明黎曼猜想，他已经准备了十几年"
-    },
-    {
-      "id": "30f42de1c504",
-      "title": "OpenAI presenta una contrademanda contra Apple por presunto robo de secretos comerciales",
-      "summary": "OpenAI ha interpuesto una contrademanda contra Apple, acusándola de robar sus secretos comerciales.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
+      "id": "deb2c5364d3f",
+      "title": "Un entusiasta de la IA elimina Linux para instalar un sistema operativo de 24 kB escrito íntegramente en ensamblador que arranca en 74 milisegundos. La configuración «bare metal» de Qwen3 es 28 000 veces más pequeña que el modelo estándar y se ejecuta hasta un 54 % más rápido que llama.cpp.",
+      "summary": "Un aficionado a la IA quitó Linux e instaló un OS de 24 kB en ensamblador que arranca en 74 ms; su configuración bare‑metal de Qwen3 es 28 000× más pequeña y hasta 54 % más rápida que llama.cpp.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNdTRaOWlVMWExNUNmbG5PWFowU0JxZzM0ZGFMOTM0MFgwcjgyczd5clZCc1ZaSTJjVG1kRGNKRGlOSTFLZHVySGlnamNyTnVzNU1NQ25OTlVLalBfWWwxVXJ6VGdEZ1RSTXRqNzVaam1obUdTcUhpQU5tUjVFMEFQdll5dVM1eHBIX25xenB0OC00OTd0VGRPOTdqR3R5bWsxRlNyZnNiV2ZHekpnSlFITHRwOVc0eFJVY0FWRkZBV0J6b05saGhuWVg3SXFVc1dMT19JZFVVZzlPSjdDa0w3MHpfNC1pS21ubE1uZTNIMDFIMUtSUWN2eHA1T0F2MmlRVW1pRUNxRlVpRXh4WmdSOS1seThBaHN2bXZzUkNfbGZkdkJPd3RhTUV3LTc0cS1UdFF0UHY1ZFdOVnZ3X1dWMEl0MTFvTXE4SzhhcVVFUlJRX0VxcVBOaGx4SQ?oc=5",
       "sourceLabel": "Google News — IA global",
-      "publisher": "BBC",
-      "region": "west",
-      "country": "usa",
+      "publisher": "Tom's Hardware",
+      "region": "global",
+      "country": "global",
       "models": [
-        "gpt"
+        "llama"
       ],
       "source": "news",
-      "published": "2026-11-28T11:35:34+00:00",
-      "title_orig": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary_orig": ""
-    },
-    {
-      "id": "85ec511cb441",
-      "title": "En Anthropic han desarrollado una prueba señuelo para agentes de IA llamada Siren.",
-      "summary": "Anthropic creó Siren, una prueba señuelo para evaluar el comportamiento de agentes de IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13eDhOQWRweE9mSERrTHFSSzJLaE03UElfMHZZb0ZMNDNkWDZEV0pvOUdlZjR2Nkp2NVBpNzhJU1IyY0o5THh2RU9CaE04UdIBWEFVX3lxTE9NcG04VXNSUmFPMTRQVGZiZkV0TTZER3BjZy1qMzBFaG1waWlveHhrUEJKVnhHZmttaEM3WWhkX1JfQlhtYVp3MnlRTE41cGY1d2NKa3NaaG8?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Хабр",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-11-28T11:27:19+00:00",
-      "title_orig": "В Anthropic разработали тест‑приманку для ИИ‑агентов Siren",
+      "published": "2026-11-28T12:00:00+00:00",
+      "title_orig": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp",
       "summary_orig": ""
     },
     {
@@ -152,93 +186,9 @@
       "summary_orig": ""
     },
     {
-      "id": "e05f91c804d9",
-      "title": "Los agentes de IA han comenzado a gestionar parte de la capacidad de computación de DeepMind para experimentar con Gemini",
-      "summary": "Los agentes de IA ya están usando parte de la potencia de cálculo de DeepMind para probar el modelo Gemini.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pMVVwLWJZQ1U3c3A5TXFsX3pmTk1qTlc1UjFmQUx1ejZKSEZQQ1MzdWZvM0JrTk5lTE95azI3ZF9UeEZ5ajgtNlV2NFJ3d9IBWEFVX3lxTE9IZGhYQzZTcURvcWdyR3NXMXRXNFBsT3FTM1hVblp5NG5keE1meHNHUWgzOHRVeldxWm12eHAwMWNRbUFDU1kyaW1vbGlLWEVpdzdMWFRQMDc?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Хабр",
-      "region": "west",
-      "country": "uk",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-11-28T09:47:11+00:00",
-      "title_orig": "ИИ‑агенты стали управлять частью вычислительных мощностей DeepMind для экспериментов с Gemini",
-      "summary_orig": ""
-    },
-    {
-      "id": "1d17e03a65e6",
-      "title": "¡Maldito ladrón! Kapasi usó a Claude para crear la «versión estadounidense de Civilization», y los internautas la convirtieron directamente en una carrera de relevos mundial.",
-      "summary": "¿Podría esta herramienta de interacción instantánea basada en grandes modelos convertirse en un servicio de pago por conocimiento?",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513428.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-28T05:54:46+00:00",
-      "title_orig": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "summary_orig": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
-    },
-    {
-      "id": "402d4c8cc790",
-      "title": "Künstliche Intelligenz: OpenAI reicht im KI-Wettkampf Gegenklage gegen Apple ein",
-      "summary": "Inteligencia artificial: OpenAI presenta una contrademanda contra Apple en la disputa de IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXZmaldKUlBidzNpOWNDTVVpOVlpbzhUS20zUzU2MVlsX1NYeXYyZXV2cnNUdU02b1RYQnU3YW5SZWhmT3pVZ3Uzd2pIVmVnc09UVF9laDQ5OFlRNnEyMXlxcHA5Sl8xUGVVYTg4eldqWXhKRURWNDlPYU5LSkNRbHFxREZhR0lvQ2dFTGRIcHFDNW45UTBhTkthNWlGaWFCNmRIYkJuaFRSN1FOc0NDSnZ5NA?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "DIE ZEIT",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-11-28T03:28:00+00:00",
-      "summary_orig": ""
-    },
-    {
-      "id": "45f89489e9ae",
-      "title": "Google DeepMind baraja cuatro escenarios para que surja una inteligencia superior a la humana",
-      "summary": "Google DeepMind contempla cuatro posibles caminos para que aparezca una inteligencia superior a la humana.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZ0lray1iUGJ3Y2FmcDhaWWFjVFdTY1lfOTExSEFMQTlhRE0xcE01OUFtdjJMTXJ1Y0h5WkxIYzdDWnAxY3JlV1RrVnl6ZndfUEN2bzN1eFl6UnhDMFBubzBZM2hTNGlmUzRoNUY1NTZzdkNDRjd0MTVVWGtWNXVvODlBTmVLQzdCdlhQRV9OTnVCSUNpQTZoeldYX19Valg5QTE5LXdzZWVTNEtmQnBiNWZqLW9sN3d2ZFhWXzkzVzlMc0g1c2k0ZzZOcHV5WDBRM251RFdBS3I0QjcxRk9VcGhkSldaU0FvLW9YTHpOdHBXNjJENVRDRnhvSzVIbElVcGF6MDVn?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Futura, le média qui explore le monde",
-      "region": "west",
-      "country": "uk",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-11-27T19:03:00+00:00",
-      "title_orig": "Google DeepMind envisage quatre scénarios pour faire émerger une intelligence supérieure à celle des humains",
-      "summary_orig": ""
-    },
-    {
-      "id": "822c3fdc84cf",
-      "title": "El precio del bitcóin cae por debajo de los 59 000 $ mientras Anthropic se suma al repunte de las acciones tecnológicas",
-      "summary": "La volatilidad de Bitcoin volvió en la apertura de Wall Street, con BTC/USD cayendo a $58 700 mientras acciones y oro subían.",
-      "sourceUrl": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sourceLabel": "Cointelegraph",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-27T17:25:57+00:00",
-      "title_orig": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "summary_orig": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher."
-    },
-    {
       "id": "aa54bd3bfedd",
-      "title": "Tencent publica el código abierto de DFly2: decodificación especulativa que reutiliza la caché KV dispersa del objetivo",
-      "summary": "Tencent lanzó DFly2, un decodificador especulativo para LLMs de atención dispersa que reutiliza la caché KV del modelo objetivo, sin memoria extra y aumenta el rendimiento hasta un 81 %.",
+      "title": "Tencent publica el código fuente de DFly2: decodificación especulativa que reutiliza la caché KV dispersa del objetivo",
+      "summary": "Tencent lanzó DFly2, un decodificador especulativo de código abierto para LLMs de atención dispersa que reutiliza la caché KV del objetivo, sin memoria extra y aumenta el rendimiento a 64 K en un 81 %.",
       "sourceUrl": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -289,7 +239,7 @@
     {
       "id": "00d3c793baf9",
       "title": "Dario Amodei, de Anthropic, califica de «absurdas» las acusaciones de ceder el control humano a la IA",
-      "summary": "El CEO de Anthropic, Dario Amodei, rechaza que prefiera ceder la agencia humana a la IA, pese a que las principales empresas del sector automatizan cada vez más su investigación y desarrollo de modelos.",
+      "summary": "El CEO de Anthropic, Dario Amodei, rechaza las acusaciones de que promueve ceder la agencia humana a la IA, pese a que las principales empresas del sector automatizan cada vez más su investigación y desarrollo de modelos.",
       "sourceUrl": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
       "sourceLabel": "TechCrunch AI",
       "publisher": "",
@@ -305,8 +255,8 @@
     },
     {
       "id": "a20caa5f2b42",
-      "title": "Los investigadores de ByteDance publican el código abierto de Laminar, un marco de posentrenamiento de aprendizaje por refuerzo (RL) asíncrono",
-      "summary": "Laminar, un marco abierto de aprendizaje por refuerzo asíncrono de HKU y ByteDance, separa rollout, entrenamiento y sincronización de pesos, elevando Qwen3‑Coder‑30B‑A3B al 52,2 % en SWE‑bench Verified.",
+      "title": "Los investigadores de ByteDance publican el código fuente de Laminar, un marco de posentrenamiento de aprendizaje por refuerzo (RL) asíncrono",
+      "summary": "Laminar, un marco de código abierto para entrenamiento posterior de RL asíncrono desarrollado por HKU y ByteDance, separa rollout, entrenamiento y sincronización de pesos, elevando Qwen3‑Coder‑30B‑A3B al 52,2 % en SWE‑bench Verified.",
       "sourceUrl": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -340,7 +290,7 @@
     {
       "id": "b013f0fbfb8e",
       "title": "OpenAI y Cisco presentan Shirudo: un entorno de ejecución Linux de código abierto que permite a los agentes defender los sistemas sin tiempo de inactividad",
-      "summary": "OpenAI y Cisco lanzan Shirudo, un runtime eBPF de código abierto para Linux que permite a agentes de IA crear “escudos” que bloquean vulnerabilidades sin detener el sistema.",
+      "summary": "OpenAI y Cisco lanzan Shirudo, un runtime eBPF de código abierto para Linux que permite a agentes de IA crear escudos firmados que bloquean vulnerabilidades sin interrumpir el sistema.",
       "sourceUrl": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -353,6 +303,57 @@
       "published": "2026-11-24T14:16:53+00:00",
       "title_orig": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
       "summary_orig": "OpenAI and Cisco released Shirudo, a pre-release, BSD-licensed eBPF runtime for Linux. AI agents write signed \"shields\" that block exploit paths on running systems while teams test and roll out real patches. The post OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime appeared first on MarkTechPost ."
+    },
+    {
+      "id": "dd94f7af62fb",
+      "title": "Del espectro a la estructura: identificación de moléculas con conocimientos de espectrometría de masas para Google Antigravity",
+      "summary": "Mass Spec Skills permite a científicos usar Google Antigravity para interpretar espectros de masas en tándem.",
+      "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-11-24T13:07:53+00:00",
+      "title_orig": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "summary_orig": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+    },
+    {
+      "id": "3c6728c1bfd1",
+      "title": "Los modelos GPT-6 demuestran capacidades intrínsecas de diseño de proteínas",
+      "summary": "Los modelos GPT‑6 diseñan estructuras y secuencias de proteínas mediante razonamiento y código, y pruebas de laboratorio mostraron unión en cinco objetivos.",
+      "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-11-24T13:00:00+00:00",
+      "title_orig": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "summary_orig": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+      "id": "f3aa9260f109",
+      "title": "Búsqueda de planetas lejanos con Astra",
+      "summary": "Dos aficionados usaron Codex y Astra para descubrir posibles exoplanetas en datos públicos de los telescopios Kepler y TESS de la NASA.",
+      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-11-24T11:00:00+00:00",
+      "title_orig": "Searching for distant planets with Astra",
+      "summary_orig": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
     }
   ]
 }

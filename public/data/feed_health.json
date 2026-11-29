@@ -1,9 +1,9 @@
 {
- "generado": "2026-11-28T19:40:36",
+ "generado": "2026-11-29T20:03:23",
  "total_feeds": 33,
- "ok": 30,
+ "ok": 31,
  "vacios": 2,
- "rotos": 1,
+ "rotos": 0,
  "feeds": [
   {
    "nombre": "OpenAI",
@@ -92,9 +92,9 @@
   {
    "nombre": "Ars Technica AI",
    "url": "https://arstechnica.com/ai/feed/",
-   "items": 0,
-   "estado": "error",
-   "detalle": "sin respuesta"
+   "items": 20,
+   "estado": "ok",
+   "detalle": ""
   },
   {
    "nombre": "Synced",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-11-28T19:40:09"
+  "actualizado": "2026-11-29T20:03:21"
  }
 }
