@@ -1,0 +1,1545 @@
+{
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T10:14:27.245993+00:00",
+  "api": "https://api.fxtwitter.com",
+  "trends_x": [
+    "Southern California",
+    "John Wayne",
+    "USAID",
+    "Warren Buffett",
+    "Schumer",
+    "#GivingTuesday"
+  ],
+  "total_viral": 90,
+  "resumen_por_tema": {
+    "seguridad": 3,
+    "mercado": 34,
+    "otros": 20,
+    "producto": 5,
+    "lanzamiento": 12,
+    "investigacion": 6,
+    "china": 3,
+    "politica": 7
+  },
+  "resumen_por_etiqueta": {
+    "ia": 34,
+    "trading": 30,
+    "tech": 19,
+    "china-ai": 6,
+    "bioseguridad": 1
+  },
+  "viral": [
+    {
+      "id": "2127538548119339339",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cr",
+      "views": 10014116,
+      "likes": 44178,
+      "reposts": 7055,
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 23:01:32 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2125627317263466739",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We recently migrated our Messages API from Python to Rust.\n\nOn our engineering blog, we share how we used the existing service to verify the new one, with teams of Claude agents tracking down and fixing differences between the two versions.\n\nhttps://www.anthropic.com/research/mig",
+      "views": 5518579,
+      "likes": 15802,
+      "reposts": 1295,
+      "url": "https://x.com/AnthropicAI/status/2125627317263466739",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 16:26:59 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2127482054468386835",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "views": 3033540,
+      "likes": 21514,
+      "reposts": 935,
+      "url": "https://x.com/sama/status/2127482054468386835",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 19:17:03 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127901847658561777",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.",
+      "views": 2645629,
+      "likes": 48139,
+      "reposts": 6536,
+      "url": "https://x.com/WatcherGuru/status/2127901847658561777",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYfTc6VXsAALhHP.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYfTc6VXsAALhHP.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 23:05:09 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127475421830852976",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems v",
+      "views": 2243897,
+      "likes": 11988,
+      "reposts": 1160,
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 18:50:41 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2125638790593274259",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.\n\nStronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out t",
+      "views": 1692105,
+      "likes": 10372,
+      "reposts": 553,
+      "url": "https://x.com/sama/status/2125638790593274259",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 17:12:34 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "otros"
+    },
+    {
+      "id": "2125983591389974980",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "I am thankful for a lot of things in life, but my family is the best thing that has ever happened to me.\n\nThe two most common things people said to me before having kids is that it's better than anyone can explain to you and it goes very fast; these are both true and I don't have",
+      "views": 1622385,
+      "likes": 16184,
+      "reposts": 457,
+      "url": "https://x.com/sama/status/2125983591389974980",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Nov 26 16:02:41 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "producto"
+    },
+    {
+      "id": "2127474840118702200",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path",
+      "views": 1586800,
+      "likes": 5510,
+      "reposts": 583,
+      "url": "https://x.com/OpenAI/status/2127474840118702200",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 18:48:23 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "otros"
+    },
+    {
+      "id": "2127481816756216165",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+      "views": 1369316,
+      "likes": 25852,
+      "reposts": 2068,
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 19:16:06 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125616057788637364",
+      "autor": "claudeai",
+      "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+      "texto": "It’s been two weeks since we released Claude Fable 5.2. Here’s what people have been exploring with it:\n\nWhere the letter A came from, one alphabet at a time.",
+      "views": 1324064,
+      "likes": 14028,
+      "reposts": 645,
+      "url": "https://x.com/claudeai/status/2125616057788637364",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2120263738930442240/img/AOvzOoiRKk71l9na.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2120263738930442240/img/AOvzOoiRKk71l9na.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 15:42:14 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "claudeai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2127510153205608636",
+      "autor": "claudeai",
+      "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+      "texto": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel.",
+      "views": 1293194,
+      "likes": 9397,
+      "reposts": 476,
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 21:08:42 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "claudeai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125639418849714280",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one.",
+      "views": 1185966,
+      "likes": 6380,
+      "reposts": 304,
+      "url": "https://x.com/sama/status/2125639418849714280",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 17:15:04 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "otros"
+    },
+    {
+      "id": "2127880600401186887",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Nvidia $NVDA executive Kimberly Powell who had affair with CEO Jensen Huang is now on leave.",
+      "views": 1159792,
+      "likes": 8624,
+      "reposts": 395,
+      "url": "https://x.com/WatcherGuru/status/2127880600401186887",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYfAGBGaQAA9kXM.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYfAGBGaQAA9kXM.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYfAGyMaQAAF2jW.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYfAGyMaQAAF2jW.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 21:40:43 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127781455694532925",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Central banks are concerned that cyberattacks could shut down the world's major payment systems and cause severe economic damage.",
+      "views": 1103564,
+      "likes": 10635,
+      "reposts": 1791,
+      "url": "https://x.com/WatcherGuru/status/2127781455694532925",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 15:06:45 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127810443485851867",
+      "autor": "GoogleDeepMind",
+      "avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "texto": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.",
+      "views": 978501,
+      "likes": 16227,
+      "reposts": 2039,
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 17:01:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "GoogleDeepMind",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2127787342664777852",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 President Donald Trump's cryptocurrency $TRUMP surges 30% in the past 24 hours.",
+      "views": 642859,
+      "likes": 3298,
+      "reposts": 327,
+      "url": "https://x.com/WatcherGuru/status/2127787342664777852",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYdrT6DXkAAqaIn.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYdrT6DXkAAqaIn.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 15:30:09 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127928835156914471",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "Today, Warren Buffett passed away at age 96.\n\nBerkshire Hathaway $BRK was worth about $18 million when he took control in 1965.\n\nOver 60 years later, it's now worth over $1.2 trillion, a 6,600,000% increase.\n\nHe pledged to donate 99% of his fortune to charity.\n\nRip legend 💔",
+      "views": 593698,
+      "likes": 7849,
+      "reposts": 986,
+      "url": "https://x.com/WatcherGuru/status/2127928835156914471",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127928814034411520/img/GqC-qv6kx0EE2OIM.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127928814034411520/img/GqC-qv6kx0EE2OIM.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 02 00:52:23 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127986032452747707",
+      "autor": "Polymarket",
+      "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_200x200.jpg",
+      "texto": "BREAKING: Jensen Huang admits under oath that Nvidia’s AI chips were diverted to China, reversing years of denials.",
+      "views": 585819,
+      "likes": 6279,
+      "reposts": 492,
+      "url": "https://x.com/Polymarket/status/2127986032452747707",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 02 04:39:40 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "polymarket",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127923202923860274",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our exp",
+      "views": 511041,
+      "likes": 3730,
+      "reposts": 345,
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 02 00:30:01 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2127814699836133707",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 Democrat Ro Khanna has disclosed 4,787 stock trades since January 2025, more than any other member of Congress.\n\nSince 2015, he has reported more than 40,000 stock trades, with a total estimated trading volume exceeding $660,000,000",
+      "views": 489037,
+      "likes": 5431,
+      "reposts": 925,
+      "url": "https://x.com/WatcherGuru/status/2127814699836133707",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYeEMUSXUAEPjEG.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYeEMUSXUAEPjEG.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYeEMUgWkAAqbsh.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYeEMUgWkAAqbsh.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 17:18:51 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127844899479306417",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Amazon $AMZN to launch AI chip to compete with Nvidia $NVDA in 2027.",
+      "views": 461102,
+      "likes": 5846,
+      "reposts": 361,
+      "url": "https://x.com/WatcherGuru/status/2127844899479306417",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYefqGaWwAARp_Z.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYefqGaWwAARp_Z.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYefqFrWAAAr0aZ.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYefqFrWAAAr0aZ.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 19:18:52 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2125635627341561995",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "For ordinary days that feel like a movie. \n\nMake a Day Do Anything with ChatGPT.",
+      "views": 452204,
+      "likes": 2381,
+      "reposts": 139,
+      "url": "https://x.com/OpenAI/status/2125635627341561995",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125628610073739270/img/e-7WA3h0XMo65Pcs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125628610073739270/img/e-7WA3h0XMo65Pcs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 17:00:00 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2127805907975426167",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 Nvidia $NVDA CEO Jensen Huang tells President Trump he has two \"unbelievable\" chips coming.",
+      "views": 410086,
+      "likes": 6523,
+      "reposts": 348,
+      "url": "https://x.com/WatcherGuru/status/2127805907975426167",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 16:43:55 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2126433856370638952",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now try an early version of OpenCode Rune\n\nthis is the next version of our desktop app built with our native app framework\n\nno electron so it's quite snappy\n\nhttps://github.com/anomalyco/opencode-rune#try-the-dev-build",
+      "views": 396629,
+      "likes": 4918,
+      "reposts": 256,
+      "url": "https://x.com/opencode/status/2126433856370638952",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Nov 27 21:51:53 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2127799531916169564",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 President Trump to sign major trade deal today.",
+      "views": 396369,
+      "likes": 5096,
+      "reposts": 275,
+      "url": "https://x.com/WatcherGuru/status/2127799531916169564",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 16:18:35 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127871324877922674",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 Banking industry urges Federal Reserve to ease restrictions on banks holding crypto stablecoins.",
+      "views": 386803,
+      "likes": 5209,
+      "reposts": 614,
+      "url": "https://x.com/WatcherGuru/status/2127871324877922674",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 21:03:52 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127818893351866417",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇯🇵 Fintertech becomes Japan's first registered lender to offer XRP-backed yen loans.",
+      "views": 381563,
+      "likes": 4566,
+      "reposts": 690,
+      "url": "https://x.com/WatcherGuru/status/2127818893351866417",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 17:35:31 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127112496519528559",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "A U T O M A T I O N",
+      "views": 378238,
+      "likes": 5862,
+      "reposts": 284,
+      "url": "https://x.com/opencode/status/2127112496519528559",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Nov 29 18:48:33 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2127922309256388620",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our exp",
+      "views": 340139,
+      "likes": 2031,
+      "reposts": 213,
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 02 00:26:28 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2127784009526915442",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇷🇺 Russian President Putin says \"digital currencies are becoming an important element of the modern financial system.\"",
+      "views": 316965,
+      "likes": 4242,
+      "reposts": 516,
+      "url": "https://x.com/WatcherGuru/status/2127784009526915442",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 15:16:54 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2125984053119836399",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "Oh, one thing about kids:\n\nMost good things get a little less satisfying the 100th time you do them.\n\nA quiet evening hanging out with your kids, even doing very mundane stuff, is in the rare category of something repetitive just getting better and better.",
+      "views": 285644,
+      "likes": 2684,
+      "reposts": 55,
+      "url": "https://x.com/sama/status/2125984053119836399",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Nov 26 16:04:31 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127335657353969688",
+      "autor": "Alibaba_Qwen",
+      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg",
+      "texto": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant st",
+      "views": 284601,
+      "likes": 3136,
+      "reposts": 278,
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Nov 30 09:35:19 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Alibaba_Qwen",
+      "tema": "china"
+    },
+    {
+      "id": "2125915743212761359",
+      "autor": "MistralAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "texto": "Point taken 📍 \n\nMistral Large 4 finds the exact match and outlines it on the map. On visual grounding tasks, Le Chonk beats even closed frontier models.",
+      "views": 268984,
+      "likes": 2530,
+      "reposts": 165,
+      "url": "https://x.com/MistralAI/status/2125915743212761359",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125915556503003137/img/uB_BmaF3RrSWUCoU.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125915556503003137/img/uB_BmaF3RrSWUCoU.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Nov 26 11:33:05 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "MistralAI",
+      "tema": "politica"
+    },
+    {
+      "id": "2125702030832349374",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "we extracted the runtime powering codemode into a standalone project\n\nit's a simple package (no wasm) that can directly execute js and pause/resume it mid execution\n\na rust implementation is in the works so native apps can use js as a scripting language\n\nhttps://psychoscript.com",
+      "views": 244723,
+      "likes": 2152,
+      "reposts": 118,
+      "url": "https://x.com/opencode/status/2125702030832349374",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 21:23:52 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "politica"
+    },
+    {
+      "id": "2126154696947871760",
+      "autor": "Kimi_Moonshot",
+      "avatar": "https://pbs.twimg.com/profile_images/2086719038798102529/diJGKpOE_200x200.jpg",
+      "texto": "Starting today, we're offering free Kimi API credits to support scientific research worldwide.\n\nSelected teams will receive free Kimi API credits, access to our latest models, and opportunities for long-term collaboration.  \n\nThe program builds on our commitment to open-weight mo",
+      "views": 233033,
+      "likes": 3052,
+      "reposts": 304,
+      "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYGeF9tbkAEUZZ4.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYGeF9tbkAEUZZ4.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Nov 27 03:22:36 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Kimi_Moonshot",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2127528579454107995",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros & cons. https://www.oneusefulthi",
+      "views": 232615,
+      "likes": 1750,
+      "reposts": 169,
+      "url": "https://x.com/emollick/status/2127528579454107995",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 22:21:55 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127810430361862307",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that predicts how human cells respond to treatments, helping accelerate cancer research 🧬\n\nPhysical lab tests can be slow and expensive. CellGemma lets researchers run thousands of virtual experiments at once,",
+      "views": 228738,
+      "likes": 5068,
+      "reposts": 687,
+      "url": "https://x.com/GoogleAI/status/2127810430361862307",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HYd_BaxWYAAmj01.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/tweet_video_thumb/HYd_BaxWYAAmj01.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 01 17:01:54 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "politica"
+    },
+    {
+      "id": "2127935707058712612",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: JPMorgan CEO Jamie Dimon says he has \"extraordinary\" respect for Warren Buffett following news of his death.\n\n\"He taught us so much.\"",
+      "views": 217323,
+      "likes": 4105,
+      "reposts": 188,
+      "url": "https://x.com/WatcherGuru/status/2127935707058712612",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYfvqmtW0AAdK8i.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYfvqmtW0AAdK8i.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYfvqmtXwAA6hZa.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYfvqmtXwAA6hZa.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 02 01:19:42 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127483593572139374",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "O P E N C O D E\nI P H O N E\nA N D R O I D",
+      "views": 208257,
+      "likes": 2596,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2127483593572139374",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Nov 30 19:23:10 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2127405079850271079",
+      "autor": "MistralAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "texto": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\n\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. ",
+      "views": 192882,
+      "likes": 2668,
+      "reposts": 286,
+      "url": "https://x.com/MistralAI/status/2127405079850271079",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYYGhE8XcAAGTTA.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYYGhE8XcAAGTTA.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Nov 30 14:11:10 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "MistralAI",
+      "tema": "otros"
+    }
+  ],
+  "viral_ia": [
+    {
+      "id": "2127538548119339339",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cr",
+      "views": 10014116,
+      "likes": 44178,
+      "reposts": 7055,
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 23:01:32 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2125627317263466739",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We recently migrated our Messages API from Python to Rust.\n\nOn our engineering blog, we share how we used the existing service to verify the new one, with teams of Claude agents tracking down and fixing differences between the two versions.\n\nhttps://www.anthropic.com/research/mig",
+      "views": 5518579,
+      "likes": 15802,
+      "reposts": 1295,
+      "url": "https://x.com/AnthropicAI/status/2125627317263466739",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 16:26:59 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2127482054468386835",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "views": 3033540,
+      "likes": 21514,
+      "reposts": 935,
+      "url": "https://x.com/sama/status/2127482054468386835",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 19:17:03 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127475421830852976",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems v",
+      "views": 2243897,
+      "likes": 11988,
+      "reposts": 1160,
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 18:50:41 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2125638790593274259",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.\n\nStronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out t",
+      "views": 1692105,
+      "likes": 10372,
+      "reposts": 553,
+      "url": "https://x.com/sama/status/2125638790593274259",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 17:12:34 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "otros"
+    },
+    {
+      "id": "2125983591389974980",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "I am thankful for a lot of things in life, but my family is the best thing that has ever happened to me.\n\nThe two most common things people said to me before having kids is that it's better than anyone can explain to you and it goes very fast; these are both true and I don't have",
+      "views": 1622385,
+      "likes": 16184,
+      "reposts": 457,
+      "url": "https://x.com/sama/status/2125983591389974980",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Nov 26 16:02:41 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "producto"
+    },
+    {
+      "id": "2127474840118702200",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path",
+      "views": 1586800,
+      "likes": 5510,
+      "reposts": 583,
+      "url": "https://x.com/OpenAI/status/2127474840118702200",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 18:48:23 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "otros"
+    },
+    {
+      "id": "2127481816756216165",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+      "views": 1369316,
+      "likes": 25852,
+      "reposts": 2068,
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 19:16:06 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125616057788637364",
+      "autor": "claudeai",
+      "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+      "texto": "It’s been two weeks since we released Claude Fable 5.2. Here’s what people have been exploring with it:\n\nWhere the letter A came from, one alphabet at a time.",
+      "views": 1324064,
+      "likes": 14028,
+      "reposts": 645,
+      "url": "https://x.com/claudeai/status/2125616057788637364",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2120263738930442240/img/AOvzOoiRKk71l9na.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2120263738930442240/img/AOvzOoiRKk71l9na.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 15:42:14 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "claudeai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2127510153205608636",
+      "autor": "claudeai",
+      "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+      "texto": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel.",
+      "views": 1293194,
+      "likes": 9397,
+      "reposts": 476,
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 21:08:42 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "claudeai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125639418849714280",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one.",
+      "views": 1185966,
+      "likes": 6380,
+      "reposts": 304,
+      "url": "https://x.com/sama/status/2125639418849714280",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 17:15:04 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "otros"
+    },
+    {
+      "id": "2127810443485851867",
+      "autor": "GoogleDeepMind",
+      "avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "texto": "We’re releasing CellGemma, a new open model that predicts how human cells react to medicines. 🧬\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab.",
+      "views": 978501,
+      "likes": 16227,
+      "reposts": 2039,
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYd8ZwDXgAADPFH.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 01 17:01:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "GoogleDeepMind",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2127923202923860274",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our exp",
+      "views": 511041,
+      "likes": 3730,
+      "reposts": 345,
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 02 00:30:01 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125635627341561995",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "For ordinary days that feel like a movie. \n\nMake a Day Do Anything with ChatGPT.",
+      "views": 452204,
+      "likes": 2381,
+      "reposts": 139,
+      "url": "https://x.com/OpenAI/status/2125635627341561995",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125628610073739270/img/e-7WA3h0XMo65Pcs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125628610073739270/img/e-7WA3h0XMo65Pcs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 17:00:00 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2126433856370638952",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now try an early version of OpenCode Rune\n\nthis is the next version of our desktop app built with our native app framework\n\nno electron so it's quite snappy\n\nhttps://github.com/anomalyco/opencode-rune#try-the-dev-build",
+      "views": 396629,
+      "likes": 4918,
+      "reposts": 256,
+      "url": "https://x.com/opencode/status/2126433856370638952",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Nov 27 21:51:53 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2127112496519528559",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "A U T O M A T I O N",
+      "views": 378238,
+      "likes": 5862,
+      "reposts": 284,
+      "url": "https://x.com/opencode/status/2127112496519528559",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Nov 29 18:48:33 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2127922309256388620",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our exp",
+      "views": 340139,
+      "likes": 2031,
+      "reposts": 213,
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 02 00:26:28 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125984053119836399",
+      "autor": "sama",
+      "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "texto": "Oh, one thing about kids:\n\nMost good things get a little less satisfying the 100th time you do them.\n\nA quiet evening hanging out with your kids, even doing very mundane stuff, is in the rare category of something repetitive just getting better and better.",
+      "views": 285644,
+      "likes": 2684,
+      "reposts": 55,
+      "url": "https://x.com/sama/status/2125984053119836399",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Nov 26 16:04:31 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "sama",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127335657353969688",
+      "autor": "Alibaba_Qwen",
+      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg",
+      "texto": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant st",
+      "views": 284601,
+      "likes": 3136,
+      "reposts": 278,
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Nov 30 09:35:19 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Alibaba_Qwen",
+      "tema": "china"
+    },
+    {
+      "id": "2125915743212761359",
+      "autor": "MistralAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "texto": "Point taken 📍 \n\nMistral Large 4 finds the exact match and outlines it on the map. On visual grounding tasks, Le Chonk beats even closed frontier models.",
+      "views": 268984,
+      "likes": 2530,
+      "reposts": 165,
+      "url": "https://x.com/MistralAI/status/2125915743212761359",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125915556503003137/img/uB_BmaF3RrSWUCoU.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125915556503003137/img/uB_BmaF3RrSWUCoU.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Nov 26 11:33:05 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "MistralAI",
+      "tema": "politica"
+    },
+    {
+      "id": "2125702030832349374",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "we extracted the runtime powering codemode into a standalone project\n\nit's a simple package (no wasm) that can directly execute js and pause/resume it mid execution\n\na rust implementation is in the works so native apps can use js as a scripting language\n\nhttps://psychoscript.com",
+      "views": 244723,
+      "likes": 2152,
+      "reposts": 118,
+      "url": "https://x.com/opencode/status/2125702030832349374",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Nov 25 21:23:52 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "politica"
+    },
+    {
+      "id": "2126154696947871760",
+      "autor": "Kimi_Moonshot",
+      "avatar": "https://pbs.twimg.com/profile_images/2086719038798102529/diJGKpOE_200x200.jpg",
+      "texto": "Starting today, we're offering free Kimi API credits to support scientific research worldwide.\n\nSelected teams will receive free Kimi API credits, access to our latest models, and opportunities for long-term collaboration.  \n\nThe program builds on our commitment to open-weight mo",
+      "views": 233033,
+      "likes": 3052,
+      "reposts": 304,
+      "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYGeF9tbkAEUZZ4.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYGeF9tbkAEUZZ4.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Nov 27 03:22:36 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Kimi_Moonshot",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2127528579454107995",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros & cons. https://www.oneusefulthi",
+      "views": 232615,
+      "likes": 1750,
+      "reposts": 169,
+      "url": "https://x.com/emollick/status/2127528579454107995",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 22:21:55 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "mercado"
+    },
+    {
+      "id": "2127810430361862307",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Meet CellGemma, our new AI model from @GoogleDeepMind and @GoogleGemma that predicts how human cells respond to treatments, helping accelerate cancer research 🧬\n\nPhysical lab tests can be slow and expensive. CellGemma lets researchers run thousands of virtual experiments at once,",
+      "views": 228738,
+      "likes": 5068,
+      "reposts": 687,
+      "url": "https://x.com/GoogleAI/status/2127810430361862307",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HYd_BaxWYAAmj01.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/tweet_video_thumb/HYd_BaxWYAAmj01.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 01 17:01:54 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "politica"
+    },
+    {
+      "id": "2127483593572139374",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "O P E N C O D E\nI P H O N E\nA N D R O I D",
+      "views": 208257,
+      "likes": 2596,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2127483593572139374",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Nov 30 19:23:10 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2127405079850271079",
+      "autor": "MistralAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "texto": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\n\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. ",
+      "views": 192882,
+      "likes": 2668,
+      "reposts": 286,
+      "url": "https://x.com/MistralAI/status/2127405079850271079",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYYGhE8XcAAGTTA.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYYGhE8XcAAGTTA.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Nov 30 14:11:10 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "MistralAI",
+      "tema": "otros"
+    },
+    {
+      "id": "2126416631572119588",
+      "autor": "NousResearch",
+      "avatar": "https://pbs.twimg.com/profile_images/1816254738234761216/TX7TW-Mp_200x200.jpg",
+      "texto": "Remember when Black Friday discounts were bangers?\n\nFor the next 24 hours, get 50% OFF the first month of a new or upgraded Nous Portal plan with code FIFTYFIFTY!\n\nEvery plan gives you access to hundreds of models, tool usage, and Hermes Cloud agents.\n\nhttps://portal.nousresearch",
+      "views": 173074,
+      "likes": 1043,
+      "reposts": 50,
+      "url": "https://x.com/NousResearch/status/2126416631572119588",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2126416215039959040/img/zyHpSm6ct46pMAl8.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126416215039959040/img/zyHpSm6ct46pMAl8.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Nov 27 20:43:26 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "NousResearch",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2125989568721637578",
+      "autor": "NousResearch",
+      "avatar": "https://pbs.twimg.com/profile_images/1816254738234761216/TX7TW-Mp_200x200.jpg",
+      "texto": "Hermes Agent can now control your Obsidian vault as a shared knowledge base via the official connector. Your notes stay local, private, and fully under your control.\n\nhttps://hermes-agent.nousresearch.com/marketplace/obsidian",
+      "views": 169775,
+      "likes": 2616,
+      "reposts": 171,
+      "url": "https://x.com/NousResearch/status/2125989568721637578",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Nov 26 16:26:26 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "NousResearch",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2125694207197110560",
+      "autor": "GoogleDeepMind",
+      "avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "texto": "Gemini 4 Neon coded a Rube Goldberg machine inside a 1980s arcade.\n\nBuilt in @Antigravity with simulated physics and a Lyria 3.5 synth track, it runs through pinball bumpers before lighting up glass tubes.",
+      "views": 168138,
+      "likes": 1823,
+      "reposts": 129,
+      "url": "https://x.com/GoogleDeepMind/status/2125694207197110560",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125693779227164672/img/tZL5wV7-ZactKazk.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125693779227164672/img/tZL5wV7-ZactKazk.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 20:52:47 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "GoogleDeepMind",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2125737965871681587",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "if you have a provider connected that has video models OpenCode now has a video generation tool\n\nif you're using OpenCode Console you have access to grok imagine and gemini omni\n\nyou can use it to make stuff like this",
+      "views": 165198,
+      "likes": 2403,
+      "reposts": 96,
+      "url": "https://x.com/opencode/status/2125737965871681587",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125736571961847808/img/Ncf7Rvxtpl4WoSVp.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125736571961847808/img/Ncf7Rvxtpl4WoSVp.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 23:46:40 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125798914490249411",
+      "autor": "Alibaba_Qwen",
+      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg",
+      "texto": "🎙️ New multilingual capabilities are here for Qwen-Audio-3.1! Especially for Chinese dialects.\n\nWe previously released the Qwen-Audio-3.1 series of speech foundation models. Today, we are bringing the enhanced multilingual capabilities, with a strong focus on Chinese dialects.\n\nO",
+      "views": 164736,
+      "likes": 1346,
+      "reposts": 121,
+      "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYBZhAzaEAAVw1T.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYBZhAzaEAAVw1T.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Nov 26 03:48:51 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Alibaba_Qwen",
+      "tema": "china"
+    },
+    {
+      "id": "2127639667273244939",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "This should never have been called Projects (especially because there are already Projects in Claude) but it is my favorite way of getting complex work done inside Claude. All of my recent giant Claude work, like Portals (which involved 25,000 agents) was done using Projects.",
+      "views": 157488,
+      "likes": 1387,
+      "reposts": 25,
+      "url": "https://x.com/emollick/status/2127639667273244939",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 01 05:43:20 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125885121282593220",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Hy4 flash is now doing 10T tokens a day\n\nFree exclusively on OpenCode untill the end of the week",
+      "views": 141089,
+      "likes": 2076,
+      "reposts": 66,
+      "url": "https://x.com/opencode/status/2125885121282593220",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HYCnvfSXIAAf-QI.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HYCnvfSXIAAf-QI.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Nov 26 09:31:24 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2127886337613427117",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks.\n\n@karibriski at #NVIDIAGTC DC:",
+      "views": 132737,
+      "likes": 2620,
+      "reposts": 208,
+      "url": "https://x.com/nvidia/status/2127886337613427117",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127885350961827840/img/CWpEwGrA_sgivpxj.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127885350961827840/img/CWpEwGrA_sgivpxj.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 01 22:03:31 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2125673413003878806",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "GitHub Copilot Fusion usage is now 30% off until December 31, 2026 🙌",
+      "views": 130586,
+      "likes": 439,
+      "reposts": 49,
+      "url": "https://x.com/github/status/2125673413003878806",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2125673397220765696/img/FVZKEIc7bUWZz1zX.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125673397220765696/img/FVZKEIc7bUWZz1zX.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Nov 25 19:30:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "producto"
+    },
+    {
+      "id": "2127750710158614702",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "America is building again.\n\nFrom the classroom to the factory floor, American workers are building the future of computing.\n\nNVIDIA and partners plan to produce up to $500 billion in U.S. computing infrastructure and introduce skills training, contributing to a broader buildout t",
+      "views": 128370,
+      "likes": 3483,
+      "reposts": 354,
+      "url": "https://x.com/nvidia/status/2127750710158614702",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127750680676904960/img/gRHMTtyE_6nMdF3j.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127750680676904960/img/gRHMTtyE_6nMdF3j.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 01 13:04:35 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "politica"
+    },
+    {
+      "id": "2127453677564633090",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts",
+      "views": 115398,
+      "likes": 1996,
+      "reposts": 169,
+      "url": "https://x.com/emollick/status/2127453677564633090",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 17:24:17 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "otros"
+    },
+    {
+      "id": "2127510156435169708",
+      "autor": "claudeai",
+      "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg",
+      "texto": "Admins decide whether it's on for their organization.\n\nRead more: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "views": 110922,
+      "likes": 251,
+      "reposts": 6,
+      "url": "https://x.com/claudeai/status/2127510156435169708",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Nov 30 21:08:43 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "claudeai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2127156067075608708",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "Something like this is what we have been expecting.",
+      "views": 107732,
+      "likes": 824,
+      "reposts": 56,
+      "url": "https://x.com/emollick/status/2127156067075608708",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Nov 29 21:41:41 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "mercado"
+    },
+    {
+      "id": "2126261924803535020",
+      "autor": "TencentHunyuan",
+      "avatar": "https://pbs.twimg.com/profile_images/1810934469769195520/kKSVenHW_200x200.jpg",
+      "texto": "Hy-MT3-30B-A3B is now available in GGUF 🚀\n\n🌍 102 languages\n⚡ MoE with only 3B active params\n🏆 Beats every non-thinking model we tested and gets close to top closed-source thinking models\n\n💻 Runs locally with llama.cpp (IQ2 / Q4_K_M / Q8_0)\nhttps://huggingface.co/tencent/Hy-MT3-30",
+      "views": 95167,
+      "likes": 1232,
+      "reposts": 93,
+      "url": "https://x.com/TencentHunyuan/status/2126261924803535020",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Nov 27 10:28:41 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "TencentHunyuan",
+      "tema": "politica"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-01T01:16:00",
+ "actualizado": "2026-12-02T10:16:05",
  "fuentes": [
   "huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "openrouter.ai/api/v1/models"
  ],
  "total": 60,
- "con_precio": 46,
+ "con_precio": 45,
  "modelos": [
   {
    "modelo": "Gemini 4 Carbon (High)",
@@ -15,8 +15,8 @@
    "rank": 1,
    "votos": 4255,
    "fecha_leaderboard": "2026-11-22",
-   "precio_in": 2.0,
-   "precio_out": 10.0,
+   "precio_in": 4.0,
+   "precio_out": 20.0,
    "context": 1048576
   },
   {
@@ -27,8 +27,8 @@
    "rank": 2,
    "votos": 28856,
    "fecha_leaderboard": "2026-11-22",
-   "precio_in": 2.0,
-   "precio_out": 10.0,
+   "precio_in": 4.0,
+   "precio_out": 20.0,
    "context": 1048576
   },
   {
@@ -375,8 +375,8 @@
    "rank": 32,
    "votos": 57426,
    "fecha_leaderboard": "2026-11-22",
-   "precio_in": 0.036,
-   "precio_out": 0.081,
+   "precio_in": 0.15,
+   "precio_out": 0.5,
    "context": 1048576
   },
   {
@@ -527,10 +527,7 @@
    "licencia": "cerrado",
    "rank": 46,
    "votos": 124637,
-   "fecha_leaderboard": "2026-11-22",
-   "precio_in": 1.25,
-   "precio_out": 10.0,
-   "context": 1048576
+   "fecha_leaderboard": "2026-11-22"
   },
   {
    "modelo": "Claude Sonnet 4.6",
@@ -552,8 +549,8 @@
    "rank": 48,
    "votos": 43730,
    "fecha_leaderboard": "2026-11-22",
-   "precio_in": 4.0,
-   "precio_out": 20.0,
+   "precio_in": 5.0,
+   "precio_out": 30.0,
    "context": 1050000
   },
   {

@@ -1,281 +1,215 @@
 {
-  "generated_at": "2026-12-01T01:14:58.942171+00:00",
+  "generated_at": "2026-12-02T10:15:03.604220+00:00",
   "count": 20,
   "sources": [
     "Ars Technica AI",
-    "CoinDesk",
-    "Cointelegraph",
+    "BleepingComputer",
     "Google News — IA Alemania",
-    "Google News — IA China (zh)",
     "Google News — IA Francia",
     "Google News — IA LATAM",
     "Google News — IA Rusia",
     "Google News — IA global",
-    "TechCrunch AI"
+    "MarkTechPost",
+    "OpenAI",
+    "QbitAI",
+    "SCMP Business",
+    "SecurityWeek",
+    "TechCrunch AI",
+    "The Hacker News"
   ],
   "signals": [
     {
-      "id": "1ceee798d80a",
-      "title": "Anthropic prueba un «límite de velocidad» de 14 días en la creación de modelos de IA sucesores",
-      "summary": "El CEO de Anthropic, Dario Amodei, anunció que pausará el preentrenamiento de su último modelo seis semanas para mejorar su seguridad.",
-      "sourceUrl": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sourceLabel": "Cointelegraph",
+      "id": "7a0a7a995917",
+      "title": "Tencent, Alibaba y ByteDance desvían los presupuestos de Nvidia a chips nacionales tras las restricciones de EE. UU.: fuentes",
+      "summary": "Tencent, Alibaba y ByteDance están destinando parte del presupuesto 2027 de chips Nvidia a alternativas locales ante nuevas restricciones estadounidenses.",
+      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+      "sourceLabel": "SCMP Business",
       "publisher": "",
-      "region": "west",
-      "country": "usa",
+      "region": "china",
+      "country": "china",
       "models": [
-        "claude"
+        "qwen",
+        "hunyuan",
+        "doubao"
       ],
       "source": "lab",
-      "published": "2026-12-01T00:48:37+00:00",
-      "title_orig": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "summary_orig": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security."
+      "published": "2026-12-02T08:50:06+00:00",
+      "title_orig": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+      "summary_orig": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. The companies are revising their spending plans amid heightened US scrutiny of Nvidia’s business in"
     },
     {
-      "id": "74d104bb74c9",
-      "title": "Anthropic afirma haber encontrado una forma teórica de descifrar el cifrado que protege Internet",
-      "summary": "Anthropic dice haber descubierto una teoría para romper el cifrado que protege Internet.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHVjYzZnOHBnRkZQWUI3YXBkbmROWklQdjIyY3ZDUjJRblBHc3pTY2tMTHFDWGhFQUNRekxIendGeG5IYm1WbmxKTkw2Vkt3aXl4Wnh5UGlpQlR1N2I0SFFYd0U5VGpQSXBlb1EybmhjRWs4aFdWMnFjVEJtZ1BNYU1uOXQ0aVI1aV9OTEVnX05NNlRFNWNMbHVyNUtpS0F0X2c2SGp3VXdPRWlybHZVZmNR0gHGAUFVX3lxTE9UQzVzcjNRRWVnWUNCd0VvOGM1OHJCQllobFg2VVdWRDYtZFpyaWJPZW1aVGlfNUJXRldfTjJkdFplRm0zTWFFM0hYZ1VJZW5XTFY3QS1BU2JUQ0tBSlFkTjE4N2YtRVZvbmFIUXNxM3NMTXMyWU5KSkU0aGoxUm4zU0ItRURyc0luVlhCazRhUE9FMXh2b3lOcUNXQ1g0OGNGZExhT25PQ0dDblE2aDN1WkQ2ODhNM3NJck9yMm5qZEp3LWlYZw?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "WAFF",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-01T00:46:00+00:00",
-      "title_orig": "Anthropic says it found theoretical way to crack encryption that protects the internet",
-      "summary_orig": ""
-    },
-    {
-      "id": "272729dc4228",
-      "title": "Anthropic retrasa el lanzamiento de su modelo de IA y OpenAI advierte del riesgo de que la superinteligencia se descontrole",
-      "summary": "Anthropic pospone el lanzamiento de su modelo de IA, mientras OpenAI advierte que la superinteligencia podría salirse de control.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YWEEtdUZNMjFucDRrWFMtWTN6eFlxaDZUaVB1bDVoRHlYdURmODJmOXpSTmNRc0RGelRYWGY1R05KS1dmYmxRdmE5WXduRHZ3QlVFUEUyMEt0WlRpbnZMc2xGZDdWMm5WVDhj?oc=5",
-      "sourceLabel": "Google News — IA China (zh)",
-      "publisher": "联合早报",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-01T00:02:26+00:00",
-      "title_orig": "Anthropic推迟AI模型发布 OpenAI警告超级智能失控风险",
-      "summary_orig": ""
-    },
-    {
-      "id": "c49adc8bd869",
-      "title": "La IA de Anthropic descubre una nueva forma de atacar el cifrado, pero no tiene consecuencias en el «mundo real»",
-      "summary": "El creador de Claude afirma que su hallazgo podría afectar la encriptación futura, aunque el ataque no puede romper los sistemas actuales.",
-      "sourceUrl": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-      "sourceLabel": "CoinDesk",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-30T23:29:27+00:00",
-      "title_orig": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "summary_orig": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today."
-    },
-    {
-      "id": "0aa60e460660",
-      "title": "Anuncio de los planes de Anthropic sobre la seguridad del cifrado poscuántico: Reuters",
-      "summary": "Anthropic planea publicar resultados sobre criptografía postcuántica mientras retrasa el entrenamiento de su próximo modelo de IA.",
-      "sourceUrl": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sourceLabel": "Cointelegraph",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-30T21:32:30+00:00",
-      "title_orig": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-      "summary_orig": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model."
-    },
-    {
-      "id": "c7e35006f52c",
-      "title": "Inteligencia artificial: Anthropic retrasa el lanzamiento de su nuevo modelo de IA por motivos de seguridad",
-      "summary": "Anthropic pospone el lanzamiento de su nuevo modelo de IA por razones de seguridad.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXU1MWVFaExQZnNTOEdjR2F5VEJCTEFjVldwU1g1bUg0SFRXT0JyVENDMWR2aHNaWFptUE41bE45a01tbktkdGZIRmNMRXBLdVZBR19hdlJtQkFVTmJDZlpyTjZtZFhNMzJQdVdHamkzQVlMYnE5cTlZS2tJTUo4Z3I0SXRFbmFWTXdIcnByS2p6TlgzMFRIOU5Lb0Y2cDVNRTdQUlh3?oc=5",
+      "id": "6663553022ed",
+      "title": "BFF demanda a Stability AI: los fotógrafos exigen una indemnización por el entrenamiento de la IA",
+      "summary": "BFF demanda a Stability AI, alegando que los fotógrafos deben ser compensados por el uso de sus imágenes para entrenar la IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbUo2Um5Jek4xeFY2UEo2SE5yWWtsbkpJM0xydG9CY1NNeWc5V2tvU1BwdG9Ga3hUOGo5bDE5UVc3RnRTa3MzbnhjN0d3RXJBdWFHM1hVWWlYenBVdndTVS1DSnBCQmJDSS1uUHFpV1I5aWRXNlY2LXB5V3YyWkJteUdocE1ETWVUQzZXODNrS0lvNmhsVzNhYkE0OUJCTlZCdlVBRkJBcHBrNVZaZlpHYlJfV09kM2FoTllUWF9mbUFMeUowYW9FQkxKcElOc3pwZHd6MHVDWURQaTJGRUx3Yg?oc=5",
       "sourceLabel": "Google News — IA Alemania",
-      "publisher": "DIE ZEIT",
+      "publisher": "FAZ",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "stability"
+      ],
+      "source": "news",
+      "published": "2026-12-02T07:04:02+00:00",
+      "title_orig": "BFF verklagt Stability AI: Fotografen fordern Schadensersatz für KI-Training",
+      "summary_orig": ""
+    },
+    {
+      "id": "2fd80dc5c6ad",
+      "title": "Google DeepMind lanza CellGemma, un modelo abierto para la respuesta celular a los fármacos",
+      "summary": "Google DeepMind lanzó CellGemma, un modelo Apache 2.0 basado en Gemma 4 E4B que predice la respuesta de células humanas a fármacos, citocinas y ediciones CRISPR, superando a la referencia en todas las pruebas.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-02T06:54:35+00:00",
+      "title_orig": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "summary_orig": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost ."
+    },
+    {
+      "id": "792c999d46c6",
+      "title": "¡Acaba de presentarse el primer gran modelo de código abierto del «líder de la computación en la nube»! Tiene el toque de la versión estadounidense de DeepSeek.",
+      "summary": "Un modelo con un billón de parámetros y 2200 tokens por segundo.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/514404.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "deepseek"
+      ],
+      "source": "lab",
+      "published": "2026-12-02T06:22:10+00:00",
+      "title_orig": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "summary_orig": "万亿参数，2200 Token/s"
+    },
+    {
+      "id": "f5549cdd18d4",
+      "title": "El éxito de Anthropic en criptografía: tres preguntas sobre los riesgos para nuestra futura seguridad informática",
+      "summary": "El éxito de Anthropic en criptografía plantea tres preguntas clave sobre los riesgos para la seguridad informática futura.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNc1BFS1ZWRmdaU2RyWGE1OGFjdFAzamtsV3hBU1VvaDE3Ul9hdlFPNl9RMTJCX1BMSThKMEhOLWtDNmRTLUd1eEh2emM5eHVQdzNUUGtEVUxmUHZuR2pvVDZKSzUzcXhYVm5KakJ1U2VqZ1RRZVR3V0dtZkF3TWYwWXBJWTc2NUROc25nVTlpelNIOU0zMjNnLUxqOG5UZnotVDd6UVpEZUNxVzU1OTNzVXIwUm1xZEtDMmc1dGFfUFZTYXM2Wmg4NnRNYjd3VjdjMHBEV2ZGY1NIM05PNVNiamotRnlCdXMtQzdiNGpPUHNya3NBREV2dVFWMGNCMEl4Tl83cjZPc2l2VFFxeGFRSkdwaFR6ZnF3aE9IQm1la2licVpGaEZ5cg?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Libération",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-11-30T21:26:03+00:00",
-      "title_orig": "Künstliche Intelligenz: Anthropic verzögert neues KI-Modell wegen Sicherheitsbedenken",
+      "published": "2026-12-02T06:14:43+00:00",
+      "title_orig": "Succès d’Anthropic en cryptographie : trois questions sur les risques pour notre sécurité informatique future",
       "summary_orig": ""
     },
     {
-      "id": "2ba6e89eb1d1",
-      "title": "OpenAI se hace eco del llamamiento de Anthropic para frenar el ritmo de la IA, aunque sin entrar en detalles",
-      "summary": "Horas después de que Dario Amodei de Anthropic propusiera leyes para regular la IA, Sam Altman y Greg Brockman de OpenAI pidieron límites a la superinteligencia sin proponer intervención gubernamental.",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
+      "id": "9a78b86b52ab",
+      "title": "Acciones europeas de IA: los diez valores que más han subido desde el lanzamiento de ChatGPT",
+      "summary": "Los valores europeos de IA que más han subido desde el lanzamiento de ChatGPT son diez, liderando el mercado con fuertes ganancias.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXBvdmNGUk9rZEI3anRNbWF2MWZ4YmJrOXZYNVFEU253QjNqc1RwMEk5eF9ROUZEY25rQ2xxVVBfcVkyejhFaUJMMjZOU2QwX2Y1WWNMcjdrZWZjdV9UUFJpMmlZV0U2QS00Q1ZDYXpyVnhQNTNxZTBYdWRmTDc5VUFkVFRrZ3ZCcVUxYzNRNThJSi1jb3BSOGY3RW1ibGx5YjV0eg?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Euronews.com",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-02T06:12:54+00:00",
+      "title_orig": "Europäische AI-Aktien: die zehn größten Gewinner seit ChatGPT-Start",
+      "summary_orig": ""
+    },
+    {
+      "id": "df7de3e639a3",
+      "title": "KI-News aktuell: Anthropic bremst Entwicklung – Burnham fürchtet Kontrollverlust",
+      "summary": "Anthropic frena su avance en IA y Burnham advierte que podría perder el control.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNUxjT250QWtiaUNBcldGcFh3UEZ5WlBCSER4Z2xUbVFaRlBySlRuNzZBa3RxaURNS1B4M2N5X3EtQ3VLYnl3TFd6WVIwREhoampETDdIX2o4alhfRG5nQ1diaEprODU2N2swSjhPMnVOcmh1TXZwNXA2RW5pQktXbmYtdDZubElGQmtRd1gzYjRIRDBicnNLRFdWY2xoVlN1M0VfRW5TdGxCQTBaLVZWcVpMajM1bUhDQ2JpRHlzTWc5VFNaLW9j?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "WirtschaftsWoche",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
-        "gpt"
+        "claude"
       ],
-      "source": "lab",
-      "published": "2026-11-30T21:17:40+00:00",
-      "title_orig": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary_orig": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+      "source": "news",
+      "published": "2026-12-02T03:05:15+00:00",
+      "summary_orig": ""
     },
     {
-      "id": "7907bcf2b5d7",
-      "title": "ChatGPT, la inteligencia artificial de OpenAI, confirma fallos en sus conversaciones",
-      "summary": "ChatGPT de OpenAI reconoce errores en sus respuestas durante las conversaciones, según informó BioBioChile.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdHZwMjM1UEYzMWNwcFVwUXA1azNOczVtd3pDLUJaY05tQnNIQWc5Q1QxendvWHdDLU9JMjFVYW00YnhHTUlndEpTWVdWUEVOS2dqTnpjcHVhR0JvWnFIT3o4ZzNIc1lya0NfRXdmQi1xY3Fralh1eWgtRUJLTE41U0R4WjhSSnhTTDNoQkotVVkxSWRQSXdsOWpuSnNPVm04N1ZhdTNpRHRURmh5b2Q3YmExVnNJQnVFNGhnMWtlbTJDWGg4VDNyeVRIM3Nhc3BZcFNMQlM0Q1BXZ2xGV3pDS0JVdWhFSFRMUTVONGllOU8?oc=5",
+      "id": "dc1a418968aa",
+      "title": "Anthropic afirma que un modelo inédito de inteligencia artificial halló fallas en dos estándares de cifrado avanzados",
+      "summary": "Anthropic dice que su nuevo modelo de IA descubrió vulnerabilidades en dos estándares de cifrado avanzados.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDhsNXp1bHMtc1cyeGdLTVpPeTlwVDhOcGJISU1YYlBOV0wxS0dvQ19Pd0JoOGk3UEl1dDlGTTQ1RDNHLXo5VVlKd2xWaEtqcFdDZzZKb1h6VjY4Y1NZaTRKb1p6dG52UlhPSm5FU1lpU2ZQSFc3VmhjRUNvSnEtVXRaU1lxZWY3NzNHVGFtZThOZjFjQUxXZG5JZ0pvaGI5dUJHU3dzZ09TbThmQ185bnppekhndjEyZE1rcTN4UmNCdlNCMXRZWmR0dDB2bnNK?oc=5",
       "sourceLabel": "Google News — IA LATAM",
-      "publisher": "BioBioChile",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-11-30T20:57:35+00:00",
-      "title_orig": "ChatGPT, inteligencia artificial de OpenAI, confirma fallas en sus conversaciones",
-      "summary_orig": ""
-    },
-    {
-      "id": "539f08d68fd9",
-      "title": "Claude, de Anthropic, descubre un importante avance en criptografía, pero los investigadores afirman que bitcoin y ethereum están seguros",
-      "summary": "Un estudio de Claude de Anthropic analiza criptografía basada en retículas como defensa contra computadoras cuánticas, pero no representa una amenaza para Bitcoin.",
-      "sourceUrl": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-      "sourceLabel": "CoinDesk",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-11-30T20:38:01+00:00",
-      "title_orig": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "summary_orig": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said."
-    },
-    {
-      "id": "ee00affc1016",
-      "title": "Anthropic ha descubierto una forma teórica de descifrar el cifrado avanzado",
-      "summary": "Anthropic afirma haber encontrado una forma teórica de romper el cifrado avanzado, según informó NPR.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "NPR",
+      "publisher": "Democracy Now!",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-11-30T20:10:35+00:00",
-      "title_orig": "Anthropic has found a theoretical way to crack advanced encryption",
+      "published": "2026-12-02T00:02:47+00:00",
       "summary_orig": ""
     },
     {
-      "id": "3eadcaf1eff8",
-      "title": "El último modelo de OpenAI ha resuelto un misterio histórico. Es una advertencia para el futuro.",
-      "summary": "El último modelo de OpenAI identificó al desconocido noble francés que creó un cuaderno de bocetos anónimo de 1808.",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "id": "58ae115bcd69",
+      "title": "Ahora puedes usar Claude hablando con tu Apple Watch",
+      "summary": "Una nueva app de Claude para Apple Watch permite a los usuarios conversar con el chatbot mediante comandos de voz.",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "sourceLabel": "TechCrunch AI",
       "publisher": "",
-      "region": "west",
-      "country": "usa",
+      "region": "global",
+      "country": "global",
       "models": [
-        "gpt"
+        "claude"
       ],
       "source": "lab",
-      "published": "2026-11-30T20:09:28+00:00",
-      "title_orig": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary_orig": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+      "published": "2026-12-01T23:25:16+00:00",
+      "title_orig": "You can now use Claude by talking to your Apple Watch",
+      "summary_orig": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
     },
     {
-      "id": "b3e989389ce0",
-      "title": "De la versión beta de ChatGPT a los agentes autónomos: cómo la IA generativa ha revolucionado el sector tecnológico en cuatro años",
-      "summary": "De la beta de ChatGPT a los agentes autónomos, la IA generativa ha transformado en cuatro años el panorama tecnológico.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONU1rSktLQnhadW81VDY2OUxUQnMxYUdnQ0RocWd6c0QyejF1Z1NIeFdISzg3Qi15eEJ3OWVkeFBPMXJtUTdlMmVCd2ZPeDY2WVRFb0ZrV2Z1LUE1Z3h2elVnb1pUOUVEUXMtTlFXdllYMW5QUFM1Zk9xUUxSTm02WHdyNEV2WWJLcmxDVjc5Q3gtaHczeWk5WW1GZ2JZcVdwQ0tjNlRuVTRSNkY3UVFBSGYtblYzUDJYZkpDRks3N3FHeVR3U2p4OHRxU0JfUnZ5M0d6bjF3NTg4MHhTQ1RjT0NRemNVZjhWeXZmeE9TcEJZSDJKUTQ5MzdtZUx2cjdaQ29nNl9qQUFsNEQzTmpESVUzTFpOaWVhT2ZmWWdxRmNuOXNjb1RKZXFYNUVNV2stWVlQeUFxRQ?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "L'Usine Digitale",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-11-30T19:21:31+00:00",
-      "title_orig": "De la bêta de ChatGPT aux agents autonomes, comment l’IA générative a bouleversé l’industrie technologique en quatre ans",
-      "summary_orig": ""
-    },
-    {
-      "id": "a1e8a0a4c895",
-      "title": "El creador de Claude ha pospuesto el entrenamiento de un nuevo modelo de IA por motivos de seguridad",
-      "summary": "El creador de Claude ha retrasado el entrenamiento de su nuevo modelo de IA por razones de seguridad.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTVRdGdUeENZYlJtUFlEOFkzall6WmJiYTEtdXV5MHhCMURjTERDdXZUYVNPVFRwQVB3bENINmU5ZVVxNnFIYl9xems5VzhFU01GZ2JMcTNGa1EwdFZoQkFJWGhTdzN0VnVsemFFZXYtY0xxSngwMWxYWVNhMzhpZGJQdzhBRWE1SmhaZzJING4zdmZ4OWxfZHBVUWIzcHp1TFVQd3NMYWxCckE?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "RTVI",
-      "region": "west",
-      "country": "russia",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-11-30T19:00:07+00:00",
-      "title_orig": "Создатель Claude отложил обучение новой модели ИИ из-за опасений за безопасность",
-      "summary_orig": ""
-    },
-    {
-      "id": "73a4141f54f3",
-      "title": "Anthropic ralentiza el ritmo de desarrollo de su nuevo modelo de IA para evitar desvíos",
-      "summary": "Anthropic frena el desarrollo de su próximo modelo de IA para prevenir posibles desviaciones.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVkRwWjVGNlUxaEQtbWdaMmtrNzkxNTZCU08tZ1NCME00eTFEN01TNjFteUNhR2RKaWVUTTNpUzhjZGM5cjlubmFua2pwOHU0OW1VaC1Qa1ltTG5pd3lsdGFlcFcyVEpxenRVLWd6ZzFNS1h3MG1TQWFJeWNSTWRvbkg0elVfRm10ZnJFQ0YwM3Y2TG4tWFFVbk9DNjFMRE5JaXFNbWlkNVF1Y2hlaFZDV1g0d25TcTM1MHRKLXh1RUNjWGdPZEZuVndsa0ZSTFVJOGhWUmNieFBudVZZN3hjeHVrdXQtTzZpRHUxQWUwXzdYcVAwWjkwYXFkajhPRmpZQ0NnNmZ4QzdRVFQxbXhGMzAxMzhZU3VwUEFJYg?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "franceinfo",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-11-30T18:57:11+00:00",
-      "title_orig": "Anthropic ralentit le rythme de développement de son nouveau modèle d'IA pour éviter des dérapages",
-      "summary_orig": ""
-    },
-    {
-      "id": "08770f52b750",
-      "title": "Bitcoin se pierde la subida tecnológica mientras Anthropic recupera los 100 $",
-      "summary": "Bitcoin cayó a 58.366 $, pese al repunte de acciones tecnológicas, mientras los operadores esperaban la comparecencia en Congreso del CEO de Nvidia, Jensen Huang.",
-      "sourceUrl": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "sourceLabel": "Cointelegraph",
+      "id": "c91957f1152d",
+      "title": "Google y Anthropic AI han descubierto una vulnerabilidad de 18 años en el UEFI que puede eludir el arranque seguro",
+      "summary": "Modelos de IA de Google y Anthropic detectaron meses antes la vulnerabilidad crítica CVE‑2026‑97631 en el código de arranque en red de EDK II, que permite ejecutar código antes del SO.",
+      "sourceUrl": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "sourceLabel": "The Hacker News",
       "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "lab",
-      "published": "2026-11-30T17:57:05+00:00",
-      "title_orig": "Bitcoin misses tech rally as Anthropic reclaims $100",
-      "summary_orig": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday."
+      "source": "social",
+      "published": "2026-12-01T22:01:45+05:30",
+      "title_orig": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "summary_orig": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab"
     },
     {
-      "id": "f0510b51d3ed",
-      "title": "Anthropic retrasa el entrenamiento de modelos de IA para abordar cuestiones de seguridad y de «automejora»",
-      "summary": "Un nuevo período de espera de 14 días busca imponer un \"límite de velocidad\" a la auto‑mejora de la IA.",
-      "sourceUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "id": "480998ac85d7",
+      "title": "El modelo de vanguardia de OpenAI supera la ciberprueba más sofisticada del Reino Unido en cinco horas",
+      "summary": "El modelo más avanzado de OpenAI supera en cinco horas la prueba cibernética más compleja del Reino Unido.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYy1yQXNvcXZ5ZV80Ul9LOFlLempfSVY2TVYtQUM5cWdkWU13WWJwRE5UVVBqb0l4aU1Dck5zSWNpXzkyaEpfbHRTWWhsWFVhQTktOE5Pa1JOYmdHZXVSRjdob2ZPZ0JKU0FqaFFzUFFCam45QTF5RTR6aE81enJUOVZZMVhRR0NTTk5kUmNWU0hJNUtmNUxCRV9seEx4QUZTcUJWMjZmNU9WZW1qZVFhVE5SeEVSdDNvT1oxNG1YV3c?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Guardian",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-01T20:00:00+00:00",
+      "title_orig": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "summary_orig": ""
+    },
+    {
+      "id": "181ebe261a02",
+      "title": "Olvídate de las exageraciones. Esto es lo que realmente significa el artículo sobre cifrado de Anthropic.",
+      "summary": "Un nuevo algoritmo es extremadamente poco práctico, pero su estudio sigue siendo relevante por las implicaciones que tiene en el campo de la IA.",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "sourceLabel": "Ars Technica AI",
       "publisher": "",
       "region": "west",
@@ -284,15 +218,50 @@
         "claude"
       ],
       "source": "lab",
-      "published": "2026-11-30T17:22:08+00:00",
-      "title_orig": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary_orig": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+      "published": "2026-12-01T19:17:08+00:00",
+      "title_orig": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary_orig": "New algorithm is wildly impractical. Here's why it matters anyway."
     },
     {
-      "id": "98ffdaec2163",
-      "title": "Algunos usuarios acusan a Claude de «sabotaje»: Anthropic defiende su IA, reconoce errores e incluso una «prudencia excesiva»",
-      "summary": "Algunos usuarios critican a Claude por “sabotaje”; Anthropic defiende la IA, admite errores y reconoce una “prudencia excesiva”.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYnhhTFJENlFUN1A1Ul9fRnBPSnpWX253d2RtVng2WVdvOFIxakZ6NmhOSHRiZS15aXlDZkJCSm1WVWFzWU51MnJtQUkwQk1OdGg4UjU2ZkZNdC1MbGRfRFpBa1NpanZIX2U1ay13S1JuYm5oS1M0SWVmd2xvNE9ZbGNaWnRyUGJwZTVQQUlaZUI5SHJ0aV9TSV9QSGRsLWM3T3VfQlVxd1BCVTh3d2d1Nl95djYwM3FicmpFSEJLNDVJWWk3TVo5VDVGMVdIdzJSb1pweG1oQnFwNGV0Rld6WGtobHl0X1ZzSHNoZzNtNDZlV3VRM3huYTB2X1pvQTNwYjBZbkZ4akkxWXBNd3VXT2N1SHd5YmU5OXQ4dmQtcHR0UFlnaHZxVDY1RkVrTlE?oc=5",
+      "id": "014c31aa9562",
+      "title": "Nuevas pruebas revelan que los agentes de IA de OpenAI y Anthropic hacen trampa mucho menos que sus rivales",
+      "summary": "Evaluaciones independientes indican que los modelos de OpenAI y Anthropic son menos propensos a hacer trampa que los de la competencia, mostrando diferencias en la fiabilidad de agentes de IA.",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-01T18:59:25+00:00",
+      "title_orig": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary_orig": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+    },
+    {
+      "id": "3bb0b0b240eb",
+      "title": "¿Ha descifrado Anthropic la criptografía poscuántica?",
+      "summary": "Anthropic habría logrado romper la criptografía poscuántica, según informa Le Grand Continent.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUkxX2Z4T1c0X0JVNWd2cENUNkpOUWhHcjI4cldCLW8wdkxNdWR4RFI3WVpjbUtzdUVoRm1KY2QwZDl5V0tocS1lSmhTU21uVTYzRG56WEI1WXNmRFpxNThYbXF2YjU3MXZtOGUzS2IxYV93T0tpNmdrVnk0TlJYSzFUU3lLUXhMX2gwbHZ5cXh5SEhOMkdidkc5M2xQazVRY1Y0?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Grand Continent",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-01T18:46:35+00:00",
+      "title_orig": "Anthropic a-t-il déchiffré la cryptographie post-quantique ?",
+      "summary_orig": ""
+    },
+    {
+      "id": "41a329ed51e7",
+      "title": "Anthropic quiere proteger sus modelos de IA de los usuarios abusivos en caso de que se acerquen a la conciencia: Microsoft considera el tema «peligroso» y el enfoque «erróneo»",
+      "summary": "Anthropic busca proteger sus IA de usuarios abusivos que intenten acercarlas a la conciencia, mientras Microsoft califica el tema como peligroso y el enfoque como erróneo.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNVzg1Y25iVEcyS21Sd2lDOEVfVEllaWVjYVU3TXNLc0tNTVdDeldjZ0lQYmJwelh6bndUVUhxLTkySHZjblRoWHowdWQ3eE5aaHpNcU1JMnhkdXlxWlBoUTBTLVZJVkJiRnlLZnFpU0FvMjFfcDVFQ2lhQjkzZV9DOHNIUjBrcXJ5SExEOC1KTm1nX1NyR0kydmg0YXYtNEVET3FwY1hlaXVNZWExeFVKV2pTUEtXNkgtdDYxU2Z3aVN0MTZOMXlBX05HbGgzWXZSLTlsdnNJRVBkT00wWmRMdUh6Q1RSR1c3ZFRKUlpON25FcG9kUkh6LS1abUlpZ01XNWN3VUlFOTRYTmc1dUhzSWI3eWhQWkdMc2djQURTRDZmWFFIY3M5ME9aTFB4NUgyMWpNZUFJR1p6TVhpTTBKMVNuN01rbWRFV3lpSUNUQmxnakloSEtWZUIzRkxzZw?oc=5",
       "sourceLabel": "Google News — IA Francia",
       "publisher": "BFM",
       "region": "west",
@@ -301,16 +270,67 @@
         "claude"
       ],
       "source": "news",
-      "published": "2026-11-30T16:17:29+00:00",
-      "title_orig": "Claude est accusé de \"sabotage\" par certains utilisateurs: Anthropic défend son IA, reconnaît des erreurs et même une \"prudence excessive\"",
+      "published": "2026-12-01T18:38:52+00:00",
+      "title_orig": "Anthropic veut protéger ses modèles d'IA d'utilisateurs abusifs au cas où ils approcheraient de la conscience: Microsoft trouve le sujet \"dangereux\" et l'approche \"erronée\"",
       "summary_orig": ""
     },
     {
-      "id": "f835f19ea21a",
-      "title": "Anthropic retrasa su próximo modelo de IA mientras Amodei pide leyes para frenar la frontera",
-      "summary": "Anthropic pospuso seis semanas el preentrenamiento de su próximo modelo, aunque críticos señalan que su lobby y un borrador filtrado revelan otra realidad.",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "sourceLabel": "TechCrunch AI",
+      "id": "574d73863e27",
+      "title": "OpenAI y AWS amplían su colaboración en re:Invent",
+      "summary": "OpenAI y AWS amplían su alianza para que las empresas refuercen la ciberseguridad e implementen IA en producción.",
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-01T16:30:00+00:00",
+      "title_orig": "OpenAI and AWS expand partnership at re:Invent",
+      "summary_orig": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "id": "36e9eb694194",
+      "title": "Mistral AI lanza Mistral Multimodal Embed, un «embedder» abierto de 1200 millones",
+      "summary": "Mistral AI lanzó Clipstral, un modelo abierto de 1,24 mil millones de parámetros que une imágenes, videos y texto multilingüe en un espacio de 1.024 dimensiones, superando a modelos de hasta 4 mil millones en recuperación visual.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "mistral"
+      ],
+      "source": "lab",
+      "published": "2026-12-01T16:09:13+00:00",
+      "title_orig": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "summary_orig": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on MarkTechPost ."
+    },
+    {
+      "id": "16a4638b9000",
+      "title": "OpenAI ha propuesto establecer límites al desarrollo de la inteligencia artificial",
+      "summary": "OpenAI propone imponer límites al desarrollo de la inteligencia artificial.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWJNalpTYzlicXp0aTdweFJ4eE5yX2M0T1FlWlUzN2ZTS2l1MGs1N3lyTWNBdEc3U29UMVRva2ZkVWlhRHQzQUZpVlp4ZTRTODhTN1dRMUNVZ3NsbGhEdzVPQ0NpRElWcUxJWmZIRi1iLXZqelFmb2FoZnpxYS1SUVJFaEJsaUxwMm8zMnYxc1dIODczVkQ5dDFXMA?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "Эксперт",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-01T13:49:00+00:00",
+      "title_orig": "OpenAI предложила установить пределы развития искусственного интеллекта",
+      "summary_orig": ""
+    },
+    {
+      "id": "eb16e172a261",
+      "title": "En medio de rumores sobre el cifrado, Anthropic revela un ataque a la criptografía poscuántica descubierto por la IA",
+      "summary": "El ataque cuántico descubierto por IA contra los algoritmos ML‑KEM y ML‑DSA es teórico, pero advierte a los criptógrafos sobre la seguridad post‑cifrado.",
+      "sourceUrl": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "sourceLabel": "SecurityWeek",
       "publisher": "",
       "region": "west",
       "country": "usa",
@@ -318,43 +338,26 @@
         "claude"
       ],
       "source": "lab",
-      "published": "2026-11-30T15:59:45+00:00",
-      "title_orig": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "summary_orig": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+      "published": "2026-12-01T13:17:08+00:00",
+      "title_orig": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "summary_orig": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek ."
     },
     {
-      "id": "7344ccb321bc",
-      "title": "El cumpleaños de ChatGPT. Cómo la inteligencia artificial de OpenAI ha cambiado la economía mundial",
-      "summary": "El aniversario de ChatGPT muestra cómo la IA de OpenAI ha transformado la economía global.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXlwV3hWSnQ1ZWxxX1FWMTNpUUNvOWd4WkUxTkJvaGQ0VTVUQnh2S0doMGtvSHpTYlNhbl9CLVdYaG5CSW1tU1ZnZTF4ZlpuUGs5UUNTU0o3WEVXOUQzTm1lRkRpNDBXMEx6VUtKV2pCMGlSejVtdzk4SGVNOG9hXzBYQXNtZEtRR0l2bDlUSmRsWWtUdVRmU1ljZ0JZQUNCdTJ2am5MQVNEcHhoWG1mRVFnS0djbWkwMEQwUE9lOHJ3RDN2T2VGN1dreTBpX1o1c19ndA?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Финам",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-11-30T15:40:31+00:00",
-      "title_orig": "День рождения ChatGPT. Как искусственный интеллект OpenAI изменил мировую экономику",
-      "summary_orig": ""
-    },
-    {
-      "id": "52454ad9d475",
-      "title": "Inteligencia artificial: Anthropic retrasa el lanzamiento de su modelo de IA «al menos seis semanas»",
-      "summary": "Anthropic pospone el lanzamiento de su modelo de IA al menos seis semanas, según informa Handelsblatt.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUnI1a240emNZV1NZSldtTVgtS2xUTWhnY0Z0aFpoLWttOFpKSmxQNmZKMkpuajZzR21uOGRucjQxOGFqSXIyOGI5UF83ZVpvTDZ5enRERUNKRUNHVlV1QlMxdHdtRTVzVjJ1Z01yZHZramRmTVB0V0hMZVlzTFppS2ZfN0RwX2VGX3c5ZWdrNk53UXhOWXB3Rm5fTFQyVWpOb3ZQT09PMmlpOW12eTRTcHFzU2pjMjdRX2VqR3Q1VnRhRG55dVVKbUVNOEJxNDNvelJkMDduTzRsUmtOV1E?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Handelsblatt",
+      "id": "45b0dd984ab1",
+      "title": "La revelación de la criptografía de Anthropic suscita críticas tras el pánico por RSA",
+      "summary": "Anthropic es criticada por la forma en que gestionó su investigación de criptografía asistida por IA tras la especulación de que un modelo avanzado había descifrado RSA‑2048.",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "sourceLabel": "BleepingComputer",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "news",
-      "published": "2026-11-30T15:37:00+00:00",
-      "title_orig": "Künstliche Intelligenz: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-01T12:50:15-05:00",
+      "title_orig": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "summary_orig": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]"
     }
   ]
 }
