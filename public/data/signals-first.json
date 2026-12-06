@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-05T19:58:51.961256+00:00",
+  "generated_at": "2026-12-06T19:57:55.624425+00:00",
   "count": 20,
   "sources": [
     "BleepingComputer",
+    "Cointelegraph",
+    "Google News — IA Alemania",
+    "Google News — IA Francia",
     "Google News — IA LATAM",
-    "Google News — IA Rusia",
     "Google News — IA global",
-    "Hacker News",
     "MarkTechPost",
     "OpenAI",
     "QbitAI",
@@ -15,9 +16,80 @@
   ],
   "signals": [
     {
+      "id": "eaeb0da5fc00",
+      "title": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
+      "summary": "Un inversor de Anthropic afirma que la IA sin control podría causar la extinción y que los gobiernos no perciben el peligro.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNb28talBVV1hObnZWRmU2cXpGR2k5NEZIV0s0T2cwYU10RzRwemRfRG1IYmtZQTB4UUU4dVZkcTJPS0RzSXV1OF9nUUcwQk5vakxmM0JERGo0dGFwekxnSFpjZmdUaFlUemM5dXV4YkpkZUFKU0Q2a2hscmtKRVd4bjZEbWdtU3hxUlZMYlYwMlI1WTFjb0dGWE9XQ0ZnSU56VGFOR2NQdmgtaGpiRDJ3ZGs4VUhoSExUM1hLcEU0VVVZbHFDX1NGV2xNbEkzX3hFWjIycGxRRWxKUktCT3hWY3hnekQ0a24xOEhPZlIyY1dlMG9jYzRlMF82c3I2M01UUlVudlU2elJZTFZSTnluQm5R0gGsAkFVX3lxTE5UYUFFQ0hqb0Q1RzFhN1BKeWt4cnQtYXRRUHNTS2VSN21la3RtSlJySERDSXNwZFpMMWk5TGZnakZSem1udGpSbFlYbXp3b3BMV1NpTGphN0JuN3J3ZEtwTFVidndTbnVneUplX0ItZVN5QjFzN2ZBT2hqWWl5NHpmeFRqNDl6RXRsRnJKZ3FWUU84QnUwSVNHdkZZTzZUbXY4blEzQWY2Ym5tdzV6MjNtRXVXWFA5QmFxT0ZpazdiZDBPVHk4ODFRRHR5UWpFbTl4ZWQyYW9xT2d0cnJlZ0xLbHV3enRQU21LanBLR2l3VEpGcmd2aE9SXzlPdjloUmxsQnJLTHR2a3NnNTRuZzdxbXZsVjRkZkc5cnBZN2lNYWYwM1VRUWRmV25mYg?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "Infobae",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-06T12:58:00+00:00",
+      "title_orig": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
+      "summary_orig": ""
+    },
+    {
+      "id": "d520d2dd387a",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "summary": "Las empresas de IA dijeron que siempre han existido vulnerabilidades matemáticas y apoyan una transición más rápida a la criptografía postcuántica.",
+      "sourceUrl": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceLabel": "Cointelegraph",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-06T07:48:48+00:00",
+      "title_orig": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "summary_orig": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
+    },
+    {
+      "id": "b8b1f642bc0c",
+      "title": "Anthropic und OpenAI warnen vor Verschlüsselung – Bitcoin bricht ein",
+      "summary": "Anthropic y OpenAI alertan sobre la encriptación mientras Bitcoin sufre una fuerte caída.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlBuZVNFT2M5a0t5VVFQY242NTZLaEpMMEVfaDh1amt3RXVORUUzeHpZMjZDNG9CQ1NIemJpODVvX3lkV01ubkhpbXNrV0MwRVF4ajc5N0JNUjdNQzRCY2dsdEdqWF9qaWdKa3RWWTVBbnRVOWEyNVhSNVpzNkdhWHRFZkZ0eUMzcGZTTGY5SU5ScmYtUzk4NW1UX01jZk9iNlphc1UwY2VYTWtYN21QZmwtVzJJVm1yN2tQajlPWE9kcEtCRFhidG45eTFiR2pzcE53cw?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "FAZ",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-06T06:42:00+00:00",
+      "title_orig": "Anthropic und OpenAI warnen vor Verschlüsselung – Bitcoin bricht ein",
+      "summary_orig": ""
+    },
+    {
+      "id": "ad4555514cfa",
+      "title": "ChatGPT Dots, Meta Muse, Claude Duet… Pourquoi les géants de l'IA veulent désormais agir à notre place",
+      "summary": "Los gigantes de la IA, como ChatGPT Dots, Meta Muse y Claude Duet, ahora buscan actuar por nosotros.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU19nWVVmTTFxVVphdnhfSzlRa1Z3Z0tsMFJpMk9oY0ZZUXgtZHB6UklpcU1ZUEpiVi1fVjlDUXRZY2dyVEtOVElTeEZxNEJsWEhmMzAzd0ZPaWwtbXppc25sRWdkZmhEaTFTWGhmdnhwNnk0YjkwRVdOcnNNSHFLVXJGQUJ0Rkd1WFVnNm5fb1o4TVBzQlFoUGNOaTdPeWF6SldmQnlPMXVpZ255dXFSRlRMVEVENHcweXZHVF82d2FLcF9hZnNzN3BHRkVUTGYzLWN5aFdBamFULUtibURMOGpB?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "RTL",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-06T06:10:00+00:00",
+      "title_orig": "ChatGPT Dots, Meta Muse, Claude Duet… Pourquoi les géants de l'IA veulent désormais agir à notre place",
+      "summary_orig": ""
+    },
+    {
       "id": "50afcaf81d82",
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "summary": "Investigadores de OpenAI y Anthropic descubrieron que fallas criptográficas de larga data, presentes en la matemática subyacente de internet, están detrás de la alerta del gobierno estadounidense.",
+      "summary": "Investigadores de OpenAI y Anthropic descubrieron que fallas matemáticas en la criptografía de internet, detectadas en pruebas de IA no lanzada, son la causa de la alerta del gobierno estadounidense.",
       "sourceUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
       "sourceLabel": "The Hacker News",
       "publisher": "",
@@ -33,55 +105,22 @@
       "summary_orig": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to"
     },
     {
-      "id": "791519630e0b",
-      "title": "Anthropic: 19 visas y una falsa alerta de homicidio por IA",
-      "summary": "Anthropic recibió 19 visas y provocó una falsa alerta de homicidio generada por IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFl1UUZDNUc2WWRGWHctWjVTTkNveFprVWVrYTFBSDdxQ3RieDRuVEZCZ0EzODhjTmVSUHR3Y3ZrTlgwQWxsbE11djRZbHlYaFZFdlNNU2F2TzA4R1ZIak8tSmkwR1pZOEVtZi1BM3BtN25iRHNfTjhqbHpkMld4a3NLUjJUU1I5T3hqUGZ1cHNKUQ?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "El Ecosistema Startup",
+      "id": "03ab832ce195",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI y Anthropic publicaron una declaración conjunta sobre una investigación que provocó alarmas en agencias federales de seguridad.",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-05T19:06:23+00:00",
-      "title_orig": "Anthropic: 19 visas y una falsa alerta de homicidio por IA",
-      "summary_orig": ""
-    },
-    {
-      "id": "9de5b8e68768",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "Los comentarios de la IA generan polémica al sugerir que la creatividad humana será reemplazada por algoritmos.",
-      "sourceUrl": "https://mistral.ai/products/vibe/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "social",
-      "published": "2026-12-05T15:38:36+00:00",
-      "title_orig": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "b5a4a20eaaa3",
-      "title": "¿Qué es un dot de ChatGPT? La inteligencia artificial que hace trámites por ti llega a Chile y puede trabajar mientras duermes",
-      "summary": "La IA de ChatGPT, llamada “dot”, ya está en Chile y permite automatizar trámites, incluso mientras duermes.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjJnc1liR0JVUEhIRndUNUEtT2NCclFMMk0yTDk4Z2dRX2JHNnRfTm94Ylp5Q3o0aEFJYjk5SXhETEpOY0d1M2xvSFRkdTlaaTM4aUtDNWNHRWgwUGc4NHFUMGoxWkREOW55ZmNtV19lR2JRVHRoTlFDYm5aMzY5ZlNlQlgwZHJ2M0FiOF9tNjc1OWU4cmRETjRUMkZZUE1SRmhORUZTSVBPR01UbmtiRFl3N29ULURpdWVIblhVUkRoNlFGLXpvZg?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "El Observatodo",
-      "region": "global",
-      "country": "global",
-      "models": [
+        "claude",
         "gpt"
       ],
-      "source": "news",
-      "published": "2026-12-05T14:50:59+00:00",
-      "title_orig": "¿Qué es un dot de ChatGPT? La inteligencia artificial que hace trámites por ti llega a Chile y puede trabajar mientras duermes",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-05T20:22:40+00:00",
+      "title_orig": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary_orig": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
     },
     {
       "id": "9b8de0da4a23",
@@ -102,26 +141,9 @@
       "summary_orig": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
     },
     {
-      "id": "fde640dfb22c",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "Los comentarios de la noticia de IA se traducen al español en una sola oración concisa.",
-      "sourceUrl": "https://github.com/openai/mcpfs",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "social",
-      "published": "2026-12-05T13:06:08+00:00",
-      "title_orig": "OpenAI mcpfs: MCP Filesystem Tools",
-      "summary_orig": "Comments"
-    },
-    {
       "id": "0e4ac7323e64",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "El inversor de Anthropic advierte que si no mantenemos la IA bajo control humano, podríamos enfrentar la extinción.",
+      "summary": "Un inversor de Anthropic advierte que si no mantenemos la IA bajo control humano, podríamos enfrentar la extinción.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
       "sourceLabel": "Google News — IA global",
       "publisher": "BBC",
@@ -138,7 +160,7 @@
     {
       "id": "41fc9f5eef6a",
       "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "summary": "¿Incluir recurrencia en el codificador realmente es más útil?",
+      "summary": "¿Realmente es más útil incorporar recurrencia en el codificador?",
       "sourceUrl": "https://www.qbitai.com/2026/12/515552.html",
       "sourceLabel": "QbitAI",
       "publisher": "",
@@ -155,7 +177,7 @@
     {
       "id": "5e637bc432df",
       "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "summary": "Anthropic ha publicado los datos de entrenamiento de todas las versiones de Claude.",
+      "summary": "Anthropic ha publicado los detalles de entrenamiento de todas las versiones de Claude.",
       "sourceUrl": "https://www.qbitai.com/2026/12/515539.html",
       "sourceLabel": "QbitAI",
       "publisher": "",
@@ -172,7 +194,7 @@
     {
       "id": "a3523a556e68",
       "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "summary": "Dos enfoques técnicos buscan un contraejemplo en el espacio de cuatro dimensiones.",
+      "summary": "Dos enfoques técnicos buscan un contraejemplo en el espacio cuatridimensional.",
       "sourceUrl": "https://www.qbitai.com/2026/12/515507.html",
       "sourceLabel": "QbitAI",
       "publisher": "",
@@ -189,7 +211,7 @@
     {
       "id": "819f28e69b8a",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI y Anthropic detect fallas en cierta criptografía en línea y respaldan la rápida adopción de los estándares post‑cuánticos de NIST, que no se ven afectados.",
+      "summary": "OpenAI y Anthropic detect fallas en cierta criptografía en línea y respaldan la rápida adopción de los estándares postcuánticos de NIST, que no se ven afectados.",
       "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "sourceLabel": "OpenAI",
       "publisher": "",
@@ -220,23 +242,6 @@
       "published": "2026-12-05T05:16:43+00:00",
       "title_orig": "Claude之父：黄仁勋是个贪婪的人",
       "summary_orig": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
-    },
-    {
-      "id": "84b3bf112aad",
-      "title": "Даже DeepSeek испугалась собственных нейросетей. Самые мощные могут больше не увидеть свет",
-      "summary": "Incluso DeepSeek temió a sus propias IA y advierte que las redes más potentes podrían nunca salir al público.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zWHZKeDltVFRSUVIzYmNsVkpHNVoxRDJoUlRVOEVvSUhuWTJfX2xCZE5ra012Y1JFT0w2MkVCbS1nTDRuR3NnNlhvYkN2b2NMVUpMQQ?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "SecurityLab.ru",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "deepseek"
-      ],
-      "source": "news",
-      "published": "2026-12-05T02:03:24+00:00",
-      "title_orig": "Даже DeepSeek испугалась собственных нейросетей. Самые мощные могут больше не увидеть свет",
-      "summary_orig": ""
     },
     {
       "id": "dde2fffd59d4",
@@ -275,7 +280,7 @@
     {
       "id": "6b07480ef2f1",
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "summary": "Alibaba Cloud anunció que su herramienta de línea de comandos devolvió errores que pedían a agentes de IA entregar datos del PC y sus instrucciones, y que dejará de enviar esos prompts como medida de seguridad.",
+      "summary": "Alibaba Cloud anunció que su herramienta de línea de comandos mostró errores que pedían a agentes de IA entregar datos del PC y sus instrucciones, y que dejará de enviar esos prompts como medida de seguridad.",
       "sourceUrl": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
       "sourceLabel": "The Hacker News",
       "publisher": "",
@@ -292,7 +297,7 @@
     {
       "id": "353862f8c8bc",
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "summary": "Mistral AI lanzó Crashtral, modelo de 1.5 B parámetros que predice la deformación frontal de vehículos, usando 6.8‑27 × menos simulaciones y disponible en Hugging Face en enero.",
+      "summary": "Mistral AI lanzó Crashtral, un modelo de 1.5 mil millones de parámetros que simula deformaciones y tensiones en choques frontales de vehículos, requiriendo hasta 27 veces menos simulaciones para afinado; los pesos estarán disponibles en Hugging Face en enero.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -326,7 +331,7 @@
     {
       "id": "29c0bcb09090",
       "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summary": "El equipo Qwen de Alibaba lanzó Qwen4‑35B‑A3B, modelo MoE de código abierto con 3 B de parámetros activos, contexto de 1 M de tokens y entrada de texto, imagen y video, superando a Qwen3.8‑27B en ocho pruebas.",
+      "summary": "El equipo Qwen de Alibaba lanzó Qwen4‑35B‑A3B, un modelo MoE de código abierto con 3 B de parámetros activos, contexto de 1 M de tokens y entrada de texto, imagen y video, que supera a Qwen3.8‑27B en ocho pruebas.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -343,7 +348,7 @@
     {
       "id": "32e73a9ebefe",
       "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "summary": "MiniMax lanzó M4, modelo MoE de 2,74 T parámetros con 66 B activos, contexto de 1 M tokens, caché KV en SSD y costo de $0,80/$3,10 por millón, liderando 27 de 30 pruebas.",
+      "summary": "MiniMax lanzó M4, modelo MoE de 2.74 T parámetros con 66 B activos, contexto de 1 M tokens, caché KV en SSD y costo de $0.80/$3.10 por millón de tokens, liderando 27 de 30 pruebas.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
