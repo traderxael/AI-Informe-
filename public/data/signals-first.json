@@ -1,79 +1,265 @@
 {
-  "generated_at": "2026-12-08T01:26:28.576665+00:00",
+  "generated_at": "2026-12-08T23:14:43.020598+00:00",
   "count": 20,
   "sources": [
+    "Ars Technica AI",
+    "BleepingComputer",
+    "DeepMind",
+    "Google News — IA Alemania",
     "Google News — IA China (zh)",
-    "Google News — IA Francia",
     "Google News — IA Japón",
-    "Google News — IA LATAM",
     "Google News — IA Rusia",
     "Google News — IA global",
     "Hacker News",
     "MIT Tech Review AI",
     "MarkTechPost",
+    "NVIDIA Blog",
     "OpenAI",
-    "SecurityWeek",
-    "TechCrunch AI",
-    "The Hacker News"
+    "TechCrunch AI"
   ],
   "signals": [
     {
-      "id": "fd0975e6ee15",
-      "title": "Nvidia, OpenAI y Microsoft crean un consorcio de agentes de IA",
-      "summary": "Nvidia, OpenAI y Microsoft forman un consorcio para desarrollar agentes de IA en el ecosistema startup.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWmh0OVVGaHR2N1FBSWJiazkwOHZERUk5dm93dDNvcmZESGpWOEZETWpmU2lYTTlaSGNUSWluNVFxQ1h4dU1XRDZsTTVNY2ViLTJac3NRZ2dUZ3lMRWc5Z1A2YTNHX2p3NVNqaGVyRHZwMXdTM1l0VTgzWE1wMkR4VHZ6am92VmJCd25CMDV1OTR3Zw?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "El Ecosistema Startup",
+      "id": "138018ee7bc6",
+      "title": "Anthropic prohíbe a Claude realizar tareas que podrían romper el cifrado",
+      "summary": "Anthropic prohíbe a Claude ejecutar tareas que podrían romper el cifrado.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "Politico",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-08T22:01:00+00:00",
+      "title_orig": "Anthropic bans Claude from work that could break encryption",
+      "summary_orig": ""
+    },
+    {
+      "id": "3d477309daec",
+      "title": "OpenAI erkennt seltenes Schlussfolgern eines Modells über Trainingsaktualisierungen",
+      "summary": "OpenAI detecta un raro razonamiento de un modelo al inferir sobre actualizaciones de entrenamiento.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1VJREY3MmE1Tlh4N3M5UXQ1WDdkVmpnY3NVZ2tNZGEza2J1bzR0Y3MyMVlSRnd1RnZHcklCUTlYU1hVcFlNb2FHbGpsSGRZVk9Gb1dWblRqNlJkandYSFVCNE45STZxRXplZkVvdmdqVUtkSWdLRUZNOHExVU4wOFZiQ3ZabjdkNEI4?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Unite.AI",
       "region": "west",
       "country": "usa",
       "models": [
         "gpt"
       ],
       "source": "news",
-      "published": "2026-12-07T23:51:49+00:00",
-      "title_orig": "Nvidia, OpenAI y Microsoft crean consorcio de agentes IA",
+      "published": "2026-12-08T21:01:04+00:00",
       "summary_orig": ""
     },
     {
-      "id": "650f1609e45a",
-      "title": "Google, OpenAI y Anthropic han interrumpido sus investigaciones sobre cifrado a petición de las autoridades estadounidenses",
-      "summary": "Google, OpenAI y Anthropic detuvieron sus estudios de cifrado por orden de autoridades estadounidenses.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVGlHVDEyS2xDLWt1MVBrc0VuUXN1aVNXOGoxaThCLTRFb1BPVjBtYWJsYmd5SUo4M1VLOFZRdi1POTBKY2t6NFNLdVotcGxwYXo4aklFd2s4TXVfRWJyZFNCVEdRWFhvTDVqdlRMQVotYnRuVGNURGxlU2tNTWZNNFVyZTkxVVk2U1JKWUpiMXd4SUFwWkNtUXEwQjdFUVJTRWdDUk9wZWNNc2piUkNNVXo0OEkzTEFfYV9BbTgzOHQ3Qld0Mnc?oc=5",
+      "id": "a9fe68453af6",
+      "title": "¿Llamar a ChatGPT en lugar de a un profesional? «La IA no es el mejor profesional»",
+      "summary": "¿Deberías consultar a ChatGPT en vez de a un experto? La IA aún no supera a los profesionales, según Berliner Morgenpost.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUWxGaTZGWVREaXRTaDlxVlo1Vm9IbjFQVzVwbUd1MVFLVlRGcXlwaW9HYWpUMHA1TTlRdmFlaUdYZk1iTnBLdVE0VHA3WXppazFROTZIN0Z6X3VsYlhJMmZfa3dWSjRnYW02UzFQbTdyYThsZ1pEaGNhQTc0bVotNEFCT1k4bUdkWjRUekJlaXl5dzB5aWxwLUtMRjlSQ3YzZWtBXzlsMXBFR1pJYVBDVXBUUFdPVDAzSVQ3QTZRbVZzZG5xTjNWRg?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Berliner Morgenpost",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-08T20:00:00+00:00",
+      "title_orig": "ChatGPT statt Handwerker rufen? „Die KI ist nicht der bessere Handwerker“",
+      "summary_orig": ""
+    },
+    {
+      "id": "0c74f7b722d8",
+      "title": "Anthropic prohíbe el uso de Claude para investigar vulnerabilidades en sistemas de cifrado muy utilizados",
+      "summary": "Anthropic ha añadido barreras para impedir que los usuarios de Claude busquen cómo vulnerar algoritmos de cifrado comunes.",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T19:45:07+00:00",
+      "title_orig": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary_orig": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+    },
+    {
+      "id": "6bc4b238dcda",
+      "title": "El New York Times demanda a SpaceX para impedir que Grok robe noticias en tiempo real",
+      "summary": "El NYT exige que se eliminen todos los modelos Grok entrenados con sus artículos.",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "sourceLabel": "Ars Technica AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "grok"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T19:22:29+00:00",
+      "title_orig": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "summary_orig": "NYT wants all Grok models trained on its articles destroyed."
+    },
+    {
+      "id": "6302e419c0a5",
+      "title": "Ni SpaceX ni Nvidia. Esta es la acción de inteligencia artificial (IA) que compraría después de la salida a bolsa de Anthropic",
+      "summary": "La acción de IA recomendada tras la IPO de Anthropic es otra distinta a SpaceX y Nvidia.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Motley Fool",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-08T18:46:01+00:00",
+      "title_orig": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+      "summary_orig": ""
+    },
+    {
+      "id": "32a73805d662",
+      "title": "Ampliar una respuesta coordinada a las vulnerabilidades críticas",
+      "summary": "OpenAI emplea Codex para gestionar vulnerabilidades, evaluar riesgos en sus productos y probar defensas antes de que existan los parches.",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T18:00:00+00:00",
+      "title_orig": "Scaling a coordinated response to critical vulnerabilities",
+      "summary_orig": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "id": "d889040e2603",
+      "title": "Anthropic bloquea el criptoanálisis asistido por IA ante los temores de debilidad de la ECC",
+      "summary": "Anthropic ha añadido nuevas salvaguardas y actualizado su política de uso para impedir que sus modelos Claude desarrollen técnicas que vulneren la criptografía de curva elíptica.",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "sourceLabel": "BleepingComputer",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T17:56:57-05:00",
+      "title_orig": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "summary_orig": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]"
+    },
+    {
+      "id": "f86062a39cd2",
+      "title": "El ordenador de Perplexity funciona con la computación acelerada de NVIDIA, lo que aumenta la productividad en NVIDIA",
+      "summary": "Perplexity lleva sus agentes a computadoras locales con Perplexity Computer, usando aceleración NVIDIA y modelos Nemotron para integrar conocimientos internos y externos y agilizar tareas.",
+      "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "sourceLabel": "NVIDIA Blog",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "perplexity"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T16:12:03+00:00",
+      "title_orig": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "summary_orig": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automatio"
+    },
+    {
+      "id": "c0db97be5cf3",
+      "title": "Sobre la conferencia de Donald Knuth «Claude y el arte de la programación informática»",
+      "summary": "Los comentarios de la IA revelan que, pese a avances, aún enfrenta desafíos éticos y de precisión en su aplicación.",
+      "sourceUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "social",
+      "published": "2026-12-08T14:48:53+00:00",
+      "title_orig": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "00e8920eed20",
+      "title": "Nano Banana 3 te ofrece un control creativo preciso sobre tus imágenes",
+      "summary": "Nano Banana 3 permite un control creativo preciso y detallado de tus imágenes.",
+      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T14:20:38+00:00",
+      "title_orig": "Nano Banana 3 brings precise creative control to your images",
+      "summary_orig": ""
+    },
+    {
+      "id": "596ad394f8b9",
+      "title": "Demasiado inteligente incluso para su creador. OpenAI ha reflexionado sobre los límites de las capacidades de la inteligencia artificial",
+      "summary": "OpenAI reconoce que su IA ha superado incluso las expectativas de sus propios creadores.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sVTh1bnFJdlkzbDZLV3JsbGlSU1c5OHliMVBrRi1xU1VlekpOMlMzRUs4U19xeU1vbkFEaVJsYVV3ZjhFN3JuUG5RMmlLU2I1UTJDRA?oc=5",
       "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Kursiv Media",
+      "publisher": "SecurityLab.ru",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
         "gpt"
       ],
       "source": "news",
-      "published": "2026-12-07T21:57:13+00:00",
-      "title_orig": "Google, OpenAI и Anthropic остановили исследования шифрования по просьбе властей США",
+      "published": "2026-12-08T09:26:32+00:00",
+      "title_orig": "Слишком умный даже для своего создателя. OpenAI задумалась о пределе возможностей искусственного интеллекта",
       "summary_orig": ""
     },
     {
-      "id": "726dff52c714",
-      "title": "Inteligencia artificial: por qué los servicios secretos estadounidenses habrían pedido a Google, OpenAI y Anthropic que suspendieran sus investigaciones sobre el cifrado",
-      "summary": "Los servicios secretos de EE. UU. habrían pedido a Google, OpenAI y Anthropic detener sus investigaciones sobre cifrado.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYk05OW51eWJIMHZVeFM0bGhSRXhYODlOTG02UWN2eFBQejZWd21vT1pnd1lhNnlaaXhJenQ3TlkxYWRXbWlmTE5pMlBZWFJqVGFLVE9XRS1ZMVhGdUJ0a0JhR3RvbUZiT3Y0dFotRFhWVDlhUGZHLXR6M3FMZnJNV29WN25MeE5aTWxqQ3pDSmdxYTF1RElSV0wxYXNicVhHejVVSjJOb0ZQQlNSbHFQU05vSQ?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "CNews",
+      "id": "cc87b25e8611",
+      "title": "Perplexity mejora y protege la búsqueda con IA gracias a Codex y Daybreak",
+      "summary": "Los usuarios de Perplexity realizan tareas complejas con GPT‑6 Astra y GPT‑6 Sol, mientras sus ingenieros crean software con Codex y Daybreak.",
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
+        "gpt",
+        "perplexity"
+      ],
+      "source": "lab",
+      "published": "2026-12-08T08:00:00+00:00",
+      "title_orig": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary_orig": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
+      "id": "9d8294588bf0",
+      "title": "Millennium amplía el acceso a los modelos y los conocimientos de OpenAI",
+      "summary": "Millennium amplía el acceso a ChatGPT y Codex mediante un acuerdo plurianual, y los ingenieros de OpenAI seguirán colaborando con sus equipos.",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
         "gpt"
       ],
-      "source": "news",
-      "published": "2026-12-07T21:52:24+00:00",
-      "title_orig": "Intelligence artificielle : pourquoi les services secrets américains auraient demandé à Google, OpenAI et Anthropic de suspendre leurs recherches sur le chiffrement",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-08T05:00:00+00:00",
+      "title_orig": "Millennium expands access to OpenAI models and expertise",
+      "summary_orig": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
       "id": "9657ad5e68fd",
-      "title": "CEO de Anthropic: Estados Unidos no puede pausar unilateralmente el desarrollo de la IA a menos que China se sume",
-      "summary": "El CEO de Anthropic afirma que EE. UU. no podrá detener el desarrollo de IA por sí sola, a menos que China también lo haga.",
+      "title": "El director ejecutivo de Anthropic: Estados Unidos no puede suspender unilateralmente el desarrollo de la IA a menos que China participe",
+      "summary": "El CEO de Anthropic afirma que EE. UU. no puede detener solo el desarrollo de IA sin que China también participe.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRTRHbnZCRWI0Zm8tRTlBaWlWakdQVl9IdGRldjhsbW1MZ1hKWUNkMTI4amFZMWVxa2NlMTNuZ0gzdHk0WkxWSWwwd0Y2c2M3ZkxuRzByS2FCYlN5NDc5OG9hMHBDQnN6dXRhdUJQWXBUN0loZy1XeDhteGRCNi1pUFEzaHZ4YlFDWXJoWTJZOXB5YXhKa1ZIUTNyeGozLWlvV1pNTUZibnRqbS1xRzQ2RUZOV2QtRlYwdFB0NjB5RkHSAcMBQVVfeXFMT21xRlQ5VVNrYmwzSzV5Q3piU25YU05YRlhtYXQ0U0tqa3FsSGhyYUF2TU9wemdRbWZYTWNwckVkSi1Bb2VibEo4Z1BfSVBMbWVXLUUtYnllcXB5aFJLbEZ3ejRrSHlveGZIVzJPeFpjY21LLVQyTUl3NGNfVUJmTDhONndvOEJ4UUFscXE2a1RPOW8zQlh0TzlVY0RwbDNPSG0yXzVDcGlaSTVqMzNDazA1QVdHdC1vTGpyWjNWdlhydmNz?oc=5",
       "sourceLabel": "Google News — IA China (zh)",
       "publisher": "美国之音",
@@ -88,94 +274,9 @@
       "summary_orig": ""
     },
     {
-      "id": "a309e17eedca",
-      "title": "Cohere Transcribe 2: reconocimiento de voz de código abierto",
-      "summary": "Los comentarios de la noticia destacan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
-      "sourceUrl": "https://cohere.com/blog/transcribe-2",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "canada",
-      "models": [
-        "cohere"
-      ],
-      "source": "social",
-      "published": "2026-12-07T19:49:54+00:00",
-      "title_orig": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "01fef3f40621",
-      "title": "OpenAI pretende que se desestimen las demandas por tiroteos en escuelas, tras rechazar el juez la solicitud de mantener bajo secreto las conversaciones de ChatGPT",
-      "summary": "OpenAI intenta desestimar las demandas por el tiroteo en la escuela Tumbler Ridge, negando responsabilidad legal tras la negativa de un juez a sellar sus chats de ChatGPT.",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-07T15:47:33+00:00",
-      "title_orig": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary_orig": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-    },
-    {
-      "id": "db6646c43b59",
-      "title": "Cohere actualiza su modelo de transcripción de código abierto y lanza una versión «nano»",
-      "summary": "El modelo de transcripción de Cohere incluye un modo para limpiar el habla, ideal para dictado.",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "canada",
-      "models": [
-        "cohere"
-      ],
-      "source": "lab",
-      "published": "2026-12-07T14:00:00+00:00",
-      "title_orig": "Cohere updates its open source transcription model, launches a nano version",
-      "summary_orig": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
-    },
-    {
-      "id": "b3c6f9c5800b",
-      "title": "El director ejecutivo de Anthropic apoya la pausa de la IA con una condición",
-      "summary": "El CEO de Anthropic respalda la pausa de la IA, siempre que se garantice una regulación clara y responsable.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "Fox Business",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-07T12:22:00+00:00",
-      "title_orig": "Anthropic CEO backs AI pause on one condition",
-      "summary_orig": ""
-    },
-    {
-      "id": "6a94bd8e4138",
-      "title": "El director de Anthropic propone una «moratoria realmente mundial» de la IA, «incluida China», pero reconoce que es poco probable que se dé tal escenario.",
-      "summary": "El director de Anthropic pide una moratoria global de la IA, incluso en China, aunque admite que es poco probable que se logre.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdFBfQUQ1SXdqRHFza1lWQndZMEdZUVRkLWVHS2pXT3MzSmdjMUFheGJPZXJvaUptNVRxaUZOWHRhLWgzMjFmR3Jac2dabHpoMXNlbDhsSlFRMXhSZVJLdFI5dGR2ejdUTHVQelhjWWxSR1diQzZ3Wkd1TDdtV2VtSG5XOXRXMzFIMmJVdVhUbjZxR2dHMHdMSGt0a0pkODF6eDMycTJqSU1zb0RiNXFwNHdUT0lfRTE4cnhzbEcxZEo1VWFGdktLMDFlbmNBUTZFeFAwNjF2dUpnb3luSFRsUF9NSEUzQ0FxR0VNNmpzenNEX1d2NDBRZ2pUdXJlenVEN3BJMEVQdmtpUENseF9BRXJYSDI4eDl1MHUtLTNsXzE0d3BVY1RCMkdmVEJONnNnT1RkT19obzE?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "BFM",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-07T12:21:27+00:00",
-      "title_orig": "Le patron d'Anthropic propose une \"pause véritablement mondiale\" de l'IA, \"incluant la Chine\", mais reconnaît qu'un tel scénario est peu probable",
-      "summary_orig": ""
-    },
-    {
       "id": "c3e2f9fc7676",
       "title": "El director científico de OpenAI: «Debemos establecer un punto de parada»",
-      "summary": "Jakub Pachocki, científico jefe de OpenAI, advierte que el desarrollo descontrolado de IA podría desencadenar una carrera armamentista.",
+      "summary": "Jakub Pachocki, científico jefe de OpenAI, advierte que el desarrollo descontrolado de IA podría desencadenar una peligrosa carrera armamentista.",
       "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "sourceLabel": "MIT Tech Review AI",
       "publisher": "",
@@ -188,60 +289,6 @@
       "published": "2026-12-07T11:21:08+00:00",
       "title_orig": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "summary_orig": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
-    },
-    {
-      "id": "32fe12d25744",
-      "title": "OpenAI y Anthropic confirman fallos criptográficos a medida que los navegadores abandonan P-256",
-      "summary": "Anthropic y OpenAI detectan fallas matemáticas en la criptografía actual mientras los navegadores dejan de usar P‑256.",
-      "sourceUrl": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "sourceLabel": "SecurityWeek",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-07T09:35:00+00:00",
-      "title_orig": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "summary_orig": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek ."
-    },
-    {
-      "id": "56d3cc206fb4",
-      "title": "Ciberseguridad: Anthropic y OpenAI aceleran el cifrado poscuántico",
-      "summary": "Anthropic y OpenAI impulsan el cifrado poscuántico para reforzar la ciberseguridad.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUZjMXkxWVpjaFdQQkRRVFhZTlUwa2JjZGZ4bkhMa3E2TTdKVXZDei1DX0VKSFQtQkwzVVhYaFBIR2hZM296VnFQVUFWSk5TMkl0S2w0N2FjRFZhQTdrRlp3RzdIYUp3cTJtcnBTQnVvZnhwTDE0V3RMUjVyUktfR21CZWk4NDRYY3RZaDl1Nl9DSURKa2prSk13RU9kaXFoVTBfZUR4TkkzclVKdEZ3M1FJaVFHZ2p4YW9HNm1DeHVEYUlHREFZMWVINjg5U1U?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Les Echos",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-06T17:38:51+00:00",
-      "title_orig": "Cybersécurité : Anthropic et OpenAI accélèrent sur le chiffrement post-quantique",
-      "summary_orig": ""
-    },
-    {
-      "id": "50afcaf81d82",
-      "title": "OpenAI y Anthropic confirman la existencia de vulnerabilidades en la criptografía de Internet detectadas durante las pruebas de modelos de IA",
-      "summary": "Investigadores de OpenAI y Anthropic descubrieron que fallas matemáticas en la criptografía de internet, detectadas en pruebas de IA no lanzada, motivaron la alerta del gobierno estadounidense.",
-      "sourceUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "source": "social",
-      "published": "2026-12-05T23:42:30+05:30",
-      "title_orig": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "summary_orig": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to"
     },
     {
       "id": "eb3499cdf196",
@@ -263,7 +310,7 @@
     {
       "id": "819f28e69b8a",
       "title": "Declaración conjunta de OpenAI y Anthropic sobre los últimos avances en criptografía",
-      "summary": "OpenAI y Anthropic detect vulnerabilidades en cierta criptografía en línea y respaldan la rápida adopción de los estándares postcuánticos de NIST, que no se ven afectados.",
+      "summary": "OpenAI y Anthropic detect fallas en cierta criptografía en línea y respaldan la rápida adopción de los estándares postcuánticos de NIST, que no se ven afectados.",
       "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "sourceLabel": "OpenAI",
       "publisher": "",
@@ -280,8 +327,8 @@
     },
     {
       "id": "353862f8c8bc",
-      "title": "Mistral AI lanza Crashtral, un modelo base de simulación de accidentes de 1500 millones de parámetros",
-      "summary": "Mistral AI lanzó Crashtral, modelo de 1.5 B parámetros que simula choques frontales de vehículos, usando 6.8‑27 × menos simulaciones y con pesos abiertos en Hugging Face en enero.",
+      "title": "Mistral AI lanza Crashtral, un modelo fundacional de simulación de accidentes con 1500 millones de parámetros",
+      "summary": "Mistral AI lanzó Crashtral, modelo de 1.5 B parámetros que predice deformación en choques frontales de vehículos, usando 6.8‑27 × menos simulaciones y disponible en Hugging Face en enero.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -298,7 +345,7 @@
     {
       "id": "9d2088865661",
       "title": "Ampliación del acceso a la IA para los funcionarios públicos de California",
-      "summary": "Las agencias estatales y locales de California pueden obtener ChatGPT Enterprise sin tarifa mensual por usuario y con 50 % de descuento en el uso.",
+      "summary": "Las agencias estatales y locales de California pueden obtener ChatGPT Enterprise sin tarifa mensual por usuario y con 50 % de descuento en el uso; soliciten una cotización.",
       "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
       "sourceLabel": "OpenAI",
       "publisher": "",
@@ -311,57 +358,6 @@
       "published": "2026-12-04T16:00:00+00:00",
       "title_orig": "Expanding AI access for California’s public servants",
       "summary_orig": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-    },
-    {
-      "id": "29c0bcb09090",
-      "title": "Alibaba lanza Qwen4-35B-A3B: un modelo MoE de pesos abiertos con un contexto de 1 M",
-      "summary": "El equipo Qwen de Alibaba lanzó Qwen4‑35B‑A3B, un modelo MoE de código abierto con 3 B de parámetros activos, contexto de 1 M de tokens y entrada de texto, imagen y video, superando a Qwen3.8‑27B en ocho pruebas.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "qwen"
-      ],
-      "source": "lab",
-      "published": "2026-12-04T10:50:28+00:00",
-      "title_orig": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summary_orig": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost ."
-    },
-    {
-      "id": "32e73a9ebefe",
-      "title": "Presentamos MiniMax M4: un modelo MoE de peso abierto de 2,74 T diseñado para los límites de los chips",
-      "summary": "MiniMax lanzó M4, modelo MoE de 2,74 T parámetros (66 B activos) con contexto de 1 M tokens, usa SSD para caché KV y cuesta $0,80/$3,10 por millón, liderando 27 de 30 pruebas.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "minimax"
-      ],
-      "source": "lab",
-      "published": "2026-12-04T05:28:03+00:00",
-      "title_orig": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
-      "summary_orig": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost ."
-    },
-    {
-      "id": "6c7d117aaa8b",
-      "title": "Sierra completa 3 meses de trabajo en 2 días con Codex",
-      "summary": "Sierra emplea Codex para crear una plataforma interna de IA que ayuda a los empleados a buscar respuestas, prepararse para reuniones, generar código y más.",
-      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-04T00:00:00+00:00",
-      "title_orig": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary_orig": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     }
   ]
 }
