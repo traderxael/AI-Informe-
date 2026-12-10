@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-08T23:15:46",
+ "generado": "2026-12-10T02:33:46",
  "total_feeds": 33,
- "ok": 33,
+ "ok": 32,
  "vacios": 0,
- "rotos": 0,
+ "rotos": 1,
  "feeds": [
   {
    "nombre": "OpenAI",
    "url": "https://openai.com/news/rss.xml",
-   "items": 1450,
+   "items": 1453,
    "estado": "ok",
    "detalle": ""
   },
@@ -64,7 +64,7 @@
   {
    "nombre": "Hugging Face",
    "url": "https://huggingface.co/blog/feed.xml",
-   "items": 930,
+   "items": 932,
    "estado": "ok",
    "detalle": ""
   },
@@ -120,14 +120,14 @@
   {
    "nombre": "arXiv cs.AI",
    "url": "https://rss.arxiv.org/rss/cs.AI",
-   "items": 901,
+   "items": 474,
    "estado": "ok",
    "detalle": ""
   },
   {
    "nombre": "arXiv cs.CL",
    "url": "https://rss.arxiv.org/rss/cs.CL",
-   "items": 375,
+   "items": 188,
    "estado": "ok",
    "detalle": ""
   },
@@ -169,9 +169,9 @@
   {
    "nombre": "CoinDesk",
    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-   "items": 25,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "error",
+   "detalle": "sin respuesta"
   },
   {
    "nombre": "Cointelegraph",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-12-08T23:15:44"
+  "actualizado": "2026-12-10T02:33:43"
  }
 }
