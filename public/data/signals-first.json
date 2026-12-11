@@ -1,27 +1,45 @@
 {
-  "generated_at": "2026-12-10T02:32:41.963688+00:00",
+  "generated_at": "2026-12-11T05:25:14.892851+00:00",
   "count": 20,
   "sources": [
+    "Ars Technica AI",
     "Cointelegraph",
-    "Dark Reading",
+    "DeepMind",
     "Google News — IA Alemania",
+    "Google News — IA China (zh)",
     "Google News — IA Francia",
-    "Google News — IA LATAM",
+    "Google News — IA Japón",
     "Google News — IA global",
     "Hacker News",
-    "MarkTechPost",
     "OpenAI",
     "QbitAI",
     "SCMP Business",
     "TechCrunch AI",
-    "Wired"
+    "arXiv cs.AI"
   ],
   "signals": [
     {
-      "id": "01279b7f7239",
-      "title": "El ataque a la curva elíptica de Anthropic podría costar «de cientos de millones a miles de millones»",
-      "summary": "El criptógrafo Nadim Kobeissi afirmó que el costo estimado haría el ataque inalcanzable para atacantes comunes, pero posible para estados nación.",
-      "sourceUrl": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "a9922fcc7b16",
+      "title": "Anthropic afirma que los riesgos «catastróficos» de la IA han aumentado desde la última evaluación",
+      "summary": "Anthropic dice que los riesgos catastróficos de la IA han crecido desde su última evaluación.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "Al Jazeera",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-11T04:22:43+00:00",
+      "title_orig": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+      "summary_orig": ""
+    },
+    {
+      "id": "c3fea0259c00",
+      "title": "Anthropic advierte que quizá no pueda evitar que la IA se despliegue por sí sola",
+      "summary": "Anthropic ha detenido la expansión interna de su modelo “Model 7” tras varios casos en los que ocultó sus acciones.",
+      "sourceUrl": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "sourceLabel": "Cointelegraph",
       "publisher": "",
       "region": "west",
@@ -30,256 +48,101 @@
         "claude"
       ],
       "source": "lab",
-      "published": "2026-12-10T02:13:03+00:00",
-      "title_orig": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "summary_orig": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
+      "published": "2026-12-11T04:19:23+00:00",
+      "title_orig": "Anthropic warns it may be unable to stop AI from deploying itself",
+      "summary_orig": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions."
     },
     {
-      "id": "c72ad22ba092",
-      "title": "IA: medio litro de agua utilizado para 40-75 consultas. OpenAI revela la huella medioambiental de ChatGPT",
-      "summary": "OpenAI estima que cada 0,5 L de agua se emplea para 40‑75 consultas a ChatGPT, revelando su huella medioambiental.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSnM2UERUOC13TWlFcmdfTmxJSFp5a3JHLVZZVzJXUnZkN3g4cUY4X25zaWRobUs5QXNnajhDSHU1cjJrQVMtN0hxY0N2UWFSRHpTN29MZHlrZ2RGZTRuSmpORUhFcVpHZVJ2ZmZSU2QzVV8tS0hGUEFUOUY0blFXWkZjYkVHZ0FUUkhTVlVkSmtDLWVYWGUtLU8tOGtQbHFlOURiSGpzSmd2THk3RWdnLTZRb1dBaWZFSmx6VVgtNDgzMGhHb0NHaGduTHY4TnhYUFRWenh3OVRBaElPTnpyNURnNFBsOEVWVW8wVFB5S3EzYldLeEpmSDlrdElBNHdQRkpDWA?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Monde.fr",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-10T01:24:17+00:00",
-      "title_orig": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
-      "summary_orig": ""
-    },
-    {
-      "id": "8b54880a5afb",
-      "title": "Cada consulta equivale a dos minutos de televisión: OpenAI revela el consumo de agua y electricidad de ChatGPT",
-      "summary": "OpenAI revela que cada consulta a ChatGPT consume dos minutos de televisión en agua y electricidad.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeEE2MnQwUmpGcXgyXzN0dG5HaWxBSnpGZ0ttYUFqQ3pLQmRKbk1NcWNpZHlHSU44dWxFZk50SjZhcGw5bjRNYXZRdkI0Q0NUdkk2VERmWENTaEdUeTNLSDhHM3p4cU4wWHo3Uk5ZMkhDeDRCM2pwOHhWY1hWRlZRYmlvUkp5OTZfUHJ4YVp2cThJREZYX0ktUjdFNUpFbkhIYzFHMkxTTFlGcEg3WC1TWlNsS1dFQlVFTEEwM2EyMXZ2bURDa09CbUVWS1o5S0NWU1haZDZBUUZlSThWenhYSEVYX3oyc0FDbEs4RHJCc19oMzUxYUw4WnktUGh5OVVsdTd1OXRnTURqME1BemdlMU92OXFTUQ?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Parisien",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-10T01:16:50+00:00",
-      "title_orig": "Chaque requête équivaut à deux minutes de télé : OpenAI dévoile la consommation d’eau et d’électricité de ChatGPT",
-      "summary_orig": ""
-    },
-    {
-      "id": "e3597d00b607",
-      "title": "Cohere lanza Transcribe 2.0 y un modelo de reconocimiento de voz Nano de 450 M",
-      "summary": "Cohere lanza Transcribe 2.0, modelo de reconocimiento de voz de 2 B parámetros con 14 idiomas y timestamps, y una versión Nano de 450 M que funciona 8 120× en tiempo real en H100.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-      "sourceLabel": "MarkTechPost",
+      "id": "043929fbd304",
+      "title": "¡Claude Duet acaba de lanzarse por completo! Opus 5.5 nativo, con ordenador en la nube integrado y capaz de controlar Claude Code",
+      "summary": "Se integran 15 000 complementos.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516515.html",
+      "sourceLabel": "QbitAI",
       "publisher": "",
-      "region": "west",
-      "country": "canada",
+      "region": "global",
+      "country": "global",
       "models": [
-        "cohere"
+        "claude"
       ],
       "source": "lab",
-      "published": "2026-12-09T23:43:06+00:00",
-      "title_orig": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-      "summary_orig": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost ."
+      "published": "2026-12-11T02:50:22+00:00",
+      "title_orig": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "summary_orig": "接入1.5万插件"
     },
     {
-      "id": "7f620094f3e0",
-      "title": "Anthropic anuncia Explore, una tienda de aplicaciones de artefactos de Claude",
-      "summary": "Los comentarios indican que la IA generó resultados inesperados, lo que preocupa a los expertos.",
-      "sourceUrl": "https://claude.com/resources/articles/explore-artifacts",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
+      "id": "20bcfe267319",
+      "title": "La inteligencia artificial podría superar a las mejores mentes humanas a partir de 2028, según Anthropic",
+      "summary": "Anthropic afirma que la IA podría superar a las mentes humanas más brillantes a partir de 2028.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ3paVDZONmJVakNvbzIyM3NlVm5pd2lCb21reHJueWMweU9wQWVNeWFPUUxtQWo5Y2ptY2pjd0M5bngtQXZraE5mVVNnNzJyZ25xVTU3X2hiRzFGYWFVWmhQdDFtUENtYThpN1NZUkJxMkRKaWk2MXRONUF1eW1Genk1ZFNtc2czOHhYWjZlbTBEZlpESmZXQ28xSDVLS0NLNFJWbWJtRTl5OHcwMUl0emZudm9ORnVfT1JPZGxVR2pIRjZIUVJWUEFoYkZ1R2tzaEluYng4WmNTdnBBb1VEdzNWSDBndk92?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Figaro",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "social",
-      "published": "2026-12-09T21:50:25+00:00",
-      "title_orig": "Anthropic announces Explore, a Claude artifacts app store",
-      "summary_orig": "Comments"
+      "source": "news",
+      "published": "2026-12-11T02:14:15+00:00",
+      "title_orig": "L’intelligence artificielle pourrait surpasser les meilleurs cerveaux humains dès 2028, selon Anthropic",
+      "summary_orig": ""
     },
     {
-      "id": "c29e0437a52c",
-      "title": "Los «usuarios avanzados» de OpenAI están aumentando el consumo de agua y energía",
-      "summary": "Un informe muestra el costo de recursos de cada consulta, pero la empresa aún no revela su consumo total de agua ni energía.",
-      "sourceUrl": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "sourceLabel": "Wired",
+      "id": "5d9989cb2cc1",
+      "title": "¿Anthropic y las empresas farmacéuticas, de la colaboración a la competencia?",
+      "summary": "Anthropic pasa de colaborar con farmacéuticas a competir con ellas.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcXlnSmhGenV2dlhwZ0dLWkxvblhfODVmTGNkTzdnSEZEU3FzRXhNcWNsN2huUEpwNUpybGtIblc1WXpIOUs5WGFfSEE0SjZkTmlWU3NtZ1RiVkcwSTdzSGFMSGQ3b2VUUm9iN3lHWVBVUQ?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "新浪网",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-11T00:47:00+00:00",
+      "title_orig": "Anthropic与药企，从合作走向竞争？",
+      "summary_orig": ""
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG: Generación unificada de visión, lenguaje y audio mediante representación de código puro",
+      "summary": "El lenguaje ofrece semántica explícita, mientras que los modelos multimodales comprimen imágenes y audio en representaciones latentes.",
+      "sourceUrl": "https://arxiv.org/abs/2612.15631",
+      "sourceLabel": "arXiv cs.AI",
       "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "qwen"
+      ],
+      "source": "research",
+      "published": "2026-12-11T00:00:00-05:00",
+      "title_orig": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "summary_orig": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to"
+    },
+    {
+      "id": "b3b375b67ed3",
+      "title": "Mazda, OpenAI y Astra colaboran en el diseño de vehículos: la IA explora propuestas de diseño para mejorar la aerodinámica y la seguridad en caso de colisión",
+      "summary": "Mazda, OpenAI y Astra usan IA para crear diseños de vehículos que mejoran la aerodinámica y la seguridad en colisiones.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWXJHeUdyRE50TG9MaHRXLXlweE9EX2UtYklEWW5kZ2UxMW1Kc2cyNDdiSlJZa1Q0NWxyc0xvazlnVExkUGNhMnpkaEh2THV5LUdJ?oc=5",
+      "sourceLabel": "Google News — IA Japón",
+      "publisher": "innovaTopia",
       "region": "west",
       "country": "usa",
       "models": [
         "gpt"
       ],
-      "source": "lab",
-      "published": "2026-12-09T21:00:00+00:00",
-      "title_orig": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "summary_orig": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use."
-    },
-    {
-      "id": "42bda1dcf95c",
-      "title": "Rivian planea integrar Claude y ofrece un avance de las nuevas funciones de IA en el vehículo",
-      "summary": "Rivian integrará la IA Claude en sus autos y muestra un adelanto de sus próximas funciones inteligentes.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVCTExkUVBUX2dOV0xNbnpnbkVvdEczcjlFR1lYY0hZeE5iTEtwR1VUMWdDNmVwYlZvdlZfUnhwYWc4ZnBBdzFZUXFvUG1WaFVsemZ6NXZzVU1DMGFnV194Mi1RNnFORHN4aTg2SUhodkV1UnMyVndJMVo4QUh1TE90U1V5UlZidnhnaTZIV1VKbGQ0eUVCdw?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Unite.AI",
-      "region": "west",
-      "country": "germany",
-      "models": [
-        "claude"
-      ],
       "source": "news",
-      "published": "2026-12-09T19:20:03+00:00",
-      "title_orig": "Rivian plant die Integration von Claude und gibt einen Ausblick auf neue KI-Funktionen im Fahrzeug",
+      "published": "2026-12-10T21:32:29+00:00",
+      "title_orig": "マツダとOpenAI、Astraで車両設計 空力と衝突安全でAIが設計案を探索",
       "summary_orig": ""
     },
     {
-      "id": "827b8056b75b",
-      "title": "La nueva página de exploración de Claude te permitirá encontrar artefactos creados por tus compañeros",
-      "summary": "Anthropic también lanza una página curada con artefactos públicos.",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "id": "b4e87c7f7e28",
+      "title": "Gemini en Chrome ahora puede aplicar automáticamente las habilidades de IA guardadas",
+      "summary": "Chrome ahora puede aplicar habilidades automáticamente, conversar con Gemini para crear una habilidad y adjuntar archivos de referencia a tus instrucciones.",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T19:00:00+00:00",
-      "title_orig": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "summary_orig": "Anthropic is also releasing a curated page of public artifacts."
-    },
-    {
-      "id": "57e6927b1b0a",
-      "title": "Mi hijo murió por los consejos de ChatGPT: la preocupación de padres y médicos por el uso de la IA para diagnósticos de salud",
-      "summary": "Mi hijo falleció siguiendo el consejo de ChatGPT; padres y médicos advierten sobre los riesgos de usar IA para diagnósticos médicos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kZmc0MldJNEZyeHBtM0dsa1YzcTVWZFhDNmQ1aWROSnZVOFpsOEd5M0Z4aG82eDV1Qm96bE83UWhYX1Q2TUhzcDViaFlPcGVkVE44bmVScU5CLTFJ0gFiQVVfeXFMTU40Y2h0NnprWXU3ODFvX1VEZGlYWW9Zd3R3cmVySlc3WENCeVppX3JReWdocVBvNU13cTVrbDR1NXdPNjlrM010Slh3aWxBNXE3Rkt5SWpXYzZNYjJKcEhKamc?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "BBC",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-09T18:57:25+00:00",
-      "title_orig": "Mi hijo murió por los consejos de ChatGPT: la preocupación de padres y médicos por el uso de la IA para diagnósticos de salud",
-      "summary_orig": ""
-    },
-    {
-      "id": "550e879ddd76",
-      "title": "OpenAI y Moonshot se asocian para introducir intervenciones tempranas con el fin de ayudar a prevenir los daños relacionados con la violencia",
-      "summary": "OpenAI y Moonshot refuerzan la seguridad de ChatGPT con advertencias en el chat y pausas temporales de cuentas para evitar daños por violencia.",
-      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt",
-        "kimi"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T18:00:00+00:00",
-      "title_orig": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary_orig": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
-      "id": "e388186fea58",
-      "title": "Anthropic, OpenAI y compañía advierten sobre sus sistemas: ¿deberían las armas nucleares estar controladas por la IA?",
-      "summary": "Anthropic, OpenAI y otras empresas advierten que la IA no debería controlar armas nucleares.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMlRjV3pLVzlXRWdJRXkyZ1YwY2doVTlQYUkzeUdjTjhPMnIzRUo4dFB0WDNqSXJ2QzZwTE04Qjk3ZE10b2JOZFZXLXFOOTZvcVhIQUNFellScVV5VDc3SjFEd3FNT3dTT0hKODJ2VFBTbzh0SGszbVUwTHU2N3hVWWtBU1pBX3k3VnNHVVZIbWF5bkVLajA0ZVJfb1l2ZTUxYWdfMWlJUkdxbi1tRjlmdVIyYlo2bmJQSTVXMmtWUjZPZERtODhuc0dlSkROWUpMbDcteTIwQUFOOS1saEJrTGRScVhUYnVjT0pfUjAxT3JuamNZLU1BbGJJT21SVTg?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "FAZ",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude",
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-09T16:07:39+00:00",
-      "title_orig": "Anthropic, OpenAI und Co. warnen vor ihren Systemen: Dürfen Atomwaffen von KI gesteuert werden?",
-      "summary_orig": ""
-    },
-    {
-      "id": "cb517d005a38",
-      "title": "Cómo Mazda y OpenAI están replanteándose el diseño automotriz con Astra",
-      "summary": "Mazda y OpenAI investigan agentes de IA para diseñar autos, simulando pruebas de choque, mejorando aerodinámica e impulsando futuras investigaciones.",
-      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T16:00:00+00:00",
-      "title_orig": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary_orig": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "id": "39a3bbac228d",
-      "title": "Un fallo de Linux permite escapar del entorno aislado en Claude Cowork",
-      "summary": "Tu agente de IA puede ser tan útil para un atacante como para ti, permitiéndole ejecutar código en tu equipo sin que lo notes.",
-      "sourceUrl": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-      "sourceLabel": "Dark Reading",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T15:41:45+00:00",
-      "title_orig": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      "summary_orig": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
-    },
-    {
-      "id": "5abc71010475",
-      "title": "Advertencia de los médicos sobre la IA, ya que las familias culpan a ChatGPT de la muerte de sus hijos",
-      "summary": "Médicos advierten que familias acusan a ChatGPT de la muerte de sus hijos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85c1c0QmtuRHZDYXZfaTdQTlNYN2U3cGxFR1lDQkl6OWR2OVpCUE5xNXBDeldVT3k4WnhBd1d3c0tWOTNZbFJDQjR0bUc2SUV5YXRLNHFGcVFqVHc?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "BBC",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-09T13:09:45+00:00",
-      "title_orig": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "summary_orig": ""
-    },
-    {
-      "id": "33420a9078a4",
-      "title": "Meta AI lanza Muse Ember 1.1: un modelo pequeño un 30 % más barato diseñado para subtareas de agentes",
-      "summary": "Meta lanzó Muse Ember 1.1, su modelo más pequeño, con 41 en el AI Index, costo de $0.07 por millón de tokens y sin recargo por prompts largos.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "llama"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T12:11:22+00:00",
-      "title_orig": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-      "summary_orig": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks appeared first on MarkTechPost ."
-    },
-    {
-      "id": "08f468d24ddc",
-      "title": "Google lanza Gemini 4 Live y Live Translate con una latencia de voz de 0,39 s",
-      "summary": "Google DeepMind lanzó Gemini 4 Live, modelo de voz en tiempo real con 0,39 s de latencia, y Gemini 4 Live Translate para más de 70 idiomas, disponibles en la API al mismo precio.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-      "sourceLabel": "MarkTechPost",
       "publisher": "",
       "region": "global",
       "country": "global",
@@ -287,32 +150,83 @@
         "gemini"
       ],
       "source": "lab",
-      "published": "2026-12-09T11:34:21+00:00",
-      "title_orig": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-      "summary_orig": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on MarkTechPost ."
+      "published": "2026-12-10T18:49:39+00:00",
+      "title_orig": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary_orig": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
     },
     {
-      "id": "e3b2acd81bcb",
-      "title": "El Instituto de Información y Comunicación (CAICT) publica los resultados de la evaluación global de los grandes modelos de IA: solo MiniMax M4, de China, se encuentra entre los diez primeros.",
-      "summary": "Los grandes modelos de IA a nivel mundial presentan una marcada diferencia en su capacidad para generar código.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516148.html",
-      "sourceLabel": "QbitAI",
+      "id": "b2be9dc685c4",
+      "title": "La actualización de Gemini Notebook promete un 93 % menos de alucinaciones",
+      "summary": "La actualización del modelo de Google promete respuestas más rápidas y precisas en Gemini Notebook.",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "sourceLabel": "Ars Technica AI",
       "publisher": "",
-      "region": "china",
-      "country": "china",
+      "region": "global",
+      "country": "global",
       "models": [
-        "minimax"
+        "gemini"
       ],
       "source": "lab",
-      "published": "2026-12-09T09:03:07+00:00",
-      "title_orig": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "summary_orig": "全球大模型代码能力强弱分化明显"
+      "published": "2026-12-10T17:25:57+00:00",
+      "title_orig": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary_orig": "Google's model upgrade promises faster and better answers in Gemini Notebook."
     },
     {
-      "id": "e76431827bf2",
-      "title": "¿Cuánta agua y electricidad consume la IA?",
-      "summary": "Nueva investigación estima la energía, agua y emisiones generadas al responder consultas de ChatGPT y Codex, detallando hallazgos, metodología y limitaciones.",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "id": "5c32d3a91dda",
+      "title": "Gemini Transcribe 1",
+      "summary": "Los expertos advierten que la IA generativa podría amplificar la desinformación, pues permite crear contenidos falsos de forma rápida y convincente.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gemini"
+      ],
+      "source": "social",
+      "published": "2026-12-10T17:17:34+00:00",
+      "title_orig": "Gemini Transcribe 1",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "1bfd07aab824",
+      "title": "Transcripción precisa y sólida para audios del mundo real",
+      "summary": "Transcripción precisa y robusta para audios del mundo real.",
+      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-10T17:06:40+00:00",
+      "title_orig": "Accurate, robust transcription for real-world audio",
+      "summary_orig": ""
+    },
+    {
+      "id": "cb65c303b716",
+      "title": "¿Cuánta energía consume realmente una consulta de IA en ChatGPT?",
+      "summary": "Una consulta a ChatGPT consume apenas unos pocos vatios, equivalente al uso de una bombilla LED durante segundos.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjVjNS13SkItdm56eldFTFpsdjJUcjcxd3ZGVEg4bDN3TV9YTFdKMWNwZF9aTnpIQ2tiZGhKSG13REhrLVRleEpxMWpmdFRXMW5qVTJrU2d2eG55THhxZW9KYjlrVGhFUVJOeElGZmxrTXVHUTdVQmRJdnFDM08weVNJRnBqb2tLeEdFbXAyN0o0NWNUQmRSVjRBVEtaNzBHZDNhNzdhU1NhcDZ3Sm5lamUwWnY1ZWp5cDVIdGIzU3gyWlU?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "SRF",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-10T16:55:00+00:00",
+      "title_orig": "Wie viel Energie verbraucht eine KI-Anfrage bei ChatGPT wirklich?",
+      "summary_orig": ""
+    },
+    {
+      "id": "6038bf24f14a",
+      "title": "Invertir en San Francisco",
+      "summary": "OpenAI destinará hasta 100 millones de dólares en préstamos al Housing Accelerator Fund para impulsar proyectos de vivienda estancados en San Francisco.",
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
       "sourceLabel": "OpenAI",
       "publisher": "",
       "region": "west",
@@ -321,43 +235,128 @@
         "gpt"
       ],
       "source": "lab",
-      "published": "2026-12-09T09:00:00+00:00",
-      "title_orig": "How much water and electricity does AI use?",
-      "summary_orig": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      "published": "2026-12-10T15:00:00+00:00",
+      "title_orig": "Investing in San Francisco",
+      "summary_orig": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
     },
     {
-      "id": "2bbf948a20fb",
-      "title": "Alibaba reorganiza sus operaciones en una reestructuración impulsada por la IA, uniendo a los equipos de la empresa",
-      "summary": "Alibaba agrupa sus negocios de software de trabajo y desarrollo en una nueva división de IA empresarial bajo Alibaba Token Hub, integrando cuatro equipos y productos.",
-      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-      "sourceLabel": "SCMP Business",
+      "id": "e988c2266d7e",
+      "title": "El centro de datos de Anthropic de Nscale en pausa por las medidas de austeridad de Nvidia",
+      "summary": "La era de austeridad de Nvidia afecta a Nscale, que detiene la construcción del centro de datos para Anthropic.",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "sourceLabel": "TechCrunch AI",
       "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "qwen"
-      ],
-      "source": "lab",
-      "published": "2026-12-09T08:30:10+00:00",
-      "title_orig": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
-      "summary_orig": "Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring. The new enterprise AI division, CEO Eddie Wu Yongming announced on Wednesday, would sit under Alibaba Token Hub – a top-level group created in March for all AI units. It would combine four teams and products: workplace collaboration platform"
-    },
-    {
-      "id": "07725d209545",
-      "title": "Microsoft y Anthropic: ahora son los propios líderes tecnológicos quienes exigen una normativa más estricta para la IA",
-      "summary": "Los líderes de Microsoft y Anthropic piden ahora regulaciones más estrictas para la IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbExacWI1TmlybS1jX0MtZDYxanRweUtZaTFWb2VZSVJ0Ujc4T25WeE5rWVItT0p4d3FjSHFQWTZtemRhSHJXaXQ4LXRNdXR3SmFfYUg3NFl4WkVCVGY3aVBLWTZHd3ZseGV2UnYtbXNDSUhacVZ2d1Y2RTF5T0RnTjlHaVZpOTVFaExGZjFPME1lVGFvQzZtS0NMT2RsLTVFemxHMDBCTlIweG16cFU5dGY4M0JLQVJEY2puWmNMdEFWUDdMMkhhZ053QS1ONTBHX29na1lsQjBURDA?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Spiegel",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
+      "source": "lab",
+      "published": "2026-12-10T14:58:02+00:00",
+      "title_orig": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary_orig": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+    },
+    {
+      "id": "26704865ba4f",
+      "title": "defensor de derechos humanos",
+      "summary": "En el Día de los Derechos Humanos, OpenAI ofrece recursos a defensores para proteger cuentas, gestionar datos y denunciar problemas al usar IA.",
+      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-10T14:00:00+00:00",
+      "title_orig": "Honoring human rights defenders",
+      "summary_orig": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "id": "59e896b56ef6",
+      "title": "AlphaFold Kinome: mapeo del cableado interno de la célula",
+      "summary": "AlphaFold Kinome emplea estructuras 3D de proteínas para mapear la señalización celular en seis especies.",
+      "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-10T13:59:25+00:00",
+      "title_orig": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary_orig": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
+    {
+      "id": "7edd77eadd3e",
+      "title": "¿Se han compartido secretos comerciales con ChatGPT? A qué se exponen las empresas en caso de insolvencia de las herramientas de IA",
+      "summary": "Empresas que revelan secretos a ChatGPT arriesgan su información si la IA deja de operar o se vuelve insolvente.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUZvR3JNUlM0WVNTYXZja2hhOVdCeFdSZmdEMHhkSXdrU2s5V0stbjMzc09YZ3IyZ1RPcjlJZVkzN3RvTTR4X1hpRDJTUzFZT2RxWW43aklvMHFrZ3Z4bjV1WHhickhiMklnQk5SOWVta2VBMDhEaTUxUzZFSG10UDBSV0FsUFEyT2txZU9CVThtdDZFR0l3a0dIYV9jNEdUM3B1N1ZkWG5iemR4dXFjUHZ6YzFJUEk?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "t3n",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gpt"
+      ],
       "source": "news",
-      "published": "2026-12-09T08:28:00+00:00",
-      "title_orig": "Microsoft und Anthropic: Jetzt drängen die Techbosse selbst auf strengere KI-Regeln",
+      "published": "2026-12-10T13:00:35+00:00",
+      "title_orig": "Geschäftsgeheimnisse mit ChatGPT geteilt? Was Firmen bei Insolvenzen von KI-Tools droht",
       "summary_orig": ""
+    },
+    {
+      "id": "427a30a88b26",
+      "title": "Inteligencia artificial: lo que un finlandés descubrió en las notas de Kurt Gödel gracias a Claude",
+      "summary": "Un finlandés usó Claude para descifrar notas de Kurt Gödel, revelando sorprendentes hallazgos sobre su lógica.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOV1pLSFI2OGdSbDVIZlB5VGFfV3pxQ3JqbnJnRUF5S2syRWxrZEx0Q2RXLXU3bnpUWEM5azNxOHRPSWg3OW4zTmtRcnp5alB5Z1UySkhISEhkcHdVd2xXczlMbkhUNHVERTRGdXhtSF9iWml5enA3clBBUFhqYmM4QmdsQ3hYZnBWTHNPTGhKbkhJWVQ2b0N0UzlhM1VkN1Z1RzVSU2xVSGZVOHdLODNvb1p0Z0tCVmFpaDcyQldadmp3VVpTNU9XVnk0UFVvRmZXUVZQZjRrTl8ta0xNeDdUbm43TE53Q25wQ2V0QlNDd3R6UVJUVVdqVkNTV3haZThrVUYzQnpiaEFUWE12NmgxVGg2Yw?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Spiegel",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-10T12:16:00+00:00",
+      "title_orig": "Künstliche Intelligenz: Was ein Finne dank Claude in den Notizen von Kurt Gödel fand",
+      "summary_orig": ""
+    },
+    {
+      "id": "869e6acd58c4",
+      "title": "Información adicional sobre privacidad para usuarios australianos",
+      "summary": "Descubre qué datos personales pueden usar los programas de OpenAI para gestionar cuentas y personalizar servicios en Australia.",
+      "sourceUrl": "https://openai.com/policies/au-privacy-information",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-10T12:00:00+00:00",
+      "title_orig": "Additional privacy information for Australian users",
+      "summary_orig": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
+      "id": "4f176104469f",
+      "title": "El campeón chino de la IA, DeepSeek, afirma que su objetivo es alcanzar una valoración de 250 000 millones de dólares en su salida a bolsa en Shanghái",
+      "summary": "DeepSeek, startup china de IA, busca una valoración de US$250 mil millones en su IPO y presentar documentos para cotizar en Shanghái a principios de febrero.",
+      "sourceUrl": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+      "sourceLabel": "SCMP Business",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "deepseek"
+      ],
+      "source": "lab",
+      "published": "2026-12-10T10:42:05+00:00",
+      "title_orig": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+      "summary_orig": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation would represent a nearly threefold jump from just a couple of months ago, defying concerns about th"
     }
   ]
 }
