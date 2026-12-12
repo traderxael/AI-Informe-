@@ -1,0 +1,938 @@
+{
+  "fecha": "2026-12-12",
+  "generado": "2026-12-12T05:17:11.553186+00:00",
+  "api": "https://api.fxtwitter.com",
+  "trends_x": [],
+  "total_viral": 24,
+  "resumen_por_tema": {
+    "politica": 2,
+    "producto": 6,
+    "lanzamiento": 7,
+    "otros": 5,
+    "investigacion": 1,
+    "china": 1,
+    "seguridad": 1,
+    "mercado": 1
+  },
+  "resumen_por_etiqueta": {
+    "ia": 10,
+    "china-ai": 3,
+    "tech": 11
+  },
+  "viral": [
+    {
+      "id": "2130347339936088108",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌\n\nIt turns image generation into a true editing workflow. No more starting over just to refine one small detail.\n\nSo, what exactly can it do?\n\n— E",
+      "views": 1532400,
+      "likes": 1824,
+      "reposts": 129,
+      "url": "https://x.com/GoogleAI/status/2130347339936088108",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130346950679474176/img/JfQu9SoSqwJjPeQR.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130346950679474176/img/JfQu9SoSqwJjPeQR.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:02:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "politica"
+    },
+    {
+      "id": "2131469139361530342",
+      "autor": "bindureddy",
+      "avatar": "https://pbs.twimg.com/profile_images/2019406331955015683/XHe0v8Gq_200x200.jpg",
+      "texto": "🚀 BOOM!  GPT Astra 6.3 Is Here!!\n\nNow to see if it beats Neon and Fable\n\nRolling out on ChatLLM and coming to Livebench soon",
+      "views": 1249674,
+      "likes": 559,
+      "reposts": 17,
+      "url": "https://x.com/bindureddy/status/2131469139361530342",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 19:20:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "bindureddy",
+      "tema": "producto"
+    },
+    {
+      "id": "2130971078004724007",
+      "autor": "Alibaba_Qwen",
+      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg",
+      "texto": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transfor",
+      "views": 620530,
+      "likes": 9590,
+      "reposts": 991,
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Dec 10 10:21:11 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Alibaba_Qwen",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129650503659483168",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "SubQ Savant 1.4 is now available in OpenCode\n\n4M Context\nMulti-modal\nNo training on data\n\nFree for the next few days",
+      "views": 608212,
+      "likes": 5526,
+      "reposts": 180,
+      "url": "https://x.com/opencode/status/2129650503659483168",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 18:53:41 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2130335640760062113",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "Jensen Huang is a longtime Perplexity user for his own research.\n\nNow @NVIDIA teams use Computer to build pricing dashboards, prep executive keynotes, and pull cited briefings.\n\n\"It makes no sense to me that there's a CEO in the world who's not using Perplexity,\" Jensen says.",
+      "views": 301713,
+      "likes": 1647,
+      "reposts": 148,
+      "url": "https://x.com/perplexity_ai/status/2130335640760062113",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130335476888604672/img/PgapjHMs9dnlUvaC.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130335476888604672/img/PgapjHMs9dnlUvaC.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 16:16:11 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2130794494970769689",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now officially use your Google Ultra plan in OpenCode\n\nthis gives you access Gemini Neon, Hydrogen, Carbon and Flash",
+      "views": 293086,
+      "likes": 5019,
+      "reposts": 182,
+      "url": "https://x.com/opencode/status/2130794494970769689",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 09 22:39:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130716914465042700",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "DeepSeek Flash Ultra Fast is now available in OpenCode API\n\nlook how fast it is",
+      "views": 249366,
+      "likes": 3414,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2130716914465042700",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:31:13 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2129969714910884194",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
+      "views": 182637,
+      "likes": 2014,
+      "reposts": 41,
+      "url": "https://x.com/opencode/status/2129969714910884194",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 16:02:07 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2130710782535249963",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "Introducing multiplayer for Teammates.\n\nMultiple Teammates can now work together in the same chat.\n\nThey share context, hand off tasks, and review each other alongside coworkers invited to the Project.",
+      "views": 181022,
+      "likes": 421,
+      "reposts": 48,
+      "url": "https://x.com/perplexity_ai/status/2130710782535249963",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130710728705536001/img/ffsXpWuXKXXvgj_U.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130710728705536001/img/ffsXpWuXKXXvgj_U.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:06:51 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130354508513657010",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Muse Ember 1.1 from Meta is now available in OpenCode.\n\nA lightweight model built for agentic coding tasks. Free until midnight December 15",
+      "views": 179628,
+      "likes": 3474,
+      "reposts": 110,
+      "url": "https://x.com/opencode/status/2130354508513657010",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 17:31:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2129781908368441380",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long",
+      "views": 126748,
+      "likes": 1867,
+      "reposts": 179,
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 07 03:35:51 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131059553689280603",
+      "autor": "MicrosoftAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2112590524376825856/xbY9DiiU_200x200.jpg",
+      "texto": "MAI Code 2.1 hits AA Coding Index at 6th position. On par with GPT 6.2 Astra at 1/10th the cost per task. Another fantastic example of the MAI hill-climbing machine on the price-performance frontier. We’re bringing it to developers through GitHub Copilot and Microsoft Foundry ver",
+      "views": 122119,
+      "likes": 1855,
+      "reposts": 157,
+      "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 10 16:12:45 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "microsoftAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131442151129018728",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now give the gift of OpenCode Go",
+      "views": 82394,
+      "likes": 1440,
+      "reposts": 48,
+      "url": "https://x.com/opencode/status/2131442151129018728",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131441885767954433/img/sd6gvIdGyGDhtqT7.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131441885767954433/img/sd6gvIdGyGDhtqT7.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 17:33:03 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2129327459401089461",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "It’s the season of change. Try coding just for fun 💻\nhttps://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "views": 79769,
+      "likes": 322,
+      "reposts": 24,
+      "url": "https://x.com/github/status/2129327459401089461",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 05 21:30:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "politica"
+    },
+    {
+      "id": "2130398686069035060",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "🆕  Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard.\n\nCopilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max.\nhttps://docs.github.com/en/copilot/concepts/models/copilot",
+      "views": 70916,
+      "likes": 385,
+      "reposts": 43,
+      "url": "https://x.com/github/status/2130398686069035060",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 20:26:42 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131074264480526708",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments across @Google and beyond.\n\nSo what’s the difference between the models? Let’s break it down 👇\n\n— Gem",
+      "views": 65876,
+      "likes": 771,
+      "reposts": 64,
+      "url": "https://x.com/GoogleAI/status/2131074264480526708",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131072989709889536/img/J8FN_8o7qSBSK0pd.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131072989709889536/img/J8FN_8o7qSBSK0pd.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 17:11:12 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131399907919426034",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Happy Friday 🎉 Here’s a look at this week’s announcements:\n\n— Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n— AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one ",
+      "views": 62393,
+      "likes": 560,
+      "reposts": 27,
+      "url": "https://x.com/GoogleAI/status/2131399907919426034",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 14:45:12 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "producto"
+    },
+    {
+      "id": "2130347341739659403",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @GoogleAIStudio, @antigravity, the Gemini API, Gemini for business, and more. Features, limits, and availability vary by product, country, and plan (18+). Learn more and see where to",
+      "views": 60983,
+      "likes": 100,
+      "reposts": 4,
+      "url": "https://x.com/GoogleAI/status/2130347341739659403",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130347159274840064/img/tZ4NEHKEOkrZ5GTM.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130347159274840064/img/tZ4NEHKEOkrZ5GTM.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:02:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130054234397896732",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.\n\nAgents now perform nearly all our security operations work, with human approval enforced for consequential actions like quarantining a laptop.\n\nhttps://www.perplexity.ai/hub/blog/how",
+      "views": 58668,
+      "likes": 386,
+      "reposts": 32,
+      "url": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 21:37:58 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2129279641105883283",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "As AI agents write more code, teams need help reviewing pull requests. Find out how GitHub Copilot combines independent AI agents to catch more bugs, reduce false positives, and balance quality, speed, and cost. ⬇️\nhttps://github.blog/ai-and-ml/github-copilot/more-agents-fewer-bl",
+      "views": 56633,
+      "likes": 278,
+      "reposts": 19,
+      "url": "https://x.com/github/status/2129279641105883283",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 05 18:20:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2129694876358836288",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Two new open source projects are helping developers build, share, and grow together.\n\nLearn about Replica and the Open Source Accessibility Framework ⬇️\nhttps://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "views": 56228,
+      "likes": 240,
+      "reposts": 30,
+      "url": "https://x.com/github/status/2129694876358836288",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 21:50:00 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "mercado"
+    },
+    {
+      "id": "2129647061729468802",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "What if your agent session kept going after you close the window?\n\nThe open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇\nhttps://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-",
+      "views": 55282,
+      "likes": 274,
+      "reposts": 47,
+      "url": "https://x.com/github/status/2129647061729468802",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 18:40:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2130170589197611136",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "It's been an exciting few days since the launch of MiniMax M4. \n \nWe look forward to bringing M4 to more users around the world. If you're interested in partnering with us, we'd love to hear from you.  \n\nHere's a quick note on MiniMax M4 and where to access it today ↓",
+      "views": 54499,
+      "likes": 789,
+      "reposts": 44,
+      "url": "https://x.com/MiniMax_AI/status/2130170589197611136",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 05:20:19 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129970317103960224",
+      "autor": "runwayml",
+      "avatar": "https://pbs.twimg.com/profile_images/1999115192232292353/zOq5-uwB_200x200.jpg",
+      "texto": "HappyWan is here.\n\nNow available in Runway.",
+      "views": 51979,
+      "likes": 319,
+      "reposts": 32,
+      "url": "https://x.com/runwayml/status/2129970317103960224",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 07 16:04:31 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "RunwayML",
+      "tema": "producto"
+    }
+  ],
+  "viral_ia": [
+    {
+      "id": "2130347339936088108",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌\n\nIt turns image generation into a true editing workflow. No more starting over just to refine one small detail.\n\nSo, what exactly can it do?\n\n— E",
+      "views": 1532400,
+      "likes": 1824,
+      "reposts": 129,
+      "url": "https://x.com/GoogleAI/status/2130347339936088108",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130346950679474176/img/JfQu9SoSqwJjPeQR.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130346950679474176/img/JfQu9SoSqwJjPeQR.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:02:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "politica"
+    },
+    {
+      "id": "2131469139361530342",
+      "autor": "bindureddy",
+      "avatar": "https://pbs.twimg.com/profile_images/2019406331955015683/XHe0v8Gq_200x200.jpg",
+      "texto": "🚀 BOOM!  GPT Astra 6.3 Is Here!!\n\nNow to see if it beats Neon and Fable\n\nRolling out on ChatLLM and coming to Livebench soon",
+      "views": 1249674,
+      "likes": 559,
+      "reposts": 17,
+      "url": "https://x.com/bindureddy/status/2131469139361530342",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 19:20:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "bindureddy",
+      "tema": "producto"
+    },
+    {
+      "id": "2130971078004724007",
+      "autor": "Alibaba_Qwen",
+      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_200x200.jpg",
+      "texto": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transfor",
+      "views": 620530,
+      "likes": 9590,
+      "reposts": 991,
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Dec 10 10:21:11 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Alibaba_Qwen",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129650503659483168",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "SubQ Savant 1.4 is now available in OpenCode\n\n4M Context\nMulti-modal\nNo training on data\n\nFree for the next few days",
+      "views": 608212,
+      "likes": 5526,
+      "reposts": 180,
+      "url": "https://x.com/opencode/status/2129650503659483168",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 18:53:41 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2130335640760062113",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "Jensen Huang is a longtime Perplexity user for his own research.\n\nNow @NVIDIA teams use Computer to build pricing dashboards, prep executive keynotes, and pull cited briefings.\n\n\"It makes no sense to me that there's a CEO in the world who's not using Perplexity,\" Jensen says.",
+      "views": 301713,
+      "likes": 1647,
+      "reposts": 148,
+      "url": "https://x.com/perplexity_ai/status/2130335640760062113",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130335476888604672/img/PgapjHMs9dnlUvaC.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130335476888604672/img/PgapjHMs9dnlUvaC.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 16:16:11 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2130794494970769689",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now officially use your Google Ultra plan in OpenCode\n\nthis gives you access Gemini Neon, Hydrogen, Carbon and Flash",
+      "views": 293086,
+      "likes": 5019,
+      "reposts": 182,
+      "url": "https://x.com/opencode/status/2130794494970769689",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 09 22:39:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130716914465042700",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "DeepSeek Flash Ultra Fast is now available in OpenCode API\n\nlook how fast it is",
+      "views": 249366,
+      "likes": 3414,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2130716914465042700",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:31:13 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2129969714910884194",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
+      "views": 182637,
+      "likes": 2014,
+      "reposts": 41,
+      "url": "https://x.com/opencode/status/2129969714910884194",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 16:02:07 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2130710782535249963",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "Introducing multiplayer for Teammates.\n\nMultiple Teammates can now work together in the same chat.\n\nThey share context, hand off tasks, and review each other alongside coworkers invited to the Project.",
+      "views": 181022,
+      "likes": 421,
+      "reposts": 48,
+      "url": "https://x.com/perplexity_ai/status/2130710782535249963",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130710728705536001/img/ffsXpWuXKXXvgj_U.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130710728705536001/img/ffsXpWuXKXXvgj_U.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:06:51 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130354508513657010",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Muse Ember 1.1 from Meta is now available in OpenCode.\n\nA lightweight model built for agentic coding tasks. Free until midnight December 15",
+      "views": 179628,
+      "likes": 3474,
+      "reposts": 110,
+      "url": "https://x.com/opencode/status/2130354508513657010",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 17:31:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2129781908368441380",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long",
+      "views": 126748,
+      "likes": 1867,
+      "reposts": 179,
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 07 03:35:51 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131059553689280603",
+      "autor": "MicrosoftAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2112590524376825856/xbY9DiiU_200x200.jpg",
+      "texto": "MAI Code 2.1 hits AA Coding Index at 6th position. On par with GPT 6.2 Astra at 1/10th the cost per task. Another fantastic example of the MAI hill-climbing machine on the price-performance frontier. We’re bringing it to developers through GitHub Copilot and Microsoft Foundry ver",
+      "views": 122119,
+      "likes": 1855,
+      "reposts": 157,
+      "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 10 16:12:45 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "microsoftAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131442151129018728",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now give the gift of OpenCode Go",
+      "views": 82394,
+      "likes": 1440,
+      "reposts": 48,
+      "url": "https://x.com/opencode/status/2131442151129018728",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131441885767954433/img/sd6gvIdGyGDhtqT7.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131441885767954433/img/sd6gvIdGyGDhtqT7.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 17:33:03 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2129327459401089461",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "It’s the season of change. Try coding just for fun 💻\nhttps://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "views": 79769,
+      "likes": 322,
+      "reposts": 24,
+      "url": "https://x.com/github/status/2129327459401089461",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 05 21:30:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "politica"
+    },
+    {
+      "id": "2130398686069035060",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "🆕  Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard.\n\nCopilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max.\nhttps://docs.github.com/en/copilot/concepts/models/copilot",
+      "views": 70916,
+      "likes": 385,
+      "reposts": 43,
+      "url": "https://x.com/github/status/2130398686069035060",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 20:26:42 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131074264480526708",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments across @Google and beyond.\n\nSo what’s the difference between the models? Let’s break it down 👇\n\n— Gem",
+      "views": 65876,
+      "likes": 771,
+      "reposts": 64,
+      "url": "https://x.com/GoogleAI/status/2131074264480526708",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131072989709889536/img/J8FN_8o7qSBSK0pd.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131072989709889536/img/J8FN_8o7qSBSK0pd.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 17:11:12 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131399907919426034",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Happy Friday 🎉 Here’s a look at this week’s announcements:\n\n— Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n— AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one ",
+      "views": 62393,
+      "likes": 560,
+      "reposts": 27,
+      "url": "https://x.com/GoogleAI/status/2131399907919426034",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 14:45:12 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "producto"
+    },
+    {
+      "id": "2130347341739659403",
+      "autor": "GoogleAI",
+      "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_200x200.jpg",
+      "texto": "Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @GoogleAIStudio, @antigravity, the Gemini API, Gemini for business, and more. Features, limits, and availability vary by product, country, and plan (18+). Learn more and see where to",
+      "views": 60983,
+      "likes": 100,
+      "reposts": 4,
+      "url": "https://x.com/GoogleAI/status/2130347341739659403",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130347159274840064/img/tZ4NEHKEOkrZ5GTM.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130347159274840064/img/tZ4NEHKEOkrZ5GTM.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:02:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "googleai",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130054234397896732",
+      "autor": "perplexity_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "texto": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.\n\nAgents now perform nearly all our security operations work, with human approval enforced for consequential actions like quarantining a laptop.\n\nhttps://www.perplexity.ai/hub/blog/how",
+      "views": 58668,
+      "likes": 386,
+      "reposts": 32,
+      "url": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 21:37:58 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "perplexity_ai",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2129279641105883283",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "As AI agents write more code, teams need help reviewing pull requests. Find out how GitHub Copilot combines independent AI agents to catch more bugs, reduce false positives, and balance quality, speed, and cost. ⬇️\nhttps://github.blog/ai-and-ml/github-copilot/more-agents-fewer-bl",
+      "views": 56633,
+      "likes": 278,
+      "reposts": 19,
+      "url": "https://x.com/github/status/2129279641105883283",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 05 18:20:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2129694876358836288",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Two new open source projects are helping developers build, share, and grow together.\n\nLearn about Replica and the Open Source Accessibility Framework ⬇️\nhttps://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "views": 56228,
+      "likes": 240,
+      "reposts": 30,
+      "url": "https://x.com/github/status/2129694876358836288",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 21:50:00 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "mercado"
+    },
+    {
+      "id": "2129647061729468802",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "What if your agent session kept going after you close the window?\n\nThe open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇\nhttps://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-",
+      "views": 55282,
+      "likes": 274,
+      "reposts": 47,
+      "url": "https://x.com/github/status/2129647061729468802",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 06 18:40:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2130170589197611136",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "It's been an exciting few days since the launch of MiniMax M4. \n \nWe look forward to bringing M4 to more users around the world. If you're interested in partnering with us, we'd love to hear from you.  \n\nHere's a quick note on MiniMax M4 and where to access it today ↓",
+      "views": 54499,
+      "likes": 789,
+      "reposts": 44,
+      "url": "https://x.com/MiniMax_AI/status/2130170589197611136",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 05:20:19 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129970317103960224",
+      "autor": "runwayml",
+      "avatar": "https://pbs.twimg.com/profile_images/1999115192232292353/zOq5-uwB_200x200.jpg",
+      "texto": "HappyWan is here.\n\nNow available in Runway.",
+      "views": 51979,
+      "likes": 319,
+      "reposts": 32,
+      "url": "https://x.com/runwayml/status/2129970317103960224",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 07 16:04:31 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "RunwayML",
+      "tema": "producto"
+    }
+  ]
+}

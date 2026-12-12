@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-11T05:26:18",
+ "generado": "2026-12-12T05:18:48",
  "total_feeds": 33,
- "ok": 33,
- "vacios": 0,
+ "ok": 32,
+ "vacios": 1,
  "rotos": 0,
  "feeds": [
   {
    "nombre": "OpenAI",
    "url": "https://openai.com/news/rss.xml",
-   "items": 1457,
+   "items": 1459,
    "estado": "ok",
    "detalle": ""
   },
@@ -64,7 +64,7 @@
   {
    "nombre": "Hugging Face",
    "url": "https://huggingface.co/blog/feed.xml",
-   "items": 935,
+   "items": 937,
    "estado": "ok",
    "detalle": ""
   },
@@ -127,9 +127,9 @@
   {
    "nombre": "arXiv cs.CL",
    "url": "https://rss.arxiv.org/rss/cs.CL",
-   "items": 155,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "vacio",
+   "detalle": "0 items (892 B): b'<?xml version=\\'1.0\\' encoding=\\'UTF-8\\'?>\\n<rss xmlns:arxiv=\"htt'"
   },
   {
    "nombre": "The Verge",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-12-11T05:26:15"
+  "actualizado": "2026-12-12T05:18:46"
  }
 }
