@@ -1,344 +1,5 @@
 [
   {
-    "fecha": "2026-11-14",
-    "total": 294,
-    "items": [
-      {
-        "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-        "fuente": "TechCrunch AI",
-        "resumen": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?",
-        "url": "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong/",
-        "fuente": "Wired",
-        "resumen": "Normally, aviation is slow to embrace new technology—but AI has come for the skies.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "英伟达上演“奥特曼2.0”，员工集体请愿：让老黄回家！",
-        "url": "https://www.qbitai.com/2026/11/510297.html",
-        "fuente": "QbitAI",
-        "resumen": "马斯克也签名了",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
-        "url": "https://www.qbitai.com/2026/11/510232.html",
-        "fuente": "QbitAI",
-        "resumen": "斯坦福、哈佛、康奈尔……十余家顶尖团队齐坐一桌了",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Introducing ChatGPT Wallet",
-        "url": "https://openai.com/index/introducing-chatgpt-wallet",
-        "fuente": "OpenAI",
-        "resumen": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "程序员集体沉迷折纸飞机！最长滞空31.2秒",
-        "url": "https://www.qbitai.com/2026/11/510150.html",
-        "fuente": "QbitAI",
-        "resumen": "童年的纸飞机，现在终于飞回我手里～",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "绿电进Token出！联想重新定义词元工厂",
-        "url": "https://www.qbitai.com/2026/11/510094.html",
-        "fuente": "QbitAI",
-        "resumen": "年产2000万亿Token，成本狂降70%",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Amazon has a plan to index the world’s online shopping data",
-        "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-        "fuente": "The Verge AI",
-        "resumen": "Amazon has plans to build a vault of data on every product sold anywhere on the internet, even products Amazon doesn't sell, and make the information available through its own site, according to Reute...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Microsoft confirms global outage resolved, rules out cyberattack",
-        "url": "https://cointelegraph.com/news/microsoft-365-outage-resolved-cyberattack-ruled-out?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "fuente": "Cointelegraph",
-        "resumen": "Microsoft attributed the outage to a network capacity upgrade issue, confirming that the disruption was unrelated to cyberattacks or AI agents.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-        "url": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-        "fuente": "Ars Technica AI",
-        "resumen": "Airlines praised the AI tool, but the air traffic controllers’ union wasn’t involved.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-        "fuente": "The Verge AI",
-        "resumen": "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the agents. ChatGPT Wallet is rolling out starting today for ChatGPT Pro subscribers in the US aged 18 a...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
-        "url": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-        "fuente": "SecurityWeek",
-        "resumen": "The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones. The post Apple Reveals How Secure Exclaves Shield Camera and Micropho...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Stanford Research Open-Sources Memorilla, a Latent Memory Module for Frozen LLMs",
-        "url": "https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/",
-        "fuente": "MarkTechPost",
-        "resumen": "Stanford researchers released Memorilla, an open-source memory system that compresses a document collection into 16 memory tokens for a frozen Qwen3-8B. It reaches 84.33% on FactKG using 108x fewer do...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Shield helps technicians hand off legacy portal work with OpenAI",
-        "url": "https://openai.com/business/customer-stories/shield",
-        "fuente": "OpenAI",
-        "resumen": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "中专生拍出《哈利·波特》爆款！欧美明星、好莱坞制片人集体点赞",
-        "url": "https://www.qbitai.com/2026/11/510013.html",
-        "fuente": "QbitAI",
-        "resumen": "狂揽3000万播放量",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "MegaETH parent cuts 20% of staff amid restructuring, AI push",
-        "url": "https://cointelegraph.com/news/megaeth-parent-cuts-20-percent-staff-ai-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "fuente": "Cointelegraph",
-        "resumen": "MegaETH co-founder Shuyao Kong said the restructuring affected employees who helped build the project’s blockchain, wallet and ecosystem.",
-        "seccion": "novedades",
-        "pais": "global",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "突发！DeepSeek开放全家桶API",
-        "url": "https://www.qbitai.com/2026/11/510003.html",
-        "fuente": "QbitAI",
-        "resumen": "官方App功能均可自由组合调用",
-        "seccion": "novedades",
-        "pais": "china",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-        "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-        "fuente": "TechCrunch AI",
-        "resumen": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "ElevenLabs’ new app combines meeting note-taking and dictation for teams",
-        "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-        "fuente": "TechCrunch AI",
-        "resumen": "ElevenAI is a new meeting notetaker and dictation app aimed at teams and enterprises.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Vercel Releases UI SDK: 50+ UI Behaviors for AI Coding Agents",
-        "url": "https://www.marktechpost.com/2026/11/13/vercel-ui-sdk-agent-ui-behaviors/",
-        "fuente": "MarkTechPost",
-        "resumen": "Vercel Labs released Vercel UI SDK, an Apache-2.0 beta library of 50+ UI behaviors. Coding agents compose them into accessible components for React, Vue, Svelte, Solid and Web Components, with a bridg...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Claude’s Duet agent is a little neurotic and surprisingly helpful",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-        "fuente": "The Verge AI",
-        "resumen": "Normally, the products I test don't offer to help me write up my experience with them. Duet is different. Claude Duet is Anthropic's AI agent for consumers, the latest attempt by an AI company to try ...",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Microsoft 365 Crawls Back to Life After a 24-Hour Outage",
-        "url": "https://www.wired.com/story/microsoft-365-crawls-back-to-life-after-a-24-hour-outage/",
-        "fuente": "Wired",
-        "resumen": "The company says a bad update—not a cyberattack or AI—caused its servers around the world to crash.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Jensen Huang didn’t show confidence in his successor, report says",
-        "url": "https://techcrunch.com/2026/11/13/jensen-huang-didnt-show-confidence-in-his-successor-report-says/",
-        "fuente": "TechCrunch AI",
-        "resumen": "Huang described Kress as a \"deer in the headlights\" during a meeting in summer.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-        "url": "https://openai.com/business/customer-stories/amplitude",
-        "fuente": "OpenAI",
-        "resumen": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-        "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-        "fuente": "Google AI",
-        "resumen": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-        "seccion": "novedades",
-        "pais": "usa",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "We’ve published an update on our recent security incident. See a detailed overview of what happened and our remediation steps here:",
-        "url": "https://x.com/cursor_ai/status/2121411147714970092",
-        "fuente": "X @cursor_ai",
-        "resumen": "380.535 visualizaciones · 1.783 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-14"
-      },
-      {
-        "titulo": "Real robots. Real time.",
-        "url": "https://x.com/nvidia/status/2121320069762589071",
-        "fuente": "X @nvidia",
-        "resumen": "208.114 visualizaciones · 254 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-13"
-      },
-      {
-        "titulo": "Meet GR00T 2, our most advanced, open System One model for robotics research. It learns skills from human demonstrations and predicts how its actions will change the physical world. Those skills can…",
-        "url": "https://x.com/nvidia/status/2121319866712076769",
-        "fuente": "X @nvidia",
-        "resumen": "625.336 visualizaciones · 2.855 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-13"
-      },
-      {
-        "titulo": "Safety evaluations are critical for understanding whether a model is ready to deploy, which safeguards to build for it, and where to focus training and research. On our Engineering Blog, we offer 10…",
-        "url": "https://x.com/AnthropicAI/status/2121317227618340990",
-        "fuente": "X @AnthropicAI",
-        "resumen": "208.008 visualizaciones · 2.033 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-13"
-      },
-      {
-        "titulo": "Streaming live at 12 PM ET: A fireside chat with JPMorgan CEO Jamie Dimon and @DarioAmodei. Legal disclaimer: Anthropic has filed a registration statement (including a prospectus) with the SEC for th…",
-        "url": "https://x.com/AnthropicAI/status/2121272083863011714",
-        "fuente": "X @AnthropicAI",
-        "resumen": "362.627 visualizaciones · 2.163 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-13"
-      },
-      {
-        "titulo": "Introducing the UI SDK.",
-        "url": "https://x.com/vercel/status/2120950020249895314",
-        "fuente": "X @vercel",
-        "resumen": "759.199 visualizaciones · 6.201 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "Gemini 4 Hydrogen is now available in Cursor! At its default effort, it scores 54.3% on CursorBench, up from 39.6% for Gemini 3.8 Flash.",
-        "url": "https://x.com/cursor_ai/status/2120944639633211619",
-        "fuente": "X @cursor_ai",
-        "resumen": "236.520 visualizaciones · 2.439 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "Today, we’re growing the Gemini 4 model series by introducing Gemini 4 Hydrogen. While Gemini 4 Carbon tackles your hardest problems, Hydrogen brings cutting-edge intelligence to everyone — with spee…",
-        "url": "https://x.com/GoogleAI/status/2120940683233984862",
-        "fuente": "X @GoogleAI",
-        "resumen": "118.569 visualizaciones · 2.229 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "Meet Gemini 4 Hydrogen: built for rapid coding, multimodal synthesis, and everyday workflows. It finishes tasks 2.5x faster than 3.8 Flash and surpasses Argon on the @ArtificialAnlys Intelligence Ind…",
-        "url": "https://x.com/GoogleDeepMind/status/2120940338869055788",
-        "fuente": "X @GoogleDeepMind",
-        "resumen": "1.484.783 visualizaciones · 7.345 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "Finding the exact genetic cause of a rare disease is like looking for a needle in a haystack. 🪡 On our podcast, @fryrsquared explores with @Avsecz and @adamgayoso how AlphaGenome 2 helps scientists t…",
-        "url": "https://x.com/GoogleDeepMind/status/2120841923237683462",
-        "fuente": "X @GoogleDeepMind",
-        "resumen": "268.832 visualizaciones · 644 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "Our initial public offering: Legal disclaimer: Anthropic has filed a registration statement (including a prospectus) with the SEC for the offering to which this communication relates. Before you inve…",
-        "url": "https://x.com/AnthropicAI/status/2120841731302154708",
-        "fuente": "X @AnthropicAI",
-        "resumen": "3.190.295 visualizaciones · 10.376 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-12"
-      },
-      {
-        "titulo": "We’re expanding our collaboration with @elevenlabs to bring voice agents to enterprises and governments worldwide. With NVIDIA Nemotron models now in ElevenAgents, organizations have more choice in h…",
-        "url": "https://x.com/nvidia/status/2120627069952340361",
-        "fuente": "X @nvidia",
-        "resumen": "399.784 visualizaciones · 1.250 me gusta",
-        "seccion": "x",
-        "pais": "global",
-        "fecha": "2026-11-11"
-      }
-    ]
-  },
-  {
     "fecha": "2026-11-15",
     "total": 297,
     "items": [
@@ -9743,6 +9404,345 @@
         "seccion": "x",
         "pais": "global",
         "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "total": 292,
+    "items": [
+      {
+        "titulo": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "fuente": "TechCrunch AI",
+        "resumen": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "fuente": "TechCrunch AI",
+        "resumen": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "fuente": "Cointelegraph",
+        "resumen": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+        "seccion": "novedades",
+        "pais": "global",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+        "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "fuente": "Cointelegraph",
+        "resumen": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+        "seccion": "novedades",
+        "pais": "global",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "fuente": "Cointelegraph",
+        "resumen": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+        "seccion": "novedades",
+        "pais": "global",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "fuente": "Wired",
+        "resumen": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "2026年度AI十大趋势发布｜量子位智库",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "fuente": "QbitAI",
+        "resumen": "如何组织智能成为关键命题",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516805.html",
+        "fuente": "QbitAI",
+        "resumen": "量子计算将以“双指数规律”增长",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+        "fuente": "CoinDesk",
+        "resumen": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+        "seccion": "novedades",
+        "pais": "global",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+        "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+        "fuente": "CoinDesk",
+        "resumen": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchain...",
+        "seccion": "novedades",
+        "pais": "global",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+        "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+        "fuente": "MarkTechPost",
+        "resumen": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stag...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "fuente": "TechCrunch AI",
+        "resumen": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516849.html",
+        "fuente": "QbitAI",
+        "resumen": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "fuente": "The Verge AI",
+        "resumen": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "OpenAI证明π与e代数独立，只用21页",
+        "url": "https://www.qbitai.com/2026/12/516837.html",
+        "fuente": "QbitAI",
+        "resumen": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+        "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+        "fuente": "MarkTechPost",
+        "resumen": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, C...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "fuente": "The Verge AI",
+        "resumen": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+        "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+        "fuente": "MarkTechPost",
+        "resumen": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaF...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516815.html",
+        "fuente": "QbitAI",
+        "resumen": "“AI时代的奈飞正在冉冉升起”",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+        "url": "https://www.qbitai.com/2026/12/516751.html",
+        "fuente": "QbitAI",
+        "resumen": "数学家已验证",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+        "url": "https://www.qbitai.com/2026/12/516739.html",
+        "fuente": "QbitAI",
+        "resumen": "奥特曼：OpenAI彻底回来了",
+        "seccion": "novedades",
+        "pais": "china",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "fuente": "The Verge AI",
+        "resumen": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "fuente": "OpenAI",
+        "resumen": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+        "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "fuente": "MarkTechPost",
+        "resumen": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+        "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+        "fuente": "MarkTechPost",
+        "resumen": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per mil...",
+        "seccion": "novedades",
+        "pais": "usa",
+        "fecha": "2026-12-14"
+      },
+      {
+        "titulo": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves. I had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be trans…",
+        "url": "https://x.com/emollick/status/2132220571727618099",
+        "fuente": "X @emollick",
+        "resumen": "98.609 visualizaciones · 946 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-13"
+      },
+      {
+        "titulo": "6.3 Astra can directly write machine code. This entire one-minute demo is a 16 KiB x86-64 Linux executable, written byte by byte, without an assembler or compiler. It includes a 3D renderer processin…",
+        "url": "https://x.com/goodside/status/2132004419512549836",
+        "fuente": "X @goodside",
+        "resumen": "263.748 visualizaciones · 2.330 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-13"
+      },
+      {
+        "titulo": "Update from 6.3 Astra, 13 months later",
+        "url": "https://x.com/goodside/status/2131894788362486042",
+        "fuente": "X @goodside",
+        "resumen": "110.805 visualizaciones · 1.792 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-12"
+      },
+      {
+        "titulo": "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers…",
+        "url": "https://x.com/emollick/status/2131606595498893821",
+        "fuente": "X @emollick",
+        "resumen": "65.457 visualizaciones · 893 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-12"
+      },
+      {
+        "titulo": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now. That is,…",
+        "url": "https://x.com/emollick/status/2131578937717539270",
+        "fuente": "X @emollick",
+        "resumen": "62.948 visualizaciones · 1.527 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-12"
+      },
+      {
+        "titulo": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀 In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using sign…",
+        "url": "https://x.com/github/status/2131552150849536035",
+        "fuente": "X @github",
+        "resumen": "85.639 visualizaciones · 693 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-12"
+      },
+      {
+        "titulo": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users. In the API, gpt-6.3-astra is our fastest frontier model to date, with the same stan…",
+        "url": "https://x.com/OpenAI/status/2131479599213351401",
+        "fuente": "X @OpenAI",
+        "resumen": "341.417 visualizaciones · 2.219 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
+      },
+      {
+        "titulo": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request. That extra time allows it to explore more ambitious approaches and improve its work through repeated experime…",
+        "url": "https://x.com/OpenAI/status/2131479151567843480",
+        "fuente": "X @OpenAI",
+        "resumen": "389.388 visualizaciones · 2.064 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
+      },
+      {
+        "titulo": "🚀 BOOM! GPT Astra 6.3 Is Here!! Now to see if it beats Neon and Fable Rolling out on ChatLLM and coming to Livebench soon",
+        "url": "https://x.com/bindureddy/status/2131469139361530342",
+        "fuente": "X @bindureddy",
+        "resumen": "2.334.816 visualizaciones · 1.051 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
+      },
+      {
+        "titulo": "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along…",
+        "url": "https://x.com/OpenAI/status/2131466959531442389",
+        "fuente": "X @OpenAI",
+        "resumen": "19.114.310 visualizaciones · 91.037 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
+      },
+      {
+        "titulo": "I’m convinced most of the reason you’re seeing these two Model 7 plots all over Twitter is that people don’t read and assume the x-axis is time. The x-axis for both plots is AECI, Anthropic’s interna…",
+        "url": "https://x.com/goodside/status/2131439402308043190",
+        "fuente": "X @goodside",
+        "resumen": "77.307 visualizaciones · 1.045 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
+      },
+      {
+        "titulo": "Let the technology do the talking. 🎬 Watch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life. As seen at #NVIDIAGTC in Washington, D.C.",
+        "url": "https://x.com/nvidia/status/2131405118146822410",
+        "fuente": "X @nvidia",
+        "resumen": "179.276 visualizaciones · 1.877 me gusta",
+        "seccion": "x",
+        "pais": "global",
+        "fecha": "2026-12-11"
       }
     ]
   }

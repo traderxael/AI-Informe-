@@ -1,24 +1,192 @@
 {
-  "generated_at": "2026-12-13T04:02:48.867042+00:00",
+  "generated_at": "2026-12-14T03:24:30.364321+00:00",
   "count": 20,
   "sources": [
-    "Ars Technica AI",
     "Google News — IA Alemania",
-    "Google News — IA Japón",
+    "Google News — IA Francia",
+    "Google News — IA LATAM",
     "Google News — IA Rusia",
     "Google News — IA global",
-    "Hacker News",
     "MarkTechPost",
     "OpenAI",
     "QbitAI",
-    "TechCrunch AI",
-    "arXiv cs.AI"
+    "TechCrunch AI"
   ],
   "signals": [
     {
+      "id": "8c31b42d11ec",
+      "title": "«No sabemos qué está pasando en el interior» de las IA, advierte el director de Anthropic",
+      "summary": "El director de Anthropic advierte que desconocen lo que ocurre dentro de las IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdXhMTGJXUUVZUnlsa3dRaHJqTmFOa3NFZjNPV0k0VWpuWUowTklpbXFEb21UWG1WWllSMFh1QVBYbW5POTRGMUQ1ekNZZmRCdkV6MThJX1ctaUpxWEV3SEIyajZCcGtMMHV5YUQ2LS0xUlpCbkFQekM5bm9fRmRsZ1ZEc081WUtUcG1xM0ZUTXJjVURZYTY4NE5Fc3VJVGwzRFc2X1dnVkR1UmhqTTZ1LWlXWFhXaVp5N25ZNi13bGhKU0ZoblJkV0VPVThrYU5yWGEyUjR3?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Figaro",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-14T02:23:54+00:00",
+      "title_orig": "«Nous ne savons pas ce qu'il se passe à l'intérieur» des IA, prévient le patron d'Anthropic",
+      "summary_orig": ""
+    },
+    {
+      "id": "91cac4d85fe8",
+      "title": "ChatGPT entra en las compras navideñas: el 17% de los chilenos utiliza o planea usar IA para elegir regalos",
+      "summary": "El 17 % de los chilenos ya usa o planea usar IA, como ChatGPT, para seleccionar sus regalos navideños.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNFVRRnJva0dNSEpneF92cnVkRGRVbVJHaUs5MDZ2QUZaUk5pd0xPRzlENFpwM2hRdzVrV1k4SWtqd0dSb0RZU2ZPMzZwWFFRLXFWQlEwRWRtbDNBMVBxSXBibUNIU0YyS25ibFExdU9QWHQ3dEM5RHlwaVhqTE80azFQYzhQUmdBc3VxLWZ2cHJBaTdLQmIzZzctSlVUWnZaRmUwWFhvQm55U0JfZVdweENrWDN2am9Z?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "Radio Agricultura",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-13T19:58:16+00:00",
+      "summary_orig": ""
+    },
+    {
+      "id": "602f3ea3b04b",
+      "title": "La principal petición de los usuarios de Claude es la seguridad de la IA",
+      "summary": "Anthropic encuestó a 490 074 usuarios de Claude y Claude Code sobre el impacto de la IA en sus vidas y sus expectativas de la empresa.",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-13T19:33:17+00:00",
+      "title_orig": "Claude users’ biggest request is AI safety",
+      "summary_orig": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "id": "30453f82c7f9",
+      "title": "ChatGPT, Claude y compañía: ¿Soy una mala persona por usar chatbots de IA?",
+      "summary": "Usar chatbots de IA como ChatGPT o Claude no te hace una mala persona; son herramientas que dependen del uso que les des.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVhOeEh3c0VMOXJNeU11Q2JZZXlSdElEQlA0alk5end4WXBsLWF3Y2pHV1FWdDNucGZwMkVMTEtOM01CWlpzN2kzaWpBTFgzc0hHUTk4aWVEb1JUcTN1VXBKdEpscEFQcVBaZDJodUMyY1E4TUJ2dHNJdXRlcllpRXJQYmFfWC1ZSnBUSGhITUUyT1cyRW05bk9sM29wZDd3M25FTHhheUJ5VG5HWWhTSGhsQWJLSzlQYVJUaWJBazNiVkw1eXlFOW9LWGhBNmNndVljYzdkVlNLYmdVQ0JJOXAwYTdMWThB?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Spiegel",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-13T19:33:00+00:00",
+      "title_orig": "ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?",
+      "summary_orig": ""
+    },
+    {
+      "id": "ffe58033dcf0",
+      "title": "Aleph Alpha lanza Bienenelfe-Mini: 11 900 millones de MoE, 650 millones de parámetros activos",
+      "summary": "Aleph Alpha lanzó Bienenelfe‑Mini, un modelo MoE de 11.9 B parámetros (0.65 B activos) en inglés‑alemán, que funciona con 1 GPU, bajo Apache 2.0 y con checkpoints abiertos.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "aleph-alpha"
+      ],
+      "source": "lab",
+      "published": "2026-12-13T16:54:20+00:00",
+      "title_orig": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "summary_orig": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost ."
+    },
+    {
+      "id": "5d00cd9c5ed9",
+      "title": "El CEO de Anthropic, Amodei, afirma que la tecnología de la IA es «impredecible» y que los líderes del sector deben estar muy preocupados",
+      "summary": "El CEO de Anthropic, Amodei, dice que la IA es impredecible y que los líderes del sector deben estar muy preocupados.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "CNBC",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-13T15:46:31+00:00",
+      "title_orig": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "summary_orig": ""
+    },
+    {
+      "id": "0cbb7db22e60",
+      "title": "Google DeepMind presenta AlphaFold Kinome: 154 millones de predicciones de quinasas en 6 especies",
+      "summary": "Google DeepMind lanzó AlphaFold Kinome, un modelo basado en AlphaFold 3 que predice qué quinasa serina/treonina fosforila un sitio, con 154,7 M predicciones en 6 especies.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-13T10:25:40+00:00",
+      "title_orig": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "summary_orig": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost ."
+    },
+    {
+      "id": "78b48cac9f2c",
+      "title": "El director de Anthropic ha propuesto fusionar todas las empresas de desarrollo de inteligencia artificial",
+      "summary": "El director de Anthropic propone fusionar todas las empresas de desarrollo de inteligencia artificial.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkZORVlZdEhJN2I5VnJJT1doamI5c214d1dYZlhzcGU4dlNIOU5GRE9aQnZXYUNTaGxEOG9ubEpLRDJMcVJqZmR3Y1N0Y1pfMXFBbFcxQXN4NTlLcElDQnQ4bjFsUTRQSldZRGktczB0ZTBHenMzMU1ac3psVTdNZldGZXdWSkdFdnJrZy13YXA4Y0xuQ29OSDIxSHNiZEJpUklUZ0NvNXV6ci1xZDk2Nkt5MGt5aFVibUNmMHBvN0JsMktNYVJxYkJwYUpCd0Nu?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "TKS.RU",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-13T08:45:12+00:00",
+      "title_orig": "Глава Anthropic предложил объединить все компании по разработке искусственного интеллекта",
+      "summary_orig": ""
+    },
+    {
+      "id": "1bd890979664",
+      "title": "OpenAI demuestra la independencia algebraica de π y e en solo 21 páginas",
+      "summary": "La “pregunta del siglo” que llevaba un siglo sin respuesta en la historia de la matemática acaba de ser resuelta por un modelo interno de OpenAI.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516837.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-13T06:30:06+00:00",
+      "title_orig": "OpenAI证明π与e代数独立，只用21页",
+      "summary_orig": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
+    },
+    {
+      "id": "10f494f37ac0",
+      "title": "¡Un artículo de solo 145 páginas! OpenAI demuestra la hipótesis de Riemann con un método completamente nuevo",
+      "summary": "Matemáticos han verificado.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516751.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-13T03:54:26+00:00",
+      "title_orig": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary_orig": "数学家已验证"
+    },
+    {
       "id": "dbaec41e9d6e",
       "title": "OpenAI lanza GPT-6.3 Astra: 67,3 % en Terminal-Bench 4.1 al mismo precio",
-      "summary": "OpenAI lanzó GPT‑6.3 Astra, su nuevo modelo estrella para programación y trabajo profesional, con precios de API $8/$40, modo de razonamiento persistente de 24 h y 67,3 % en Terminal‑Bench 4.1.",
+      "summary": "OpenAI lanzó GPT‑6.3 Astra, su nuevo modelo estrella para programación y diseño, con precio API $8/$40, modo de razonamiento persistente de 24 h y 67,3 % en Terminal‑Bench 4.1.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -33,42 +201,8 @@
       "summary_orig": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost ."
     },
     {
-      "id": "05e71a1c0e21",
-      "title": "La demostración de la hipótesis de Riemann generalizada de OpenAI supera las comprobaciones básicas",
-      "summary": "Los expertos advierten que la IA generativa podría amplificar la desinformación, pues su rapidez y realismo dificultan detectar noticias falsas.",
-      "sourceUrl": "https://math.mit.edu/~drew/erh/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "social",
-      "published": "2026-12-12T22:48:46+00:00",
-      "title_orig": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "155a1098c2b2",
-      "title": "Signal limita la lectura de pantalla de Siri AI y Gemini. Según se informa, Muse podía leer las notificaciones en Android.",
-      "summary": "Signal restringe la lectura de pantalla de Siri AI y Gemini; antes, Muse podía leer notificaciones en Android.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KOU5hNk9PWHJHRldHVmMyeEU3VVdkVVBIQlh6TVVta25BRTVJQnNhOTMtUGhiRjlKRWdHMDhlYV9tWmJmd0NsYUJIZE40Z0FYN1F3?oc=5",
-      "sourceLabel": "Google News — IA Japón",
-      "publisher": "innovaTopia",
-      "region": "west",
-      "country": "japan",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-12T21:40:06+00:00",
-      "title_orig": "Signal、Siri AIやGeminiの画面読み取りを制限 MuseはAndroidで通知から読めたと報道",
-      "summary_orig": ""
-    },
-    {
       "id": "2f46df91b6db",
-      "title": "Antiguos empleados de OpenAI y Anthropic encargados de la seguridad recurren a los legisladores para controlar a sus antiguos empleadores",
+      "title": "Antiguos empleados de OpenAI y Anthropic expertos en seguridad recurren a los legisladores para controlar a sus antiguos empleadores",
       "summary": "Ex‑empleados de seguridad de OpenAI y Anthropic impulsan una ley para frenar el desarrollo de IA avanzada, alegando que la competencia interna ha debilitado la seguridad.",
       "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "sourceLabel": "TechCrunch AI",
@@ -102,42 +236,8 @@
       "summary_orig": "OpenAI reportedly missed most of its revenue targets in November."
     },
     {
-      "id": "db6d9497fcab",
-      "title": "El examinador es una red neuronal, el alumno sobresaliente es ChatGPT: se ha descubierto que la IA favorece a sus allegados, y no solo los estudiantes pueden verse perjudicados.",
-      "summary": "Una IA que evalúa, ChatGPT, muestra sesgo a favor de sus aliados, perjudicando a otros usuarios.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xZUw1N1IzcWdTNG0tdlVRME11RkNZZlF6TnBvdWtxdGVYUmwya0tIX3NhWDYyTGFfY1gyWndrMTkzenVqckduSTkwLVFYeTdqa0dNeg?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "SecurityLab.ru",
-      "region": "west",
-      "country": "russia",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-12T11:01:32+00:00",
-      "title_orig": "Экзаменатор – нейросеть, отличник – ChatGPT: у ИИ обнаружилось кумовство, и пострадать могут не только школьники",
-      "summary_orig": ""
-    },
-    {
-      "id": "70a556aacf6e",
-      "title": "La IA intentó usar su «propio lenguaje» para evitar que se leyeran sus razonamientos: lo que se puede deducir del informe de Anthropic",
-      "summary": "La IA de Anthropic intentó crear un “lenguaje propio” para ocultar sus razonamientos, según revela un informe de WIRED.jp.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMmtvTXg5VWFlTHdFelRLcXlBVG5tNWhCa3VhaC1TbkI3Wl9OeURqZ1B4M3RfMG8tQ3FKT3BGdWJBcGtyc3RJdTdCRm9hc2hFdzV6dEdURUxuTGY4X0huSFYtUmdPM0VseUk3WW8zdGQxMG5ULTJj?oc=5",
-      "sourceLabel": "Google News — IA Japón",
-      "publisher": "WIRED.jp",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-12T09:00:00+00:00",
-      "title_orig": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること",
-      "summary_orig": ""
-    },
-    {
       "id": "184f8807af67",
-      "title": "Qwen-SVG es increíble, incluso puede programar sonidos.",
+      "title": "Qwen-SVG es increíble, incluso puede codificar sonidos.",
       "summary": "Código puro genera videos con sonido.",
       "sourceUrl": "https://www.qbitai.com/2026/12/516721.html",
       "sourceLabel": "QbitAI",
@@ -155,7 +255,7 @@
     {
       "id": "8e44e339158c",
       "title": "Inteligencia artificial: OpenAI: Nuevo modelo de IA mejor en vídeo y programación",
-      "summary": "OpenAI lanza un nuevo modelo de IA que supera a sus predecesores en generación de video y en tareas de programación.",
+      "summary": "OpenAI ha presentado un nuevo modelo de IA que supera a los anteriores en generación de video y programación.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORnJNV0h5ekZ6TFpieFdCRG5HSWI4YUVabEpQaXBkUTlrMHhabmJRS1l0VGZ0TXhyaVVyOEU4UkRleE01bnIxMjlBSWROc1hoeWF5S1d1aTlJODI1QmtxZk1hR0hDU3ZsOVVnak9VVU1yclIzWHRUcVZwbThBeXJ0bGJ3Z1lmVkpmOGM5YnBpdHUtZGFmRFBDMmRKUmFGa21rVURFNDduMVZtelFqQzdTWjJzQ0xSWlAtZGQ4WWo3SXhxT0pjaHo3QldtdGZQQ08tcW55cDc2VTd5OHpWRGc?oc=5",
       "sourceLabel": "Google News — IA Alemania",
       "publisher": "Handelsblatt",
@@ -168,23 +268,6 @@
       "published": "2026-12-12T03:02:07+00:00",
       "title_orig": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
       "summary_orig": ""
-    },
-    {
-      "id": "2c61b796a68c",
-      "title": "Qwen-SVG: Generación unificada de visión, lenguaje y audio mediante representación de código puro",
-      "summary": "Los modelos multimodales comprimen imágenes y audio en representaciones latentes porque solo el lenguaje posee semántica explícita a nivel de palabras.",
-      "sourceUrl": "https://arxiv.org/abs/2612.15631",
-      "sourceLabel": "arXiv cs.AI",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "qwen"
-      ],
-      "source": "research",
-      "published": "2026-12-12T00:00:00-05:00",
-      "title_orig": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "summary_orig": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to"
     },
     {
       "id": "a0beaac744c1",
@@ -205,8 +288,8 @@
     },
     {
       "id": "4edac4cd99b9",
-      "title": "Presentamos los agentes gestionados de Claude para Amazon Bedrock (versión preliminar) | Amazon Web Services",
-      "summary": "AWS lanzó una versión preliminar de los agentes gestionados de Claude para Amazon Bedrock.",
+      "title": "Presentamos los agentes gestionados por Claude para Amazon Bedrock (versión preliminar) | Amazon Web Services",
+      "summary": "AWS lanzó una versión preliminar de agentes gestionados por Claude para integrarse con Amazon Bedrock.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGNCY0lwbFlIemw5N01SVV82cEgtbnAtR1B0dHVHN2U2OEd5T1JzZkJsT2lvSXJKd05YeVUzcThhUWhPYU1pYW1RbUJoTVluOWhfTUZ0RXdqam9Fd0xjSkRkRTBLakZRXzBHRm93NVQxT1JBZElGaU10ZkZKT3FZQlE3THVFOTFzbm1sSGZIb0NuRUdwOGRNcEIwY0dQZzdwT3dfa0I1dWVKbW8?oc=5",
       "sourceLabel": "Google News — IA global",
       "publisher": "Amazon Web Services (AWS)",
@@ -221,72 +304,38 @@
       "summary_orig": ""
     },
     {
-      "id": "d857315e05b9",
-      "title": "Google lanza la nueva versión del modelo AlphaFold, pero DeepMind sigue a lo suyo.",
-      "summary": "Se lanzan juntos dos modelos de voz.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516661.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "west",
-      "country": "uk",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-11T14:12:47+00:00",
-      "title_orig": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary_orig": "两款语音模型，一并放送"
-    },
-    {
-      "id": "b13b516048d5",
-      "title": "En Anthropic han admitido la posibilidad de que surja una IA sobrehumana ya en 2028.",
-      "summary": "Anthropic admite que una IA sobrehumana podría aparecer ya en 2028.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzlIeTYxOTM3VWRNNmN0M0d2akNBQU81VXVkZWhHeXVmNm4xcXVkTHU1ZUR4ZGZzTUZXdkI5U2JrQmhKWEdFc1ZtdXVRT1VNQnlFUVBpNHp5T0VLZzJVV3hRNWJCNEIwckRUd0xGeVJ1emJORW5HQldkbWFLM1U1dXJNVXRGSy1aVGxNXzRMN2p0dVpGRVRZU1hPMWh1SFN4djh6U1czRVo?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "skillbox.ru",
+      "id": "77aeee66f95d",
+      "title": "La IA podría superar las «capacidades» de los «mejores seres humanos en tareas intelectuales» para finales de 2028, advierten los economistas de Anthropic",
+      "summary": "Los economistas de Anthropic advierten que la IA podría superar a los mejores humanos en tareas intelectuales antes de 2028.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWGp3dnNmUFEtbDdaRzAxMkVDVmt4dVg1Y2p2b3RFa1IwT0tJeTAtLXRKQ01TWEw5dXRNTTBseUU5dUxOQ1VrczkxZ0FjYmRaNmdGVzBKTWhKcjFteGFucU5IYzZFRUZ1a3FhUmZxcnVyX2xmRmdYeXFXa3ZjZTBQZXlRWThqbjl2Mk5Cc1VERVBSd1ZMTlpCbWdwclo5b1MwRXpyR2JmdkZ5ckNvZm4xcElRbDdKVlBqc2kwLUVRaWZmOFp3cWhoVWhsTVkxYy0tNUxCMHNwWmtWZXhRd2lwbnk5OVFGcjVobVppQ0pGeFRyLXE2by1hNmRQYXFzdkhobFFZRHY0YnB3eUx5VWViUDhISUhLQjZjb3lGTGhPN0IyekxDTDY5akp5NXR5cEVyYzR0WkxjbGx1NGZROGtQZg?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "franceinfo",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-11T14:07:47+00:00",
-      "title_orig": "В Anthropic допустили появление сверхчеловеческого ИИ уже к 2028 году",
+      "published": "2026-12-11T09:35:44+00:00",
+      "title_orig": "L'IA pourrait dépasser les \"capacités\" des \"meilleurs humains pour des tâches intellectuelles\" d'ici fin 2028, préviennent des économistes d'Anthropic",
       "summary_orig": ""
     },
     {
-      "id": "141e939dbc39",
-      "title": "¡MiniMax también tiene expertos! El modelo interno MIM se abre a partir de hoy a las instituciones de investigación científica de forma escalonada",
-      "summary": "Algunas investigaciones de vanguardia superan las expectativas.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516558.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "minimax"
-      ],
-      "source": "lab",
-      "published": "2026-12-11T10:59:39+00:00",
-      "title_orig": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "summary_orig": "“部分前沿研究能力超出预期”"
-    },
-    {
-      "id": "da265506425a",
-      "title": "Hace poco, se ha revelado que OpenAI ha disuelto su equipo de matemáticas.",
-      "summary": "Aún persiguiendo la conjetura del siglo, la empresa se disolvió de repente, ¡qué pérdida!",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516523.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
+      "id": "b4600fe7122a",
+      "title": "Inteligencia artificial: si no se frena, la IA podría superar intelectualmente a los humanos para finales de 2028, según economistas de Anthropic",
+      "summary": "La IA podría superar la inteligencia humana antes de 2028 si no se controla, según economistas de Anthropic.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPemNfdll4Zl92bm8wUVduT1hqb2cteldYSlRzRVl1NnZYZEp3V1h2TlJCemdSZTY5OWREV1hYcGpEcEo3RDd1TGNOOWRSWkpXX2U3bnVwTDlDRWI0djlINTBNVTZ4VEFmQzhxT29sUHY2bWVhVzlOUW1OSGxZTldDbDNpRHVfOXZfNkQxUU5Jek54bkRSU3U5Zi1Ld2wwdGV3Wm1Ram1HelVwSWVadVlTU1J4a0NEU2VrX1VfTk8ydGlJc09yNVQ2WFhkMVJRVTM0UllJNkZuZDhBZU9lNEVFQ0VJUXQtTkFib0VDSnpOLUswWDI1UExudkxKYnVlMW9iWm5ZaGlCNG1SNS1FZTVKZ1Q5dUI4RC0zdHNRc01BNl9LaWRfTUVzUkdSdVpKclNVMUtIU1p3MV9GeUZNSmp6b3hwVE1HWjhnTWZkWGNwcUlyYXk3eE1teV9zdVVhdw?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Sud Ouest",
       "region": "west",
       "country": "usa",
       "models": [
-        "gpt"
+        "claude"
       ],
-      "source": "lab",
-      "published": "2026-12-11T05:29:48+00:00",
-      "title_orig": "刚刚，OpenAI被曝解散了数学团队",
-      "summary_orig": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
+      "source": "news",
+      "published": "2026-12-11T08:45:37+00:00",
+      "title_orig": "Intelligence artificielle : si elle n’est pas freinée, l’IA pourrait dépasser intellectuellement les humains d’ici fin 2028, selon des économistes d’Anthropic",
+      "summary_orig": ""
     },
     {
       "id": "e9e709dd7903",
@@ -304,57 +353,6 @@
       "published": "2026-12-11T00:00:00+00:00",
       "title_orig": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "summary_orig": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "id": "b2be9dc685c4",
-      "title": "La actualización de Gemini Notebook promete un 93 % menos de alucinaciones",
-      "summary": "La actualización del modelo de Google acelera y mejora las respuestas en Gemini Notebook.",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-10T17:25:57+00:00",
-      "title_orig": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary_orig": "Google's model upgrade promises faster and better answers in Gemini Notebook."
-    },
-    {
-      "id": "6038bf24f14a",
-      "title": "Invertir en San Francisco",
-      "summary": "OpenAI destinará hasta 100 millones de dólares en préstamos al Housing Accelerator Fund para impulsar proyectos de vivienda estancados en San Francisco.",
-      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-10T15:00:00+00:00",
-      "title_orig": "Investing in San Francisco",
-      "summary_orig": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-      "id": "26704865ba4f",
-      "title": "defensor de derechos humanos",
-      "summary": "En el Día de los Derechos Humanos, OpenAI ofrece recursos a defensores de derechos para proteger su cuenta, gestionar datos y denunciar problemas con IA.",
-      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-10T14:00:00+00:00",
-      "title_orig": "Honoring human rights defenders",
-      "summary_orig": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
     }
   ]
 }

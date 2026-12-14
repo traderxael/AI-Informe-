@@ -1,0 +1,1668 @@
+{
+  "fecha": "2026-12-14",
+  "generado": "2026-12-14T03:23:53.843531+00:00",
+  "api": "https://api.fxtwitter.com",
+  "trends_x": [],
+  "total_viral": 73,
+  "resumen_por_tema": {
+    "lanzamiento": 10,
+    "producto": 9,
+    "investigacion": 6,
+    "mercado": 38,
+    "china": 2,
+    "otros": 4,
+    "politica": 3,
+    "seguridad": 1
+  },
+  "resumen_por_etiqueta": {
+    "ia": 21,
+    "trading": 37,
+    "tech": 13,
+    "china-ai": 2
+  },
+  "viral": [
+    {
+      "id": "2131466959531442389",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs",
+      "views": 19114310,
+      "likes": 91037,
+      "reposts": 8958,
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 19:11:38 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130769873542205743",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://openai.c",
+      "views": 4366287,
+      "likes": 26912,
+      "reposts": 2571,
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiMWUAALdSi.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiMWUAALdSi.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiFW0AAuA-2.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiFW0AAuA-2.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 09 21:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131469139361530342",
+      "autor": "bindureddy",
+      "avatar": "https://pbs.twimg.com/profile_images/2019406331955015683/XHe0v8Gq_200x200.jpg",
+      "texto": "🚀 BOOM!  GPT Astra 6.3 Is Here!!\n\nNow to see if it beats Neon and Fable\n\nRolling out on ChatLLM and coming to Livebench soon",
+      "views": 2334816,
+      "likes": 1051,
+      "reposts": 40,
+      "url": "https://x.com/bindureddy/status/2131469139361530342",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 19:20:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "bindureddy",
+      "tema": "producto"
+    },
+    {
+      "id": "2131129311134650805",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the desi",
+      "views": 1464348,
+      "likes": 9071,
+      "reposts": 1018,
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 20:49:56 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131102053875544569",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Meet your dot in ChatGPT— it can help you with just about anything.",
+      "views": 1305118,
+      "likes": 6120,
+      "reposts": 354,
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 19:01:38 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2130698932653363576",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.\n\nUsing the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce ",
+      "views": 1279982,
+      "likes": 7535,
+      "reposts": 766,
+      "url": "https://x.com/OpenAI/status/2130698932653363576",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130697431327424512/img/mN3mMyBz5V9BwQRd.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130697431327424512/img/mN3mMyBz5V9BwQRd.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 16:19:46 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2132221908460675464",
+      "autor": "Polymarket",
+      "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_200x200.jpg",
+      "texto": "JUST IN: Mathematicians reviewing OpenAI’s proof of the Extended Riemann Hypothesis describe its approach as “alien,” bearing little resemblance to conventional human mathematics.",
+      "views": 857838,
+      "likes": 11789,
+      "reposts": 778,
+      "url": "https://x.com/Polymarket/status/2132221908460675464",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 21:11:32 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "polymarket",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131910849816342916",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 President Trump orders US government to use AI to defend against cyberattacks.",
+      "views": 781138,
+      "likes": 8387,
+      "reposts": 744,
+      "url": "https://x.com/WatcherGuru/status/2131910849816342916",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 00:35:30 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131934420403892692",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 US Social Security Administration cuts off data access for state unemployment systems following cyberattacks, disrupting unemployment benefits.",
+      "views": 621696,
+      "likes": 5391,
+      "reposts": 794,
+      "url": "https://x.com/WatcherGuru/status/2131934420403892692",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 02:09:09 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2130429982266843333",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest part",
+      "views": 582515,
+      "likes": 3069,
+      "reposts": 301,
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 22:31:03 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2132113071506125072",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Vitalik Buterin promises to not sell his $ETH and says Ethereum will survive the \"AI cybersecurity apocalypse.\"\n\n\"If Ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling.\n\n We're gonna survive the AI cybersecurit",
+      "views": 568511,
+      "likes": 6906,
+      "reposts": 571,
+      "url": "https://x.com/WatcherGuru/status/2132113071506125072",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZbJifnXwAAvAnN.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZbJifnXwAAvAnN.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZbJifqWEAAG7oF.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZbJifqWEAAG7oF.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sun Dec 13 13:59:03 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131783581164880347",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
+      "views": 548993,
+      "likes": 5020,
+      "reposts": 387,
+      "url": "https://x.com/WatcherGuru/status/2131783581164880347",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 12 16:09:47 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131767468628570510",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 Bank of America says 4 of 10 bear market warning signs are now flashing red.",
+      "views": 511513,
+      "likes": 6238,
+      "reposts": 584,
+      "url": "https://x.com/WatcherGuru/status/2131767468628570510",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZWPNwkWcAAqKzr.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWPNwkWcAAqKzr.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZWPNwmWgAAnw-M.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWPNwmWgAAnw-M.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sat Dec 12 15:05:45 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2132156420426461664",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 70,000 blocks remaining until Bitcoin Halving.",
+      "views": 406645,
+      "likes": 4686,
+      "reposts": 434,
+      "url": "https://x.com/WatcherGuru/status/2132156420426461664",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZbw9ivXoAEhrUo.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZbw9ivXoAEhrUo.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sun Dec 13 16:51:18 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131479151567843480",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.\n\nIn persistent mode, GPT‑6.3 Astra can build a custom renderer for an a",
+      "views": 389388,
+      "likes": 2064,
+      "reposts": 66,
+      "url": "https://x.com/OpenAI/status/2131479151567843480",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 20:00:05 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2132248613426184444",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇨🇳 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.",
+      "views": 373876,
+      "likes": 3258,
+      "reposts": 277,
+      "url": "https://x.com/WatcherGuru/status/2132248613426184444",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 22:57:39 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131761846583758977",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
+      "views": 350436,
+      "likes": 5323,
+      "reposts": 380,
+      "url": "https://x.com/WatcherGuru/status/2131761846583758977",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 12 14:43:25 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131479599213351401",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.\n\nIn the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+      "views": 341417,
+      "likes": 2219,
+      "reposts": 74,
+      "url": "https://x.com/OpenAI/status/2131479599213351401",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 20:01:52 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131798456058740801",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸🇮🇳 United States and India to announce major breakthrough in trade deal negotiations at G20 Summit.",
+      "views": 338199,
+      "likes": 4399,
+      "reposts": 370,
+      "url": "https://x.com/WatcherGuru/status/2131798456058740801",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZWrZcEXgAAd62t.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWrZcEXgAAd62t.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZWrZcMXIAA0jOO.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWrZcMXIAA0jOO.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sat Dec 12 17:08:53 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2130360640661512615",
+      "autor": "vercel",
+      "avatar": "https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_200x200.png",
+      "texto": "Kimi vs Kimi.\n\nShip fast → https://vercel.com/ai-gateway",
+      "views": 326006,
+      "likes": 784,
+      "reposts": 102,
+      "url": "https://x.com/vercel/status/2130360640661512615",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130360543756378112/img/bDjADGPab3GCfVcK.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130360543756378112/img/bDjADGPab3GCfVcK.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:55:31 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "vercel",
+      "tema": "china"
+    },
+    {
+      "id": "2131793654146904256",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.",
+      "views": 323754,
+      "likes": 2150,
+      "reposts": 334,
+      "url": "https://x.com/WatcherGuru/status/2131793654146904256",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZWnB51XwAETjVI.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWnB51XwAETjVI.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZWnB51WYAAP2z1.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWnB51WYAAP2z1.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZWnB5zWQAAUY0G.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWnB5zWQAAUY0G.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sat Dec 12 16:49:48 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2130794494970769689",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now officially use your Google Ultra plan in OpenCode\n\nthis gives you access Gemini Neon, Hydrogen, Carbon and Flash",
+      "views": 299174,
+      "likes": 5032,
+      "reposts": 182,
+      "url": "https://x.com/opencode/status/2130794494970769689",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 09 22:39:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2132004419512549836",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "6.3 Astra can directly write machine code.\n\nThis entire one-minute demo is a 16 KiB x86-64 Linux executable, written byte by byte, without an assembler or compiler.\n\nIt includes a 3D renderer processing 524,288 particles per frame and a stereo music synthesizer.",
+      "views": 263748,
+      "likes": 2330,
+      "reposts": 201,
+      "url": "https://x.com/goodside/status/2132004419512549836",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Dec 13 06:47:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "producto"
+    },
+    {
+      "id": "2130716914465042700",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "DeepSeek Flash Ultra Fast is now available in OpenCode API\n\nlook how fast it is",
+      "views": 257736,
+      "likes": 3439,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2130716914465042700",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:31:13 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2132199880005222667",
+      "autor": "Polymarket",
+      "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_200x200.jpg",
+      "texto": "JUST IN: Xi Jinping reportedly concerned that China’s AI industry is growing faster than the Communist Party can maintain oversight of it. — WSJ",
+      "views": 221657,
+      "likes": 3790,
+      "reposts": 308,
+      "url": "https://x.com/Polymarket/status/2132199880005222667",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 19:44:00 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "polymarket",
+      "tema": "mercado"
+    },
+    {
+      "id": "2129969714910884194",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
+      "views": 186045,
+      "likes": 2023,
+      "reposts": 41,
+      "url": "https://x.com/opencode/status/2129969714910884194",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 16:02:07 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2130354508513657010",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Muse Ember 1.1 from Meta is now available in OpenCode.\n\nA lightweight model built for agentic coding tasks. Free until midnight December 15",
+      "views": 184192,
+      "likes": 3497,
+      "reposts": 110,
+      "url": "https://x.com/opencode/status/2130354508513657010",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 17:31:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2131405118146822410",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Let the technology do the talking. 🎬\n\nWatch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life.\n\nAs seen at #NVIDIAGTC in Washington, D.C.",
+      "views": 179276,
+      "likes": 1877,
+      "reposts": 245,
+      "url": "https://x.com/nvidia/status/2131405118146822410",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131404971098689537/img/0-ppmYEbniih0YLv.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131404971098689537/img/0-ppmYEbniih0YLv.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 15:05:54 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2132169018555425041",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "JUST IN: A developer inscribed an open-source AI language model directly on the Bitcoin blockchain so it can't be banned 👀\n\n\"They want to ban open-source language models. So I inscribed a language model on Bitcoin.\" 👏",
+      "views": 171559,
+      "likes": 2719,
+      "reposts": 432,
+      "url": "https://x.com/BitcoinMagazine/status/2132169018555425041",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2132168343637344256/img/pWFJUfBaksNjKvPw.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132168343637344256/img/pWFJUfBaksNjKvPw.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZb7z9AWIAA1Lbr.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZb7z9AWIAA1Lbr.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sun Dec 13 17:41:22 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    },
+    {
+      "id": "2129781908368441380",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long",
+      "views": 127434,
+      "likes": 1869,
+      "reposts": 179,
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 07 03:35:51 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131285058505871417",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "",
+      "views": 112643,
+      "likes": 4097,
+      "reposts": 234,
+      "url": "https://x.com/goodside/status/2131285058505871417",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZPYdw7WsAAp-Sk.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZPYdw7WsAAp-Sk.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 07:08:49 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "otros"
+    },
+    {
+      "id": "2131894788362486042",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "Update from 6.3 Astra, 13 months later",
+      "views": 110805,
+      "likes": 1792,
+      "reposts": 121,
+      "url": "https://x.com/goodside/status/2131894788362486042",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sat Dec 12 23:31:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "producto"
+    },
+    {
+      "id": "2130803382738706516",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "America’s industrial comeback starts with the skills we never lost.\n\nFrom a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future.",
+      "views": 98765,
+      "likes": 1339,
+      "reposts": 149,
+      "url": "https://x.com/nvidia/status/2130803382738706516",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130803303587971073/img/cbqI81PKVL0lDjkG.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130803303587971073/img/cbqI81PKVL0lDjkG.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 23:14:49 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "politica"
+    },
+    {
+      "id": "2132220571727618099",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.\n\nI had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI.  Not all are good, but it can inspire. https://industrial-atlas.",
+      "views": 98609,
+      "likes": 946,
+      "reposts": 66,
+      "url": "https://x.com/emollick/status/2132220571727618099",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZcrTPYWkAEyCYg.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZcrTPYWkAEyCYg.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sun Dec 13 21:06:13 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129989597614510302",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "22 questions with the person behind the 🤗.\n\nWe caught up with @huggingface co-founder and CEO @ClementDelangue to talk AI, open models, and life outside of work.",
+      "views": 97946,
+      "likes": 822,
+      "reposts": 88,
+      "url": "https://x.com/nvidia/status/2129989597614510302",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409013465089/img/VEd0e96Yl9s9R2d9.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409013465089/img/VEd0e96Yl9s9R2d9.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409105694720/img/lPk-inWCSXde8Oxt.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409105694720/img/lPk-inWCSXde8Oxt.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409013473280/img/I5KLUvBAfP4LizTX.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409013473280/img/I5KLUvBAfP4LizTX.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409126678528/img/_FuLpUW_V7DSlOi4.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409126678528/img/_FuLpUW_V7DSlOi4.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 07 17:21:08 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2130698938101682525",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow?\n\nOn a separate research dataset, Astra built a model that predicted drag with l",
+      "views": 96747,
+      "likes": 342,
+      "reposts": 14,
+      "url": "https://x.com/OpenAI/status/2130698938101682525",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130698326165364736/img/dOStuGMhKZ796eWl.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130698326165364736/img/dOStuGMhKZ796eWl.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 16:19:47 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2132222112010252381",
+      "autor": "Polymarket",
+      "avatar": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_200x200.jpg",
+      "texto": "AI math discoveries forecast: https://polymarket.com/r/QHgqlAa",
+      "views": 94558,
+      "likes": 51,
+      "reposts": 6,
+      "url": "https://x.com/Polymarket/status/2132222112010252381",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 13 21:12:20 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "polymarket",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131491572655202660",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "Every Bitcoin cycle 😭",
+      "views": 94034,
+      "likes": 1526,
+      "reposts": 161,
+      "url": "https://x.com/BitcoinMagazine/status/2131491572655202660",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZSUSZ4WEAAciJN.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZSUSZ4WEAAciJN.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 20:49:26 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    },
+    {
+      "id": "2131471744556802165",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlif",
+      "views": 93782,
+      "likes": 1016,
+      "reposts": 55,
+      "url": "https://x.com/emollick/status/2131471744556802165",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 19:30:39 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131765405563695151",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "JUST IN: Tether CEO Paolo Ardoino says \"Bitcoin will support post-quantum cryptography soon. No one is disputing that it shouldn't.\" 👀",
+      "views": 93636,
+      "likes": 1545,
+      "reposts": 159,
+      "url": "https://x.com/BitcoinMagazine/status/2131765405563695151",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZWM9e1XsAAb2DB.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWM9e1XsAAb2DB.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZWM-WgWEAA7IKx.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZWM-WgWEAA7IKx.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sat Dec 12 14:57:33 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    }
+  ],
+  "viral_ia": [
+    {
+      "id": "2131466959531442389",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs",
+      "views": 19114310,
+      "likes": 91037,
+      "reposts": 8958,
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 19:11:38 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130769873542205743",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://openai.c",
+      "views": 4366287,
+      "likes": 26912,
+      "reposts": 2571,
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiMWUAALdSi.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiMWUAALdSi.png?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZICOiFW0AAuA-2.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZICOiFW0AAuA-2.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 09 21:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131469139361530342",
+      "autor": "bindureddy",
+      "avatar": "https://pbs.twimg.com/profile_images/2019406331955015683/XHe0v8Gq_200x200.jpg",
+      "texto": "🚀 BOOM!  GPT Astra 6.3 Is Here!!\n\nNow to see if it beats Neon and Fable\n\nRolling out on ChatLLM and coming to Livebench soon",
+      "views": 2334816,
+      "likes": 1051,
+      "reposts": 40,
+      "url": "https://x.com/bindureddy/status/2131469139361530342",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 11 19:20:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "bindureddy",
+      "tema": "producto"
+    },
+    {
+      "id": "2131129311134650805",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the desi",
+      "views": 1464348,
+      "likes": 9071,
+      "reposts": 1018,
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 20:49:56 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131102053875544569",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Meet your dot in ChatGPT— it can help you with just about anything.",
+      "views": 1305118,
+      "likes": 6120,
+      "reposts": 354,
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 10 19:01:38 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2130698932653363576",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.\n\nUsing the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce ",
+      "views": 1279982,
+      "likes": 7535,
+      "reposts": 766,
+      "url": "https://x.com/OpenAI/status/2130698932653363576",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130697431327424512/img/mN3mMyBz5V9BwQRd.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130697431327424512/img/mN3mMyBz5V9BwQRd.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 16:19:46 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2130429982266843333",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest part",
+      "views": 582515,
+      "likes": 3069,
+      "reposts": 301,
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 22:31:03 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2131479151567843480",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.\n\nIn persistent mode, GPT‑6.3 Astra can build a custom renderer for an a",
+      "views": 389388,
+      "likes": 2064,
+      "reposts": 66,
+      "url": "https://x.com/OpenAI/status/2131479151567843480",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 20:00:05 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131479599213351401",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.\n\nIn the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra.",
+      "views": 341417,
+      "likes": 2219,
+      "reposts": 74,
+      "url": "https://x.com/OpenAI/status/2131479599213351401",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 20:01:52 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130360640661512615",
+      "autor": "vercel",
+      "avatar": "https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_200x200.png",
+      "texto": "Kimi vs Kimi.\n\nShip fast → https://vercel.com/ai-gateway",
+      "views": 326006,
+      "likes": 784,
+      "reposts": 102,
+      "url": "https://x.com/vercel/status/2130360640661512615",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130360543756378112/img/bDjADGPab3GCfVcK.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130360543756378112/img/bDjADGPab3GCfVcK.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 08 17:55:31 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "vercel",
+      "tema": "china"
+    },
+    {
+      "id": "2130794494970769689",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "you can now officially use your Google Ultra plan in OpenCode\n\nthis gives you access Gemini Neon, Hydrogen, Carbon and Flash",
+      "views": 299174,
+      "likes": 5032,
+      "reposts": 182,
+      "url": "https://x.com/opencode/status/2130794494970769689",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 09 22:39:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2132004419512549836",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "6.3 Astra can directly write machine code.\n\nThis entire one-minute demo is a 16 KiB x86-64 Linux executable, written byte by byte, without an assembler or compiler.\n\nIt includes a 3D renderer processing 524,288 particles per frame and a stereo music synthesizer.",
+      "views": 263748,
+      "likes": 2330,
+      "reposts": 201,
+      "url": "https://x.com/goodside/status/2132004419512549836",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Dec 13 06:47:18 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "producto"
+    },
+    {
+      "id": "2130716914465042700",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "DeepSeek Flash Ultra Fast is now available in OpenCode API\n\nlook how fast it is",
+      "views": 257736,
+      "likes": 3439,
+      "reposts": 95,
+      "url": "https://x.com/opencode/status/2130716914465042700",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130716775490756608/img/e3srpa-AaJahS_Va.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:31:13 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2129969714910884194",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "$10 for $60 of Step5 usage on OpenCode Go for the next two weeks",
+      "views": 186045,
+      "likes": 2023,
+      "reposts": 41,
+      "url": "https://x.com/opencode/status/2129969714910884194",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 07 16:02:07 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2130354508513657010",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Muse Ember 1.1 from Meta is now available in OpenCode.\n\nA lightweight model built for agentic coding tasks. Free until midnight December 15",
+      "views": 184192,
+      "likes": 3497,
+      "reposts": 110,
+      "url": "https://x.com/opencode/status/2130354508513657010",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 17:31:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2131405118146822410",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Let the technology do the talking. 🎬\n\nWatch computer graphics and simulation powered by NVIDIA CUDA-X bring science and engineering to life.\n\nAs seen at #NVIDIAGTC in Washington, D.C.",
+      "views": 179276,
+      "likes": 1877,
+      "reposts": 245,
+      "url": "https://x.com/nvidia/status/2131405118146822410",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131404971098689537/img/0-ppmYEbniih0YLv.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131404971098689537/img/0-ppmYEbniih0YLv.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 15:05:54 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2129781908368441380",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long",
+      "views": 127434,
+      "likes": 1869,
+      "reposts": 179,
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY6BSU9acAAdnSS.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 07 03:35:51 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "producto"
+    },
+    {
+      "id": "2131285058505871417",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "",
+      "views": 112643,
+      "likes": 4097,
+      "reposts": 234,
+      "url": "https://x.com/goodside/status/2131285058505871417",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZPYdw7WsAAp-Sk.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZPYdw7WsAAp-Sk.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 07:08:49 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "otros"
+    },
+    {
+      "id": "2131894788362486042",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "Update from 6.3 Astra, 13 months later",
+      "views": 110805,
+      "likes": 1792,
+      "reposts": 121,
+      "url": "https://x.com/goodside/status/2131894788362486042",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sat Dec 12 23:31:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "producto"
+    },
+    {
+      "id": "2130803382738706516",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "America’s industrial comeback starts with the skills we never lost.\n\nFrom a revived auto plant in Louisiana to new factories across the country, meet the people and partners building America’s computing future.",
+      "views": 98765,
+      "likes": 1339,
+      "reposts": 149,
+      "url": "https://x.com/nvidia/status/2130803382738706516",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130803303587971073/img/cbqI81PKVL0lDjkG.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130803303587971073/img/cbqI81PKVL0lDjkG.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 23:14:49 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "politica"
+    },
+    {
+      "id": "2132220571727618099",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "There are many founders selling AI products to industry but fewer using AI to transform industries themselves.\n\nI had GPT-6.3 Astra go through 1,012 NAICS industries & imagine ways they could be transformed with AI.  Not all are good, but it can inspire. https://industrial-atlas.",
+      "views": 98609,
+      "likes": 946,
+      "reposts": 66,
+      "url": "https://x.com/emollick/status/2132220571727618099",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZcrTPYWkAEyCYg.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZcrTPYWkAEyCYg.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sun Dec 13 21:06:13 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129989597614510302",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "22 questions with the person behind the 🤗.\n\nWe caught up with @huggingface co-founder and CEO @ClementDelangue to talk AI, open models, and life outside of work.",
+      "views": 97946,
+      "likes": 822,
+      "reposts": 88,
+      "url": "https://x.com/nvidia/status/2129989597614510302",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409013465089/img/VEd0e96Yl9s9R2d9.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409013465089/img/VEd0e96Yl9s9R2d9.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409105694720/img/lPk-inWCSXde8Oxt.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409105694720/img/lPk-inWCSXde8Oxt.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409013473280/img/I5KLUvBAfP4LizTX.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409013473280/img/I5KLUvBAfP4LizTX.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129989409126678528/img/_FuLpUW_V7DSlOi4.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129989409126678528/img/_FuLpUW_V7DSlOi4.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 07 17:21:08 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2130698938101682525",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Once the agents could generate designs that quickly, running the simulations became the slow part. Could Astra learn from past simulations to predict how changes to a car’s shape would affect airflow?\n\nOn a separate research dataset, Astra built a model that predicted drag with l",
+      "views": 96747,
+      "likes": 342,
+      "reposts": 14,
+      "url": "https://x.com/OpenAI/status/2130698938101682525",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130698326165364736/img/dOStuGMhKZ796eWl.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130698326165364736/img/dOStuGMhKZ796eWl.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 16:19:47 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2131471744556802165",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlif",
+      "views": 93782,
+      "likes": 1016,
+      "reposts": 55,
+      "url": "https://x.com/emollick/status/2131471744556802165",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 11 19:30:39 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130449022254981461",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "Rumor from lab friends: Levent Alpöge has solved the problem of evil, reconciling the existence of suffering with an omnipotent, loving God in 50 trillion lines of Lean",
+      "views": 89119,
+      "likes": 3513,
+      "reposts": 268,
+      "url": "https://x.com/goodside/status/2130449022254981461",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 08 23:46:43 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "otros"
+    },
+    {
+      "id": "2131552150849536035",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀\n\nIn early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many",
+      "views": 85639,
+      "likes": 693,
+      "reposts": 72,
+      "url": "https://x.com/github/status/2131552150849536035",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZTK-B9acAAgSNw.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZTK-B9acAAgSNw.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Sat Dec 12 00:50:09 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2130711882398843279",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "AI-driven molecular design. Open science. New possibilities for discovery.\n\nHear @Boltz_bio Gabriele Corso on the NVIDIA AI Podcast. Episode link:\n\n0:00 Why drug discovery takes so long\n2:08 How Boltz started, from AlphaFold to open source\n5:21 How protein-folding models work  \n8",
+      "views": 78509,
+      "likes": 468,
+      "reposts": 53,
+      "url": "https://x.com/nvidia/status/2130711882398843279",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130698978228314112/img/XxbqwterbKlslUvF.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130698978228314112/img/XxbqwterbKlslUvF.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 17:11:14 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2131439402308043190",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "I’m convinced most of the reason you’re seeing these two Model 7 plots all over Twitter is that people don’t read and assume the x-axis is time.\n\nThe x-axis for both plots is AECI, Anthropic’s internal fork of ECI, which is an index of dozens of benchmarks that lets you assign a ",
+      "views": 77307,
+      "likes": 1045,
+      "reposts": 83,
+      "url": "https://x.com/goodside/status/2131439402308043190",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 11 17:22:08 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "investigacion"
+    },
+    {
+      "id": "2130698940093956400",
+      "autor": "OpenAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "texto": "Our work with Mazda offers a glimpse into how AI could transform physical engineering. \n\nWith Astra carrying out design, meshing, simulation, and optimization, engineers can spend more time creatively exploring new designs and investigating the physics behind them.",
+      "views": 72984,
+      "likes": 291,
+      "reposts": 10,
+      "url": "https://x.com/OpenAI/status/2130698940093956400",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 09 16:19:48 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "OpenAI",
+      "tema": "producto"
+    },
+    {
+      "id": "2130822295241298042",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Grace Hopper helped lay the foundation for modern programming. She developed tools that made it easier for people to write instructions computers could follow.\n\nWe named our Grace CPU and Hopper GPU architecture in her honor. They come together in the NVIDIA Grace Hopper Superchi",
+      "views": 71772,
+      "likes": 941,
+      "reposts": 114,
+      "url": "https://x.com/nvidia/status/2130822295241298042",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZIzlTmXIAA9OpG.png?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZIzlTmXIAA9OpG.png?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Dec 10 00:29:58 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "mercado"
+    },
+    {
+      "id": "2130398686069035060",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "🆕  Copilot Fusion Max ranks 1 on the Terminal-Bench-Science 0.1 leaderboard.\n\nCopilot Fusion Max achieved a 78.1% resolution rate, 10 percentage points ahead of GPT-6 Astra max while costing 74% less than GPT-6 Astra max.\nhttps://docs.github.com/en/copilot/concepts/models/copilot",
+      "views": 71730,
+      "likes": 385,
+      "reposts": 43,
+      "url": "https://x.com/github/status/2130398686069035060",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZCxkE0XIAMj30R.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 20:26:42 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2131606595498893821",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it better\"",
+      "views": 65457,
+      "likes": 893,
+      "reposts": 37,
+      "url": "https://x.com/emollick/status/2131606595498893821",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2131606426833276928/img/1WHna0P4YbAljsEu.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131606426833276928/img/1WHna0P4YbAljsEu.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sat Dec 12 04:26:30 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "politica"
+    },
+    {
+      "id": "2130701607792742742",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Safety starts long before an autonomous vehicle reaches the road, and continues throughout its life.\n\nWe’re working with industry leaders to bring together robust computing, testing and validation, independent assessment, and a strong safety culture.\n\nLearn how our partners are a",
+      "views": 65057,
+      "likes": 664,
+      "reposts": 63,
+      "url": "https://x.com/nvidia/status/2130701607792742742",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2130438649774817281/img/-YDevGCc1HejXfVA.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130438649774817281/img/-YDevGCc1HejXfVA.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Wed Dec 09 16:30:24 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2131578937717539270",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now.\n\nThat is, even if AI development stopped today, we would have years of massive change.",
+      "views": 62948,
+      "likes": 1527,
+      "reposts": 112,
+      "url": "https://x.com/emollick/status/2131578937717539270",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 12 02:36:36 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "politica"
+    },
+    {
+      "id": "2130170589197611136",
+      "autor": "MiniMax_AI",
+      "avatar": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_200x200.jpg",
+      "texto": "It's been an exciting few days since the launch of MiniMax M4. \n \nWe look forward to bringing M4 to more users around the world. If you're interested in partnering with us, we'd love to hear from you.  \n\nHere's a quick note on MiniMax M4 and where to access it today ↓",
+      "views": 55144,
+      "likes": 791,
+      "reposts": 44,
+      "url": "https://x.com/MiniMax_AI/status/2130170589197611136",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HY_hyZfboAAxGYn.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 08 05:20:19 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "MiniMax_AI",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2129970317103960224",
+      "autor": "runwayml",
+      "avatar": "https://pbs.twimg.com/profile_images/1999115192232292353/zOq5-uwB_200x200.jpg",
+      "texto": "HappyWan is here.\n\nNow available in Runway.",
+      "views": 53093,
+      "likes": 318,
+      "reposts": 34,
+      "url": "https://x.com/runwayml/status/2129970317103960224",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129970263811084289/img/7AhonwXN5OSW_C0U.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 07 16:04:31 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "RunwayML",
+      "tema": "producto"
+    }
+  ]
+}
