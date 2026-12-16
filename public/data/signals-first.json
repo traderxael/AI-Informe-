@@ -1,52 +1,343 @@
 {
-  "generated_at": "2026-12-15T09:37:23.327231+00:00",
+  "generated_at": "2026-12-16T05:39:45.818002+00:00",
   "count": 20,
   "sources": [
-    "Ars Technica AI",
+    "DeepMind",
+    "Google AI",
     "Google News — IA Alemania",
+    "Google News — IA China (zh)",
     "Google News — IA Francia",
+    "Google News — IA LATAM",
     "Google News — IA Rusia",
+    "Google News — IA global",
     "Hacker News",
     "MarkTechPost",
     "OpenAI",
-    "TechCrunch AI",
-    "The Hacker News"
+    "TechCrunch AI"
   ],
   "signals": [
     {
-      "id": "0b09960bb2c5",
-      "title": "Noticias actuales sobre la IA: Anthropic eleva el nivel de riesgo de la IA; Burnham insta a su regulación",
-      "summary": "Anthropic aumenta la evaluación de riesgo de la IA y Burnham pide una regulación urgente, según informa WirtschaftsWoche.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZWhDU3MxM0pPWWdFVURWSDAtSHZtMGFxUWtfWmEzdl9ZdXQ3STVIZE1qMl9iejdhRWF1QW9IUC1jSFdnNTQ1UFlJVFh6azcwclcydlJKRHE5NkkwdjRERHZkMFh2U09kU0JxRzR5cDJqTFBuQjU1YVRJNHNKMS0wTlJuYUg3Ti1nS2dDUDVzbFhGdGdoRVpFRmNhNFlsRUVRVEJWZUxlWmloQk9zSnlkZXlWN1YyaGtFcWFJc1Ryajk1dFFCS19z?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "WirtschaftsWoche",
+      "id": "c90add77abaa",
+      "title": "Anthropic: Ha llegado la era en la que los humanos ya no pueden seguir el ritmo del desarrollo de la IA",
+      "summary": "Anthropic afirma que ya hemos entrado en una era donde los humanos no pueden seguir el ritmo del rápido desarrollo de la IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ydzhmR1JPWW5QRWhKTmhIV1diNnhid0MtT1oxYXFEZDNaa0FjazV6N1AwQllNbmx0MEhqYUw4bThHT0tnMFdybWpJSWU3eURWXzNFRGhWQm5CbkZWemt2NTFWU3lYdFXSAWxBVV95cUxNMEpYcmxGQm9BRGhOZEx0TFc1MHNqQkhnWTRwWmI1NThkNXA0QmJwZXlkYnkzMEdxVkh1dG9kUEM3M2FRTlhZNUY1eU1sd3Jid0xGVVk4bl93WF82UDdVRGM4M3JLc0VSbkhOV1g?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "BBC",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-15T08:52:55+00:00",
-      "title_orig": "KI-News aktuell: Anthropic stuft KI-Risiko hoch – Burnham drängt auf Regulierung",
+      "published": "2026-12-16T04:51:22+00:00",
+      "title_orig": "Anthropic：人类无法再跟上AI发展的时代已经来临",
       "summary_orig": ""
     },
     {
-      "id": "9172c2b1083e",
-      "title": "Frente a OpenAI y Anthropic, Apple vuelve a caer en el síndrome de Microsoft de los años 90",
-      "summary": "Apple, al compararse con OpenAI y Anthropic, vuelve a presentar el mismo problema de dependencia que Microsoft tuvo en los años 90.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNE9VdVlDNVNXTi1yTjZxSUEzVEFmYXNnS3MyWFhiZ080NHdkNVV2M0NqXzdLbXh3ZWhqUDIwZFVFX1BSQmdoX2N2TWR1YV9na3NQTHVOMDNidExuVnFGc2I3WHVWWnlCeDlySlB3dG13ZDZ2Z0I2d1k2NEtWMWNEYUhRdEhDckpmWGc5Y21BMnRiRGVZclJQSjVXYzJsUkdPTkZHRGhyLW54SHZTUlpyYzAybjcyRzY1ZG1ralBBb0QxUFJDblBUbm90cHRoZ0k?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "MacGeneration",
+      "id": "59e8352edf03",
+      "title": "Alibaba lanza OpenGuardrail, una pasarela de evidencias para agentes de IA, como código abierto",
+      "summary": "Alibaba OpenGuardrail es un servicio de código abierto que convierte la evidencia de agentes en decisiones de PERMITIR o DENEGAR, controlando llamadas de herramientas MCP, borrado de archivos y despliegues, aunque sigue en fase alfa sin métricas publicadas.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "qwen"
+      ],
+      "source": "lab",
+      "published": "2026-12-16T01:13:58+00:00",
+      "title_orig": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "summary_orig": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost ."
+    },
+    {
+      "id": "7bb051d5bf71",
+      "title": "Goodfire, uno de los auditores de seguridad de OpenAI, recauda 200 millones de dólares con una valoración de 2100 millones de dólares",
+      "summary": "Goodfire, lanzada en 2024, fue una de las pocas empresas contratadas por OpenAI para ayudar a comprender y controlar sus potentes modelos.",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T23:35:00+00:00",
+      "title_orig": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary_orig": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+    },
+    {
+      "id": "bf89e665a44a",
+      "title": "El cofundador de Anthropic afirma que ha comenzado la «singularidad», la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "summary": "El cofundador de Anthropic dice que ha iniciado la singularidad, cuando la IA supera la capacidad humana para seguirle el paso.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMWlVSYU1WdWl1TlhfYklKWnp5b2N1VTliT2JKUHQ4ZTZWN0NTUzljVDVwU3hmR0Q5WVdybEEzVmRKTS13Nm9hVUJYYVVEY0tWR21Gd0tseGw5SXdJ0gFiQVVfeXFMUEJtcFkwOWtzQ1AtZzV6RE5FbUNXTmQxUDVYX2pQbVFKUGtmWDNmSGxpX1FyOG9ZNzRvX1l0cU1sSEpYNE51UWJGWFZabWQzZlNYWkVyT3lHLVl3T3o5YXVDQ0E?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "BBC",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-15T23:29:25+00:00",
+      "title_orig": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "summary_orig": ""
+    },
+    {
+      "id": "fde4ce315aab",
+      "title": "Google publica Gemini Decision 2 para decisiones de IA basadas en probabilidades",
+      "summary": "Google lanza Gemini Decision 2, una IA que toma decisiones basadas en probabilidades.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkRld0pKTk9oZmkzZEh4VW9XWUZKWnExOU1YUkxnbjkyM0N6U050eTc2Q1NlWWNzOXRHbHJDNTh6aFZzY1hDZW4xcGNBNUIzNVlreEtQODVlUGhPODgtNUc0aUt5RzVaTFo1Tld4ZnBMQXN1RElTQXFwejV5MmtIT0FhQXFZcER0ampoMkRrelNhWXNkRFZrRA?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Unite.AI",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-15T22:28:04+00:00",
+      "title_orig": "Google veröffentlicht Gemini Decision 2 für wahrscheinlichkeitsbasierte KI-Entscheidungen",
+      "summary_orig": ""
+    },
+    {
+      "id": "79155542d04e",
+      "title": "Decisión de Géminis 2",
+      "summary": "Los comentarios de la IA generan polémica al sugerir que los humanos son obsoletos.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gemini"
+      ],
+      "source": "social",
+      "published": "2026-12-15T22:07:20+00:00",
+      "title_orig": "Gemini Decision 2",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "73f720e8f54f",
+      "title": "Las 3 mejores acciones de inteligencia artificial (IA) que tener junto con Anthropic",
+      "summary": "Las tres acciones de IA más destacadas para combinar con Anthropic son Nvidia, Microsoft y Alphabet.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGUtNHBYSUZyel9OOVJ3TVowanFJR3dURXZzVVdlRWR4eUpvbjZFdW9CRkFNRzcyMklUdkUxbWJKZjB4MFZrOXBiWlJockw1LWwtZXM1VlFnSVBGdWFpMkJBSHg4aUI0ZVF1NEs2TloyWDlKellEQmFmXzRDaUtEdXRiZmpuYlV1dEI5dlFHWmVSLU9heHZCWTQwcFZXem1xdXNzMnNxT0lsTTBjNlJVS1FKVks?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Motley Fool",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-15T21:32:01+00:00",
+      "title_orig": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
+      "summary_orig": ""
+    },
+    {
+      "id": "1281fb32268e",
+      "title": "43 000 agentes de IA por 5300 empleados: en Anthropic, la inteligencia artificial realiza el 41 % de las tareas complejas",
+      "summary": "Anthropic emplea 43 000 agentes de IA para 5 300 trabajadores, con la IA realizando el 41 % de las tareas complejas.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHE2MnJLTEZmZGRaa0gzdnZHVENqZWFjNGg5anpudW5ZLVV3VmM1V1JiRUpfNnZDRG1IRWRObDhzNUhkWURWVkU3WjhRR2RSN2xGNTdJU3FNb3BtYkRjQzF2SDlIZlpNY09uWGxUb3U5ZVFyMnhJTlpaZUxqeWp2TUFXcHBralk2aHFCVlRUZGNvNHRFQ3NEeHMtU2RLajRkMnd6TE9CdHZRRl9VRVhHZUJwSmU5TmJxRzRBeEh2YjM3MXZMYzQtNjVtQnI3QVR3bVQza2xrYlIwUkQxS0pCQtIB5gFBVV95cUxNQ2ZzRDVYM29sVXJXVGxwNk1HU0k0YmhfRkFrTllacHJpWWxUd0hpbFJtdktTZERzLWNYUkphbGJnMmRBSm5xWTZqMFlOSnJJQ0tnWTdibkd5VE1OVWdIRTVtQXRyRmQ0Q0JsUTVITENuakYxTU0zZi1MM0hQUERmOFdNYXdzZmNobF9vYmVKM1NQNWpOam8yNERTd0xWTW9ubjJPbXdFb2pHOVl3UkxqZWZkdjYwTC1UMzJ0dW5lcFZldFhKamZrd09VOFNkOUpVVjJKZ0ZpemdtOVhpU01ZMGdUV2Rrdw?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "iXBT.com",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-15T19:59:00+00:00",
+      "title_orig": "43 тысячи ИИ-агентов на 5300 сотрудников: в Anthropic искусственный интеллект выполняет 41% сложных задач",
+      "summary_orig": ""
+    },
+    {
+      "id": "b9b3ea948e08",
+      "title": "Según Anthropic, ya ha llegado el momento en que los humanos ya no pueden seguir el ritmo de la IA.",
+      "summary": "Anthropic afirma que la IA ya avanza tan rápido que los humanos no pueden seguirle el ritmo.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TWFscjRZVVAxQlB0V1ZYTGZGRUZKbHROZFJ4VlVtVmZydWlJRmhFS0tFNUFneDdxaXZiWFJYRDdyanpYVE9kMUVkbG9hbjBQd3RJZVB5RVdFRVU?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "BBC",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-15T18:02:43+00:00",
+      "title_orig": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary_orig": ""
+    },
+    {
+      "id": "c89a305ded37",
+      "title": "Lyria 4: Evolución de la generación de música hacia la coproducción",
+      "summary": "Lyria 4 avanza la generación musical de IA, pasando de crear pistas a co‑producir canciones junto a artistas.",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T18:01:30+00:00",
+      "title_orig": "Lyria 4: Evolving music generation into co-production",
+      "summary_orig": ""
+    },
+    {
+      "id": "3234257a61f6",
+      "title": "La burbuja del juicio",
+      "summary": "Hemanth Asirvatham y Elliott Mokski analizan por qué, aun con IA superinteligente, el costo de seguir consejos permite que siga prevalecer el juicio humano.",
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T18:00:00+00:00",
+      "title_orig": "The judgement bubble",
+      "summary_orig": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "Programación dinámica de máquinas extrañas",
+      "summary": "OpenAI empleó GPT‑6 Cyber y programación dinámica para evaluar una vulnerabilidad de NGINX HTTP/2, descubriendo que algunas fallas podrían explotarse con mayor fiabilidad.",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T18:00:00+00:00",
+      "title_orig": "Dynamic Weird Machine Programming",
+      "summary_orig": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "id": "4655025a1918",
+      "title": "Cómo Gemini 4 está ayudando a los científicos a acelerar sus investigaciones",
+      "summary": "Arte digital 3D abstracto con cintas de vidrio esmerilado, estructuras moleculares azules, varillas doradas y esferas lisas sobre un pedestal de piedra.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceLabel": "Google AI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T17:30:00+00:00",
+      "title_orig": "How Gemini 4 is helping scientists accelerate their research",
+      "summary_orig": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+    },
+    {
+      "id": "2c7fea1a017a",
+      "title": "La «start-up» de inteligencia artificial (IA) Mistral obtiene una garantía del Estado francés para un préstamo de 229 millones de euros destinado a sus infraestructuras",
+      "summary": "Mistral, la startup de IA, recibe una garantía estatal francesa para un préstamo de 229 millones de euros destinado a sus infraestructuras.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZm5DYXhzRzRBVmRxT1ZvOWtvem9id1dpc2NRQXQyRjNOaVRUVkpqV0E1d2x5U2VfMFNnNzRPWDdMREdPWFY1N3htTmxjRkdHaTZmMVM5aVNVLWFBcFBXU1kxYXJpNlN2S05FeWoteHotVXhFSEVEaVVsa2xKallzVGZ0TUJoSkZ0cHVvZU9DQzgyd2Zac0NtMWJCS0ZEV0J0UFBNY1B6d3NjSnQxcWVkSllvMW9zX3QzaXc1MmNhN2pKaVQydFExYXpCampPT1RBNjFwYzhVNEtmV1ZBdDY5ZW45UXNYMDJJc3pVTmhn?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Zonebourse",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "mistral"
+      ],
+      "source": "news",
+      "published": "2026-12-15T17:21:24+00:00",
+      "title_orig": "La start-up d’intelligence artificielle (IA) Mistral obtient une garantie de l’État français pour un prêt de 229 millions d’euros destiné à ses infrastructures",
+      "summary_orig": ""
+    },
+    {
+      "id": "4875ac517f25",
+      "title": "OpenAI lanza una importante advertencia sobre una nueva amenaza de la inteligencia artificial",
+      "summary": "OpenAI advierte que una nueva amenaza de IA está surgiendo, instando a precaución y regulación.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Independent",
+      "region": "west",
+      "country": "usa",
+      "models": [
         "gpt"
       ],
       "source": "news",
-      "published": "2026-12-15T07:32:00+00:00",
-      "title_orig": "Face à OpenAI et Anthropic, Apple rejoue le syndrome Microsoft des années 90",
+      "published": "2026-12-15T16:31:00+00:00",
+      "title_orig": "OpenAI gives major warning about a new threat from artificial intelligence",
       "summary_orig": ""
+    },
+    {
+      "id": "5ebed845becc",
+      "title": "OpenAI Skydive lleva el uso de la voz en tiempo real al ChatGPT en Mac",
+      "summary": "OpenAI Skydive es un modo de escritorio para macOS que transmite en vivo la pantalla a ChatGPT, permitiendo control por voz o texto y completando tareas de OSWorld 2.1 en unos 2 minutos.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T11:01:02+00:00",
+      "title_orig": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "summary_orig": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost ."
+    },
+    {
+      "id": "ff2380d1c077",
+      "title": "Gemini Decision 2: Un modelo de decisión pionero",
+      "summary": "Gemini Decision 2 es un modelo de IA pionero que toma decisiones complejas de forma autónoma.",
+      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T09:55:26+00:00",
+      "title_orig": "Gemini Decision 2: A frontier decision model",
+      "summary_orig": ""
+    },
+    {
+      "id": "b998739adf02",
+      "title": "Cómo Meesho permite que la IA apruebe las solicitudes «pull» de bajo riesgo",
+      "summary": "El sistema de revisión de código de Meesh​o, creado con GPT‑6.1 Sol y el SDK Codex, detecta errores confirmados y marca cambios de alto riesgo para revisión humana.",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T08:00:00+00:00",
+      "title_orig": "How Meesho lets AI clear low-risk pull requests",
+      "summary_orig": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "id": "6276ecf02783",
+      "title": "El uso de la IA se está acelerando. También lo hace la brecha entre empresas.",
+      "summary": "El uso de IA empresarial se duplicó en 2026 y los agentes se expandieron a varios sectores; descubre cómo las empresas líderes la aplican y prepárate para 2027.",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-15T06:00:00+00:00",
+      "title_orig": "AI use is accelerating. So is the gap between companies.",
+      "summary_orig": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
     },
     {
       "id": "a138f33e7638",
@@ -65,295 +356,6 @@
       "published": "2026-12-15T00:10:03+00:00",
       "title_orig": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
       "summary_orig": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) appeared first on MarkTechPost ."
-    },
-    {
-      "id": "84ba1eb00f30",
-      "title": "Perplexity alcanza una valoración de 35 000 millones de dólares con la participación de Nvidia",
-      "summary": "El enfoque de Perplexity en IA empresarial está dando resultados.",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "perplexity"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T20:41:52+00:00",
-      "title_orig": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "summary_orig": "Perplexity's pivot to enterprise AI is working."
-    },
-    {
-      "id": "596894ac2d3e",
-      "title": "OpenAI y el NORAD aportan más magia navideña a «El NORAD sigue a Papá Noel»",
-      "summary": "Descubre tres actividades festivas de OpenAI y NORAD: vístete de elfo, crea tu propio juguete o reinventa una historia navideña clásica.",
-      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T20:00:00+00:00",
-      "title_orig": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary_orig": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-      "id": "dd0a1ccf9ed9",
-      "title": "Skydive de OpenAI permite utilizar el ordenador a gran velocidad mediante control por voz",
-      "summary": "Skydive te permite controlar tu computadora hablando directamente con los modelos de OpenAI.",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T19:38:11+00:00",
-      "title_orig": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary_orig": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-    },
-    {
-      "id": "aabad85e102e",
-      "title": "«Skydive»: OpenAI permite que los ordenadores se controlen con IA",
-      "summary": "Skydive, la nueva herramienta de OpenAI, permite controlar ordenadores mediante inteligencia artificial.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeTRxTXVLRWt5MzFKaXF3S2FDSllVZ1MzY0R2YVlRY0hjekNlTWV3OXM5UExWZUdGS3RiWFNPTjhvYWxfSEdWTE4ycTVWUmc0d2gzN3o2dGxjZExhWGlBOUlmei1DVUFodEk4ZzJqWUQ0VGo2YUJ0MjREbVEwa2xwQW9NaTFQeHcxaHpwYV9XSldpYlozTU9ySUFBSXlrMGZTMDNrYXNsMnZMMG4tWXVKU2p3ZjdWMEdjaVlzU00xOFRSM1FyT1duNUZwLWVaQQ?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Handelsblatt",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-14T19:05:56+00:00",
-      "title_orig": "„Skydive“: OpenAI lässt Computer mit KI steuern",
-      "summary_orig": ""
-    },
-    {
-      "id": "6595ae7e9db6",
-      "title": "Microsoft AI en Rusia en 2027: cómo utilizar Microsoft en ruso, crear fotos y documentos con IA",
-      "summary": "Microsoft AI llegará a Rusia en 2027, permitiendo usar la plataforma en ruso para generar fotos y documentos con inteligencia artificial.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ycnhPalFWVHFueC03cUFhOUpZUHJlWUVPMFdva0dvM0d1QWVPQm15aGRsaEJodnVCeHlNbkJmTmprUTVtaG9RYlNtelF4TTFyT0o4bW5TT3RUMWJ2bzVMcmVmUS3SAVhBVV95cUxQV0ctRlhURFVta0VqdjMxWm0xMk9JSk44TzhyQzZWVXJxV1ZYdDgzSGVRMlNuM1pZOEoyYVFzbmwwZHB0WDRfazMxOWx6VnFtTUxxdC1LSU52?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Хабр",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "copilot"
-      ],
-      "source": "news",
-      "published": "2026-12-14T19:02:57+00:00",
-      "title_orig": "Microsoft AI (Майкрософт АИ) в России в 2027: как использовать Microsoft на русском, создавать фото и документы с ИИ",
-      "summary_orig": ""
-    },
-    {
-      "id": "9ad7ac201502",
-      "title": "DeepSeek-V4.1-Flash-1214 añade el uso del ordenador y las llamadas paralelas a herramientas",
-      "summary": "DeepSeek‑V4.1‑Flash‑1214, con licencia MIT, añade uso de computadora de escritorio y llamadas paralelas a herramientas, alcanzando 61,1 en Terminal‑Bench 4.1.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "deepseek"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T18:23:33+00:00",
-      "title_orig": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-      "summary_orig": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost ."
-    },
-    {
-      "id": "250fe17bbcbb",
-      "title": "Descubre Skydive",
-      "summary": "Skydive permite que ChatGPT vea y controle tu Mac en tiempo real, siguiendo instrucciones escritas o de voz mientras trabajas.",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T18:00:00+00:00",
-      "title_orig": "Meet Skydive",
-      "summary_orig": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-      "id": "6b47347d51fb",
-      "title": "¿Es el seguro la solución?",
-      "summary": "Dean Ball analiza cómo las aseguradoras podrían usar evaluaciones independientes para fijar el precio del riesgo de perder el control de agentes de IA de frontera en laboratorios.",
-      "sourceUrl": "https://openai.com/index/is-insurance-the-answer",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T18:00:00+00:00",
-      "title_orig": "Is insurance the answer?",
-      "summary_orig": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-      "id": "b9456b2e0643",
-      "title": "Agente de Gemini",
-      "summary": "Los comentarios de la noticia destacan que la IA está transformando industrias, mejorando la eficiencia y generando debates éticos sobre su uso.",
-      "sourceUrl": "https://gemini.google/overview/agent/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gemini"
-      ],
-      "source": "social",
-      "published": "2026-12-14T17:12:31+00:00",
-      "title_orig": "Gemini Agent",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "1bea0156f764",
-      "title": "El agente gratuito de Gemini empieza a implementarse hoy en la aplicación Gemini",
-      "summary": "El agente Gemini funciona en un chat continuo disponible en móvil, web, macOS y Windows.",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T17:00:04+00:00",
-      "title_orig": "The free Gemini Agent begins rolling out in Gemini app today",
-      "summary_orig": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
-    },
-    {
-      "id": "9c625edf745d",
-      "title": "El nuevo agente Gemini de Google se enfrenta a Muse e Instinct",
-      "summary": "Google lanza el agente Gemini en EE. UU., Canadá, Australia y Corea del Sur.",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T17:00:00+00:00",
-      "title_orig": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summary_orig": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-    },
-    {
-      "id": "3e56e12bb5cf",
-      "title": "Los atacantes aprovechan un fallo crítico de Vite para instalar una puerta trasera dirigida a Claude Code y Codex",
-      "summary": "Actores maliciosos explotan la vulnerabilidad CVE‑2026‑140097 en Vite para instalar un malware que roba credenciales y tokens de herramientas de IA como Claude, Codex, Antigravity y Gemini CLI.",
-      "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-14T13:27:25+05:30",
-      "title_orig": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "summary_orig": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability"
-    },
-    {
-      "id": "1f8e1fd86fa0",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "Los comentarios de la IA revelan que los usuarios están entusiasmados pero también preocupados por la privacidad y el sesgo.",
-      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "deepseek"
-      ],
-      "source": "social",
-      "published": "2026-12-14T12:40:17+00:00",
-      "title_orig": "DeepSeek-v4.1-Flash-1214",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "763f7b94f118",
-      "title": "Preservar la comprensión humana en la era de la superinteligencia",
-      "summary": "OpenAI explica que mantendrá la investigación de IA bajo control humano y no buscará una mejora recursiva total.",
-      "sourceUrl": "https://openai.com/index/preserving-human-understanding",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T12:00:00+00:00",
-      "title_orig": "Preserving human understanding in the age of superintelligence",
-      "summary_orig": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-    },
-    {
-      "id": "9851186b4ad0",
-      "title": "«No sabemos qué está pasando en su interior»: Dario Amodei, director ejecutivo de Anthropic, reitera sus advertencias sobre los peligros de la inteligencia artificial",
-      "summary": "Dario Amodei, CEO de Anthropic, advierte que desconocemos el interior de la IA y alerta sobre sus peligros.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWnhSRkVoakozQVpKT0VmdW9QRkYwQmZoT0NBSktub0w3V1BaVGRmVU9GN05EM09ONHJVdEVwSGRiN29YakdDQV84eHNDdjdkYXkyVmdROEpHM3ozbXhkWTBVNlBra0JTZmpPOXY2ZU4zcndzb0NGTzF2OXZnUmtyV1AwRVpCR09jMWJvZjRBc2ItOW52VXhsSmsxWklabk5VTWRiRThrU0c5VzctbFJUci1vbWJvRFRXYVRQUDNoZ1VSQ09lN2lLM19sNk1MZmZvOGhrMmdGSng3SnN4cnlvT1pzVEhpU0hSZGNTR1lxZUlZeEFQTTZ3YkstTTg2dUdwREdEeEVEbDBfZElzV3ByMlRWT2Z1QzZZMVJ1ZzFoV2RXekNlQ2VrYzNBRGIwNzFXb0RyOXlYcEdmNFRSdkRPMWQ0bEJ2YUFUMWFCUQ?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "BFM",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-14T10:49:43+00:00",
-      "title_orig": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
-      "summary_orig": ""
-    },
-    {
-      "id": "33e7b8d84e8b",
-      "title": "«No sabemos qué ocurre en el interior» de las inteligencias artificiales, afirma el director de Anthropic",
-      "summary": "El director de Anthropic dice que desconocen lo que sucede dentro de las inteligencias artificiales.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVGRRUjlzUThCaS1KS1dSOExmWE1iQ0JUbXd5MDNIdzdKTHU4Qlh2OEFfeDhLNlNFVDAtekwwbkFOR2NsVkoxRWtDTHdsc2hsb0hsVFZzcmd4MkVKdjVEMXVqZmExcjJORGJ1T29SeHpXOWRaeDFoOHJENE1wX2gtcVNRZzZXaE41cVg2RXZEdGRfRlhwM3VpRE1DQ096RVhUQzF6aVlHcC1ueVJRYUo4cnRDSUpfVTEtamMtS3JxYWF2cEdpbWFQbHVLX0pkZzh1dTVwYVNfZWpTc2MxRU1zVmZSVTVvcC1ERlNhMlN4czV0QkVJczlOcTQ5dkJHRy1VV0M3N3NiMlkwNk5lV0tkSmRsbm8?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "franceinfo",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-14T09:24:01+00:00",
-      "title_orig": "\"Nous ne savons pas ce qu'il se passe à l'intérieur\" des intelligences artificielles, affirme le patron d'Anthropic",
-      "summary_orig": ""
-    },
-    {
-      "id": "b14c2b6f4293",
-      "title": "Cómo desarrollan software los equipos de MIXI con Codex",
-      "summary": "MIXI emplea Codex para probar juegos móviles y crear herramientas; un empleado sin experiencia programó un robot con sensor en una semana.",
-      "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-14T00:00:00+00:00",
-      "title_orig": "How teams across MIXI build software with Codex",
-      "summary_orig": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
     }
   ]
 }
