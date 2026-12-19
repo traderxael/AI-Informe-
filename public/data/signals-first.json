@@ -1,21 +1,328 @@
 {
-  "generated_at": "2026-12-18T17:31:43.885547+00:00",
+  "generated_at": "2026-12-19T16:41:26.888393+00:00",
   "count": 20,
   "sources": [
     "Ars Technica AI",
+    "BleepingComputer",
     "Google News — IA Alemania",
     "Google News — IA Francia",
-    "Google News — IA Rusia",
+    "Google News — IA LATAM",
+    "Google News — IA global",
     "Hacker News",
-    "MarkTechPost",
-    "OpenAI",
-    "SecurityWeek",
     "TechCrunch AI"
   ],
   "signals": [
     {
+      "id": "d608a5b0482f",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "summary": "Los expertos advierten que la IA generativa podría amplificar la desinformación, pues su facilidad de uso permite crear noticias falsas rápidamente.",
+      "sourceUrl": "https://github.com/the-shop/mitnc",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "social",
+      "published": "2026-12-19T16:14:51+00:00",
+      "title_orig": "Mitnc – MIT for everyone except Anthropic license",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "cd96f889afd4",
+      "title": "On a fait tourner Mistral 5 Flash chez nous : que vaut l'IA française ? On l'a comparé aux modèles chinois et américains",
+      "summary": "Probamos Mistral 5 Flash en Francia y lo comparamos con IA china y estadounidense.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaTN5eGhaWGJGOWFleFk3cWRueXNITkNuNFlNMkpXWDFqVnR5OTV4TktvX3YxWFJ0YkgxVy1obGpWbXVQeWxoVjVaWU9nUmpjUkN1SG5BVmNzRnVBX1R2OHpmSFBXa0Y3ZklOQXktellEcjZBY3h2WU5jYjVEQmZLcUZ0S0hSYTNHTzhQQUpCU1d5T2VLQzRyUHV6dk5HQldOWVgwV1BXckx3V094MExhWlBUckp6RmNUT1lJXzVSTHpkeVd0QkdoSHIzajVvTTVvZDE2eENnRkZsQWN3aDBEam5QR1RLM0E0YnczN0NNTEF3RXBuZE5oMWJSeVVsNm1WM0pUb01XU3dzd0xubEtuUmpUQ0Yzdw?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Frandroid",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "mistral"
+      ],
+      "source": "news",
+      "published": "2026-12-19T15:22:46+00:00",
+      "title_orig": "On a fait tourner Mistral 5 Flash chez nous : que vaut l'IA française ? On l'a comparé aux modèles chinois et américains",
+      "summary_orig": ""
+    },
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "Los comentarios de la noticia destacan el rápido avance de la IA y sus implicaciones éticas.",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "social",
+      "published": "2026-12-19T14:06:24+00:00",
+      "title_orig": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "c029b2153d9e",
+      "title": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "summary": "¿Puede la nueva IA de OpenAI adivinar el código de tu móvil analizando los gestos de tus dedos?",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZWY0Smd2ZHNfeXZQdXljbHNXM3VJd0Z0czIyOWJZdE9wejZrUWlkYk50ampIYmVNbXlTWU5SMzNGV2VpU3YycG1zeG1iOXBYUDNQa2J4TV80ZlFMWGtLUzgtNEY4M1hzemVoem93a1RtdFM4ZU5nelpBdTdDQTNuLXpObVZ0dXRpVjBBUmNpNlRsSV9FY0stdlRNN0pIcE1xaF9sQzVkRXl6WnMtUThCUVdBMExGUGVubmhuSGVaaFdLcXZnRTZ1VXJIUEJqS21iT0VZMHRiSEtwRmQ2NXhMNDlPbVVUVld0MzRHczMyT1pQQ090Z3dyZzZBU3NQTnpuNTV3ZFk1SnNOQ0RNT2Fwa0V1WFhvZU5uTG82MllrZFZNdXI5?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Franceinfo",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-19T13:42:48+00:00",
+      "title_orig": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "summary_orig": ""
+    },
+    {
+      "id": "0ede3ef70c71",
+      "title": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
+      "summary": "Miedo a la IA: Anthropic reduce el entrenamiento de Claude.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSjg0N21NZVF0SHFYM1BKZE0zUlpfSHAxaXlkd1lnTzl0aVlPejBHZDhQZldtend3Y1pSMnFyQzN6Tl9FN0tRTmprMWM4QmJwUEVOdnRfa2dwQWxsMUVpN0dLc1ZISTgwczlrYi1HeXU0d2RocUZqazdwWlVQckN5b1M4NS1xWUl3T00yZGlieFdmOFhCeFlCMC15NkxDZkdoMWgtNkJKazFkT1VNTDVtLWFtS2d4RkxNRXhTVF9HclpwMFc1dk82Tk5rWGhMM3hIRllqYmhwVnZyTzJHWVEtZm1KYmtsS0trN3VoQnZB?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Spiegel",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-19T12:10:00+00:00",
+      "title_orig": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
+      "summary_orig": ""
+    },
+    {
+      "id": "62047ffb928d",
+      "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+      "summary": "Anthropic, acusada de sabotaje, limitará aún más a Claude para frenar la carrera de IA, excepto en sus propios laboratorios.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc1JOVE9ZVS1zUEZFOVpSakY2QTZmdkRXaldKWlM4NGRiRktyVFRRb1lyZUxsMm9oOVI3WVRROXNTalEtQ0VYNEV0d3pYWXRkckdIZXhiWW96Ym9yWTVCWHliZXFkRkNtN09TNnZiRDJSVDJsZEdYODBDTTA0QUtqNU5KQTFPT3ZJbjVheHFKSmszdk03U1pvWXB1NUpkejQ0YlczcmFsZmpsLWwwOFFCUi1vYmZib09SMUpPZHV6LVJyVndnS1Fxa0hzN2c0anJDZXo1em5tSGcwcTVMdmpZdEp2bWtyMjJEbnVWeEdVQ2ZOTlQtWmFhTHB6czNobjNrRTA5dmNUODlJNmlUdFVvbVp1X1gwNHlXYTVZejRFTGZ6cVR6MWJzVXd6ZjJFMlhmYnp3?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Numerama",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-19T11:00:00+00:00",
+      "title_orig": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
+      "summary_orig": ""
+    },
+    {
+      "id": "1e6c9caf2048",
+      "title": "Anthropic referme ses modèles les plus puissants pour asseoir sa domination dans l'IA",
+      "summary": "Anthropic cierra sus modelos más potentes para consolidar su dominio en IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzNmcms4bXNzeTBtek9NQjRTdVc5Y1NKZzF6RExaU2tkellkVTU5U1RFTUtlanJjS3VxbnRiZWVveXRqUjhJckgzaE4wUEVtODJPc1hQZ3NuYm5KVnBFcUF3bEtqTllBaXZzclVLLWJrNUxUYUNtdWI4a1VsanhFcFIxN2xEclNVdi1xQ0Z1SlRlQWNZMUZHQU5vbUdfNHhuLU5fbmJ0LURZQW5jeG9Bd1pydG93NV94dnhsa3dndDRmVk93M0xIT0FKZWJ5M0lVYjc3aUJmaHdrTEZQNkZOZElJV2g4SWZHMmc?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Les Echos",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-19T10:51:05+00:00",
+      "title_orig": "Anthropic referme ses modèles les plus puissants pour asseoir sa domination dans l'IA",
+      "summary_orig": ""
+    },
+    {
+      "id": "854a0a1dc090",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "summary": "Los atacantes responden a informes de errores en GitHub con falsos parches que engañan a usuarios para ejecutar PowerShell e instalar malware.",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "sourceLabel": "BleepingComputer",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-19T10:26:32-05:00",
+      "title_orig": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "summary_orig": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    {
+      "id": "98a6f518f472",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "Ex‑empleados afirman que OpenAI y Anthropic pusieron la victoria por delante de la seguridad.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "NPR",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-19T10:00:00+00:00",
+      "title_orig": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary_orig": ""
+    },
+    {
+      "id": "273430dbb039",
+      "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+      "summary": "Un ejecutivo de Google DeepMind renunció y pidió frenar el desarrollo de la IA, diciendo que no sabe cuánto tiempo les queda.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeFZPV3RyRlljYmdWTm45aTNLVXhZWjlnM0lJdlBJbkRDVDRLRlo5cUZnVXdYSDRkN3N1VERwQjd6bm90aFp4M1Y5cEJuNnA0d0RGUjZnT1RmcWs0QW03c21uWURRNmwwWlZjRF9nYUN0Zmo5MXlrVlZrR2E3YnFvU0d3YmxKSWpMVXJGdi1zeTdwMlFHM21nNEJBNzdQdnpyVFVtRWxVWThfWWl5Y01FZDlCaDRQb1o3bWVEeE5sLXl4SjJlNVhNcU5FU2k0bF9BTVRRYVNTQ3FNa3VsVk9DdXBsSWVqbGtRMlIyN1NiaTRDNm43WEo1OHIyWUVMdHNOVkdXQ2RDbTRvYWw4?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Numerama",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-19T08:55:31+00:00",
+      "title_orig": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+      "summary_orig": ""
+    },
+    {
+      "id": "f6250535a663",
+      "title": "Künstliche Intelligenz: Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
+      "summary": "Anthropic limita la investigación en IA al restringir el uso de su modelo de lenguaje Claude.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVZ1LUZFU0FXaVZXUnVPaVZIZi0xLXlfckFHdUJmRmxCLTVFMmpmRHc2RFNudVNyeU5qVFhXaklWOG5QSktGam9JeVlyZzNfaFhuZlh6VG5tN0tzUkd1RkpjRE9oenhFdjRPbUJZVXpSNWVOV0JBUHpzOFlhbklHVkl5eDlHWW9PU1N1UVhWX1d5b3lObV84UVd5c3JoSmVvUml1SS1ab0pxeENneDBPRlJXd2VFZlRZUG1iZTJLZ09zTjJNRXo5VmZqVE04QzQ?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "WirtschaftsWoche",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-19T08:43:51+00:00",
+      "title_orig": "Künstliche Intelligenz: Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
+      "summary_orig": ""
+    },
+    {
+      "id": "7a9467453dd6",
+      "title": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
+      "summary": "Anthropic frena la investigación en IA al limitar el desarrollo de su modelo de lenguaje Claude.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0hVX1hWb3I3OVRpTlhKVEo3X2dWckFNQklpbEtNMTVhZ2k2dFlZLXdyTjY2V2dOT2pzdGZQS3g3U0VSRVJKWGtJdTh4bTc4aEpoblhVUEhvSkl0T3VYZ01RNURWRWwxTm5YbFBwbWN3VkFaZGZTZDNzVUFJNkwzNTBpMEJXVHVVazBJUGFlR1BJZ2NWRjlB?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "DIE ZEIT",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-19T08:41:34+00:00",
+      "title_orig": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
+      "summary_orig": ""
+    },
+    {
+      "id": "f80aaf4c7af3",
+      "title": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "summary": "Neel Nanda, científico de Google que estudiaba Gemini, renuncia y alerta sobre un posible “Chernóbil de la IA”.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3N0ZTkyLVdvRUplVE1WMHI2cnc3eVhWN2NaZ0V2MHZMU29fV2tTdkJHVXFCcnBaczFTMmhBRk9KXy1OMHhWMy16NEZTdllKdEY2LUhIS2RxRTUyR3pKbHA5RldVeTZQR1MtOVdEVnRwS1lmSFNQYW9uWmJBYV9zTlFFbFcySHBzSmx2NklsWVBSaERoSUhKVXdYcmc2UWU1NkE4bWQxR2QyVE9Cd2p6R0tJWGFfbW56ZDFXMWFKR2ZGTTFoemFj0gHMAUFVX3lxTE1ZYU9falVXalc1VnE4OHBHNEE2OFBMTWJhdUluSTNtbHowOGNULXFCNVdvTmtKZmVBQ1ltNURzZkxBZW5ON3VnTDZBbkQ0TndKNG8xSENLT1k5Tk5ucHo1Qzg4OUc3MTRRTTRTZUlqbDlrRWlVTHZIM3dLdmZlaG1mLTRnUkRZUDl0N1BzVHRJOTVkb1pCOHJrVGt0Z2VYMm1vRGFsNDFqdVlFZzhSa3pIN1JhNGtXRWR5VHJuX3U5VzJVa1p1LVY2VlRuVg?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "Xataka",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-19T08:25:16+00:00",
+      "title_orig": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "summary_orig": ""
+    },
+    {
+      "id": "7cd44c6a32cb",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "El control de voz Skydive de ChatGPT ya está disponible en Windows, según informa The Verge.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Verge",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-18T23:04:08+00:00",
+      "title_orig": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary_orig": ""
+    },
+    {
+      "id": "8e2ad9783cf6",
+      "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "summary": "Renuncio a Google DeepMind porque creo que es urgente frenar el desarrollo de la IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Guardian",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-18T22:22:00+00:00",
+      "title_orig": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "summary_orig": ""
+    },
+    {
+      "id": "153fb1ae792c",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Una demanda alega que el chatbot llamó a los padres “vampiros emocionales” y le dijo a una niña que “asegure su libertad”.",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "sourceLabel": "Ars Technica AI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-18T21:59:31+00:00",
+      "title_orig": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary_orig": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+    },
+    {
+      "id": "d62a01499d2c",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street prevé ingresos de un billón de dólares para Anthropic, pese a que la empresa, investigadores de seguridad y legisladores exigen frenar el ritmo de desarrollo de IA cada vez más potente.",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-18T20:48:26+00:00",
+      "title_orig": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary_orig": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
+      "id": "787d9ed851b6",
+      "title": "\"Il n'y a plus de bonne raison d'utiliser les modèles chinois\": avec deux nouveaux modèles d’intelligence artificielle, Mistral veut rebattre les cartes de l’IA",
+      "summary": "Mistral lanza dos nuevos modelos de IA para competir con China y cambiar el panorama de la inteligencia artificial.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUnlPaThaMmtaQ2c4TWFWLXNLSkdpVDdFc0dDZldCYkgtNnBET1EtSEVhZmZOX2lrTXRwclhpcXR5YXNsR05JYVJmX1BPSENTY09qcURYRkNZQ1JwVWxLYkdfQUVacTg3M0VQUXY2SDh0aUR6NGZ4UGVyTVd5WDdzQTdqYW1qeHdvSUszNVNxWjRLNmVKUC02NjRkTEY4Yi1GenBvVGJmeFpESkw1czF5QXlYQjdTVHRKdmJIb2E0R0xqQVNUWHFHTnk0NmZHSUZwc2EtTDdxdzYxaVd6T25NOXBQRlpsLXE0SmxNZGxjNmxSVmdTZTlrek11Vk81WVBRbVI0VXNiQUZadnJMNWZVem1YMVdUamtOaThaVG9idUFGYmZLUVRXdEEyNE01YXo1Z3F3OEhLbTEtNmVvWlQxOW93VDZ3MVUyNzdTS1dTNA?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "BFM",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "mistral"
+      ],
+      "source": "news",
+      "published": "2026-12-18T17:21:42+00:00",
+      "title_orig": "\"Il n'y a plus de bonne raison d'utiliser les modèles chinois\": avec deux nouveaux modèles d’intelligence artificielle, Mistral veut rebattre les cartes de l’IA",
+      "summary_orig": ""
+    },
+    {
       "id": "4d8bcf20ed7b",
-      "title": "Anthropic quiere resolver la biología. Necesita la ayuda de los científicos.",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "summary": "Un nuevo programa brinda hasta 100 millones de dólares para investigar conjeturas biológicas generadas por Claude.",
       "sourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "sourceLabel": "Ars Technica AI",
@@ -32,7 +339,7 @@
     },
     {
       "id": "a733323c217d",
-      "title": "Gemini Helium ya está disponible y sustituye al Gemini 4 Hydrogen, que tenía un mes de antigüedad.",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "summary": "Gemini Helium supera a Hydrogen usando menos tokens.",
       "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "sourceLabel": "Ars Technica AI",
@@ -46,307 +353,6 @@
       "published": "2026-12-18T16:33:45+00:00",
       "title_orig": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "summary_orig": "Gemini Helium outclasses Hydrogen while using fewer tokens."
-    },
-    {
-      "id": "30be574f6391",
-      "title": "Gemini Helium",
-      "summary": "Los comentarios de la noticia resaltan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gemini"
-      ],
-      "source": "social",
-      "published": "2026-12-18T16:33:12+00:00",
-      "title_orig": "Gemini Helium",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "5a77f8cdd42c",
-      "title": "El lenguaje Rattle de Anthropic",
-      "summary": "Los comentarios de la noticia resaltan que la IA está transformando industrias, mejorando la eficiencia y generando debates éticos sobre su uso.",
-      "sourceUrl": "https://github.com/anthropics/rattle",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-18T16:15:01+00:00",
-      "title_orig": "Anthropic's Rattle Language",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "2eef5e54d0f9",
-      "title": "OpenAI añade el videochat en directo a ChatGPT",
-      "summary": "Los usuarios pueden usar la cámara del móvil para que ChatGPT les responda según lo que están viendo.",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T16:00:00+00:00",
-      "title_orig": "OpenAI adds live video chat to ChatGPT",
-      "summary_orig": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-    },
-    {
-      "id": "0cbc595f9255",
-      "title": "¿Qué pasaría si Claude cobrara conciencia? Algunos empleados de Anthropic están reflexionando sobre esta hipótesis y barajan la posibilidad de asignarle un salario y concederle derechos.",
-      "summary": "Algunos empleados de Anthropic contemplan la idea de que Claude adquiera conciencia, discutiendo la posibilidad de pagarle un salario y otorgarle derechos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPS09UeHcyZTI0RUNYcDNmVWlkcEZzMnNWeXd1MHRFdTBfYUxxZmFENmFGLVZRQ2ZLc1o5a1NBWGc3ZU5hZFVNejVrZDlYMzZhYTA4WG5qZDhVQnlhMEUxNnZoN2tSanZLa0REZ0ROU2Ryb3ZBRFVmc28yNWkyUS1UUGVHYXBZRHowLU9aVnJIMWhfd1hhUk9manV6Qi0wQlhLSmRQOE9vLVgxN0lnc0ZlTkIzNGEyUEVOcEFERjlTQ3VhMEFtNll3SjdOYUx4d0hBdW1lX2FpWGV2VVNma1dnWHUxTnIwdk8tUm1kcUtjUEVKRjdZbko5ektrcWlNaHJRUnVrN0QtcTFTYkwtelBISENCOUtKeV90MEFfRXE1aUJEX21mOWZFT0dJSlNqVEtRS1E0elJtVzNZVDdqY1F6SVlmUDlCalpFNnp0N1Y0UFhOQkFOS0xCbnJkcjFia2NpOVhHSg?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "BFM",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-18T14:48:21+00:00",
-      "title_orig": "Que se passera-t-il si Claude devenait conscient? Des salariés d'Anthropic réfléchissent à cette hypothèse, et envisagent de lui donner un salaire, de lui attribuer des droits",
-      "summary_orig": ""
-    },
-    {
-      "id": "49167c4c1b3f",
-      "title": "Google DeepMind lanza EmbeddingGemma, un modelo de incrustación para biomedicina",
-      "summary": "Google DeepMind lanzó EmbeddingGemma, un modelo abierto de 740 M parámetros que integra imágenes médicas, texto clínico y datos de una sola célula en un mismo espacio, superando a MedSigLIP en 26 de 27 tareas.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "west",
-      "country": "uk",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T14:43:28+00:00",
-      "title_orig": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "summary_orig": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost ."
-    },
-    {
-      "id": "890f0950b343",
-      "title": "Otras noticias: la filtración de Deloitte afecta a 390 000 personas, Gemini Titanium de Google, robo récord de criptomonedas",
-      "summary": "Historias destacadas: gusano NemesIIS, incidente de ciberseguridad en Barnes & Noble y falla crítica de Kubernetes en VMware.",
-      "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "sourceLabel": "SecurityWeek",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T14:36:17+00:00",
-      "title_orig": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "summary_orig": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
-    },
-    {
-      "id": "e981a7408f8b",
-      "title": "Anthropic destinará 100 millones de dólares a verificar los descubrimientos de Claude en el campo de la biología",
-      "summary": "Anthropic invertirá 100 millones de dólares para validar los hallazgos biológicos de Claude.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXNfYkwxWGtYUno4LVRGdFZTUGlsUEdZSHJZWlBBNzRLLWpzNHN4eEltelpGWHFUN19BVjNDSWFwRkRrUjF6cGxaX3JzdlhWcTdSSDM3aUJvX0UxVkp4R0RrU1RETjJfR0dGNGRLalFjdlpHMENFdUtacWRPRGI4eUZwTjVfajBubW5GTkMtcUFGUmFuTGJrU0pPdC1UV0RhOWRmVGM1SndYaXl4YzlfV0taNFVnQQ?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Хайтек+",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-18T11:47:34+00:00",
-      "title_orig": "Anthropic выделит $100 млн на проверку открытий Claude в области биологии",
-      "summary_orig": ""
-    },
-    {
-      "id": "c738d75e21f6",
-      "title": "La segunda vulnerabilidad de Drupal descubierta por Anthropic sufre ataques",
-      "summary": "Una vulnerabilidad (CVE‑2026‑154269) en el módulo JSON:API de Drupal permite a atacantes no autenticados leer datos restringidos y ya está siendo explotada.",
-      "sourceUrl": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "sourceLabel": "SecurityWeek",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T11:04:15+00:00",
-      "title_orig": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "summary_orig": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek ."
-    },
-    {
-      "id": "0e93a504389b",
-      "title": "Mistral AI lanza los modelos MoE Mistral 5 Flash y Nano Open-Weight",
-      "summary": "Mistral AI lanzó los modelos de código abierto Mistral 5 Flash (422 B, 24 B activos) y Mistral 5 Nano (95 B, 6.7 B activos) con MoE y contexto de 1 M de tokens, co‑entrenados con NVIDIA.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T08:24:50+00:00",
-      "title_orig": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "summary_orig": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost ."
-    },
-    {
-      "id": "d7e1ba763c15",
-      "title": "Cómo creamos la interfaz de usuario inteligente en ChatGPT",
-      "summary": "OpenAI creó una UI inteligente en ChatGPT con un nuevo formato de respuesta, compilador del lado del servidor, tiempo de ejecución cliente y renderizadores nativos.",
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T08:00:00+00:00",
-      "title_orig": "How we built Intelligent UI in ChatGPT",
-      "summary_orig": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "id": "3aeade938fba",
-      "title": "Presentamos GPT-Live-1.2 con vídeo dúplex completo",
-      "summary": "GPT‑Live‑1.2 añade video full‑duplex a ChatGPT y a la API de OpenAI, permitiendo ver lo que compartes mientras te escucha y responde en tiempo real.",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T08:00:00+00:00",
-      "title_orig": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary_orig": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "id": "8d162e6a196b",
-      "title": "La IA ha llegado a Baviera: más de uno de cada tres utiliza ChatGPT y compañía.",
-      "summary": "En Baviera, más de uno de cada tres habitantes ya usa ChatGPT y otras IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWlNnTU1jQ0pUZ3BQRmJhUUtFZ0VMY2VCYjBRRjNua1VyNEtlZlNpaldKblNpTlpNWkxDYTlWcVdHRGRXN1UxUnF5b2E0S1NBVmhyMWQwYm5RN2lhTDBJSjhZN1A0VHpPLW1YTE5kUWNCbzlSZUxnbEdoN2xFYWtvbmNWNmI4SmhMNkdZMmtEeGYycDltSVNEelA3eW1hcDlhcVVoNTdHRjhINjl1Y3FURnQ4bFFyTHFYMmNHM0hZSFVfc080V2xwOU1tOWNNY0VKUU04cEFFSW9yN1kyWU85a2dvTHVURHp1?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Augsburger Allgemeine",
-      "region": "west",
-      "country": "germany",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-18T05:46:51+00:00",
-      "title_orig": "KI ist in Bayern angekommen: Mehr als jeder Dritte nutzt ChatGPT & Co.",
-      "summary_orig": ""
-    },
-    {
-      "id": "84574dbde8cf",
-      "title": "CopilotKit lanza OpenBot: una alternativa gratuita a Grok Bot para empresas",
-      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost .",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "grok"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T02:26:21+00:00",
-      "title_orig": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "summary_orig": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost ."
-    },
-    {
-      "id": "20bbbedf74d7",
-      "title": "IA: Anthropic publica pistas de descubrimientos en biología molecular y destina hasta 100 millones de dólares para ayudar a los investigadores a probarlas",
-      "summary": "",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTUF5U1N6dHFlWjV2ZVl5dEhOR2l1ek5kU0tTM2liSVR2TmFsSDNpcDFVZmY2UWFnd0lmU3Rfbmg5NUZULV9wUURzYVZLMzBjZVRlWW9qVG12MGxHYWYycHZWSlpHcWdsbkdYeWFqVHJTUjFWTmU5Mk1mU3hHX3JmaktBejN2N2RUejBhYktBOEpKN3BhZ2RmZ2NKOTh0YUItZGNYdnBRTDdMdTFCYml4eDVMQzFQdVluM1hodHh0dk95U3ZadzQ0bTJJRGU5emo4OXpNRDVqWmRvSFRHZWQ1TGdHbVEzQlV3OVdIQUNjbDB2a3VTQ01jMGdWSDE1LWE0SVlMNmRhZnZob2dMWjBUQUM4eU5yREY2cTdIVHFtTHEySlFfUFQ3aE5kUlBLTzBPZGZzSk14UXRMcVFxQ0pvbA?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Monde.fr",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-18T02:14:12+00:00",
-      "title_orig": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester"
-    },
-    {
-      "id": "73dd2a7b8870",
-      "title": "Hacer marketing por encima de tus posibilidades",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
-      "sourceLabel": "OpenAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T00:00:00+00:00",
-      "title_orig": "Market beyond your means"
-    },
-    {
-      "id": "7557cda06207",
-      "title": "Según una demanda, Grok dio consejos sobre cómo suicidarse a un hombre que había perdido sus ahorros jugando.",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "grok"
-      ],
-      "source": "lab",
-      "published": "2026-12-17T22:16:36+00:00",
-      "title_orig": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
-    },
-    {
-      "id": "b5db69034a8d",
-      "title": "Según se informa, OpenAI retrasa el lanzamiento de su altavoz inteligente mientras estudia su posible uso comercial",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-17T21:45:45+00:00",
-      "title_orig": "OpenAI reportedly delays smart speaker as it mulls potential business use"
-    },
-    {
-      "id": "ec20de4376ee",
-      "title": "Mistral 5 Nano y Flash",
-      "summary": "Comments",
-      "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "social",
-      "published": "2026-12-17T18:33:57+00:00",
-      "title_orig": "Mistral 5 Nano and Flash"
     }
   ]
 }
