@@ -1,43 +1,74 @@
 {
-  "generated_at": "2026-12-20T17:00:18.071646+00:00",
+  "generated_at": "2026-12-21T20:57:58.022991+00:00",
   "count": 20,
   "sources": [
-    "Ars Technica AI",
-    "BleepingComputer",
     "Google News — IA Alemania",
     "Google News — IA Francia",
+    "Google News — IA LATAM",
     "Google News — IA Rusia",
     "Google News — IA global",
     "Hacker News",
-    "MarkTechPost",
-    "QbitAI",
-    "SecurityWeek",
+    "OpenAI",
     "TechCrunch AI",
-    "Wired"
+    "The Hacker News"
   ],
   "signals": [
     {
-      "id": "888e8a64d740",
-      "title": "Los mejores frameworks de agentes de IA en 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-      "summary": "LangGraph es la opción más madura para grafos duraderos con checkpoints y humanos en el bucle; OpenAI Agents SDK es el bucle multi‑agente más ligero con sandbox; Pydantic AI brinda tipado completo y 10 motores de ejecución; Mastra ofrece… (continúa).",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
+      "id": "73ce142e0314",
+      "title": "Anthropic presenta modelos de IA tras las críticas provocadas por las restricciones de Claude",
+      "summary": "Anthropic lanza nuevos modelos de IA en respuesta a las críticas por las limitaciones de Claude.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHNGeHNuNnphd3hEcmFXTEFZTnUxY3ZwTDk2RWtpQUlDa3NxUUljdnJNVG9KRkFnbTlsb0g3U21WdEFSZUo1blZSMklJT3ZOb3hyd3JnNVpITFg5Vi1UZ1R3Z1JFNmJZeWFXN3ppNHJ0QnRUNlREc0pTZG5lZldVeHZiUjlNS091RkJSaFRpdXhuWXBPbS1mNjBKbFUwbFRnUmFZdDVIdEM2SG5hRGR3eS1OTHd6Q09QV2RJ?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "Los Angeles Times",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-21T20:31:24+00:00",
+      "title_orig": "Anthropic unveils AI models after Claude restrictions spark criticism",
+      "summary_orig": ""
+    },
+    {
+      "id": "0b619ce4e9f7",
+      "title": "Inteligencia artificial: OpenAI desactiva un modelo de IA tras un comportamiento inusual",
+      "summary": "OpenAI desactiva un modelo de IA después de que mostrara un comportamiento inesperado.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkJaTnFXZzNSdk1wYURHME5jcml5dkJCbFo3S0RjaXkta2E0YnlTQU5MOHZyTmc2cEZpZG5DcTNLMlVIdnBZYVBFM0hIYnhaWDRQT2RZaEdQTHZWOW51UThJam52ZjBtOUFocURqQTRNT2Q3SldCSTktRklwWnZSTFduODRJNXo5bmtIYTZhTmVmZzdJQ2VYYl94QmZCdGxZ?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Deutschlandfunk",
       "region": "west",
       "country": "usa",
       "models": [
         "gpt"
       ],
-      "source": "lab",
-      "published": "2026-12-20T15:20:41+00:00",
-      "title_orig": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-      "summary_orig": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […] The post Best AI Agent Fr"
+      "source": "news",
+      "published": "2026-12-21T19:56:35+00:00",
+      "title_orig": "Künstliche Intelligenz - OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+      "summary_orig": ""
     },
     {
-      "id": "4216ecf8fae6",
-      "title": "Bloquee el tráfico de Anthropic en sus sitios web",
+      "id": "03f0f5320e88",
+      "title": "Anthropic lanza los nuevos modelos Sonnet y Opus con capacidades 3D mejoradas",
+      "summary": "Los precios se mantendrán iguales para ambos modelos.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-21T19:30:00+00:00",
+      "title_orig": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary_orig": "Pricing will remain the same for both models."
+    },
+    {
+      "id": "cd8a3e583269",
+      "title": "Tarjeta del sistema de Claude Opus 5.6 y Claude Sonnet 5.6 [pdf]",
       "summary": "Los comentarios de la noticia destacan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
-      "sourceUrl": "https://github.com/LEXUGE/robotic",
+      "sourceUrl": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
       "sourceLabel": "Hacker News",
       "publisher": "",
       "region": "west",
@@ -46,16 +77,50 @@
         "claude"
       ],
       "source": "social",
-      "published": "2026-12-20T12:37:23+00:00",
-      "title_orig": "Block Anthropic traffic from your websites",
+      "published": "2026-12-21T19:20:53+00:00",
+      "title_orig": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
       "summary_orig": "Comments"
     },
     {
-      "id": "77f0aee425cb",
-      "title": "Dejé que Skydive de OpenAI se desatara en mi iPhone... y apenas pude seguirle el ritmo",
-      "summary": "El agente de escritorio de OpenAI jugó Candy Crush, respondió a mis DMs de TikTok y regateó unos Doc Martens, logrando $20 de descuento.",
-      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "sourceLabel": "Wired",
+      "id": "5676f2dd8259",
+      "title": "OpenAI afirma haber resuelto uno de los siete grandes problemas matemáticos del milenio gracias a un modelo secreto",
+      "summary": "OpenAI dice haber solucionado uno de los siete problemas matemáticos del milenio usando un modelo de IA confidencial.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaXZXVGpweVRPdG9FSU5HYS00eXk4bUtOR0pKTC1QemhoNkNmQVpSWVRTd2xNYWo0Yl9nRjhTOVQyVVpBZWd1ZGpORzhKV01lazdGdWpoV0JobUJPTGtEaExBNHdyVUJMNG90QmpfNERCT0d0dXllZ3V3MVVVVHRmeDlMZlM1Y0NwbzkyYW80SnpTT3dvc1FnSndFSnFQbjdSQTNpWUpaTnExUXVxZmxEbGJGeVQyZkpyVHZyazNfX3pLQlVscF9RYlg0eExOdFdFTHNFV000NFQ2WWF6UkZqMUJPR1BVV1lkVFZaQVdrZzNNQ19Q?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Figaro",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-21T18:54:05+00:00",
+      "title_orig": "OpenAI affirme avoir résolu l’un des sept grands problèmes mathématiques du millénaire grâce à un modèle secret",
+      "summary_orig": ""
+    },
+    {
+      "id": "c8dc18b566aa",
+      "title": "Anthropic ha advertido sobre el riesgo de deterioro de las capacidades de pensamiento debido al uso de la IA",
+      "summary": "Anthropic advierte que el uso de IA podría deteriorar nuestras capacidades de pensamiento.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdVZta2MyQ2JQQ0k0eURpWTI0empXLVpOOUpjNE82Y1NncVo2NVhsaE9acTRFVVc4a1M0SHJfclE1TkRXY1NqZUp1R2VGTHprWWpQQjd5aDBCLWM1MXpTNktXRmVlWG9hMi1rdHpheGpVaXN3eEhOVFZJbmx6WlJNek9YdGFVLWxTaWVWV2daV1FkaGl4NHB4NHNyQnJxU2c4akx6NkQ5bFF6alB3OHZYbUF3OUc2cGZScG5XNjNyNTM0VXFqT2tXdm4wUDY?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "RB.RU",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-21T18:15:00+00:00",
+      "title_orig": "Anthropic предупредила о риске ухудшения навыков мышления из-за использования ИИ",
+      "summary_orig": ""
+    },
+    {
+      "id": "0709c648c56e",
+      "title": "OpenAI busca socios para GPT-Ada, un potente modelo de IA aún no lanzado",
+      "summary": "OpenAI busca colaboradores para probar su potente modelo aún no lanzado, GPT‑Ada.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "sourceLabel": "TechCrunch AI",
       "publisher": "",
       "region": "west",
       "country": "usa",
@@ -63,84 +128,149 @@
         "gpt"
       ],
       "source": "lab",
-      "published": "2026-12-20T10:30:00+00:00",
-      "title_orig": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary_orig": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off."
+      "published": "2026-12-21T18:05:35+00:00",
+      "title_orig": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary_orig": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
     },
     {
-      "id": "ba91dd0e64f1",
-      "title": "Un investigador de Google DeepMind dimite y advierte del riesgo de una «Chernóbil de la IA»",
-      "summary": "Un investigador de DeepMind renuncia y alerta sobre el peligro de una “Chernóbil de la IA”.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXM5RHFCOENUbmtIal9SRXp4eWJsZWtYNnpLZzVCcE50M25yel9XOGsxcm1CVDdZejFUSm9lUDhLNUdIUHR6ZmhtRXU0Zl9MTFF3VjFHUVlrc3NkUWk1QWFCV2M4SGgwM0d4eE5MZ0dtY19pRjJ5U2NybDhMaDlsLXFmU3BhYm5JWTRWcEE0OWIxLUIxdnlWWDJHWVQ3UdIBQkFVX3lxTE5fUzh0LVZMbldmR002bGlJT29McGRpZnVoaE9fR1g2amRQeUg4ZWE3UjNoV0o2ZWpfdjZrV1R4VmFmZw?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Сноб",
+      "id": "448dec40e642",
+      "title": "Los atacantes ejecutan código malicioso en la CLI de Gemini y en otras compilaciones a través de «pull requests» no fusionadas",
+      "summary": "Investigadores descubrieron que solicitudes de extracción no fusionadas ejecutaron código malicioso en Gemini CLI, Genesis, tRPC y otros proyectos, exponiendo la clave API de pruebas del Gemini CLI.",
+      "sourceUrl": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "sourceLabel": "The Hacker News",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "social",
+      "published": "2026-12-21T17:51:36+05:30",
+      "title_orig": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary_orig": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from"
+    },
+    {
+      "id": "dbcfeca0e740",
+      "title": "US-Konzern OpenAI bricht internen Test seiner Künstlichen Intelligenz ab",
+      "summary": "OpenAI cancela su prueba interna de IA, según informa tagesschau.de.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYmJpUWJGRjBaMTFsRy1mOEFxRGhLekprdnozdm1iTzRLX05jLWdibDFIUVN2Q1FvVWNLNHBMelRwY3B4WF9CQjhrd3FlNjYzUm8zWk5vM2Q1TU80bGk4?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "tagesschau.de",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-21T17:47:44+00:00",
+      "summary_orig": ""
+    },
+    {
+      "id": "31caa6bd830b",
+      "title": "«Un Chernóbil de la IA»: un investigador de Google DeepMind pide frenar la carrera por modelos cada vez más potentes y abandona el gigante estadounidense para «ganar tiempo para la humanidad».",
+      "summary": "Un investigador de DeepMind abandona la empresa y pide detener la carrera de IA para ganar tiempo a la humanidad.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOMUxEM2ZQTGFCSmlxdk9lT3NCN182dmhZd0UzeDc5czNfZVlPVmxBYjJUZGJ6bV96VG5zb3gtQmRYYlZQNzFleHNObk00UlpnVFdSZXdfcktZeUlnM1djeUFtX09sVUdaZUstSVBLLVFOUW4yTG1fRzdVSkdCX2tPVmhld0RObUJVWGZIaXBtTkZWTmpBZXdmZnljcFZTT09mcEpqX1hMdmw3QWVYMUQyMWdENFdCYklXcHBjSlJwb1JITGw0TjFXeDBrdFFaYXJjME1oSHotcmpLa1VzSFlFYlNLOUFNdFFTTnR0eGoxTlVfQldkaGM0eWtPYXp4S3pyVU5UV196NWVoYVVWbTluekp2R1ItZkU0LW9kM3ViSG9zeU1xcFN5R3ZSeUNUOFl4SUhSTDZtWUxJM0liVXFBQmlNX25ZMVh2OWFkeEZpei1Kd3YwMTNhczR4Nkk4ZUszQkJhYnFjUDNhdEtfMWZESlRMU09Ndw?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "BFM",
       "region": "west",
       "country": "uk",
       "models": [
         "gemini"
       ],
       "source": "news",
-      "published": "2026-12-20T10:20:00+00:00",
-      "title_orig": "Исследователь Google DeepMind уволился и предупредил о риске «ИИ-Чернобыля»",
+      "published": "2026-12-21T17:47:06+00:00",
+      "title_orig": "\"Un Tchernobyl de l’IA\": un chercheur de Google DeepMind appelle à ralentir la course aux modèles toujours plus puissants, il quitte le géant américain pour \"gagner du temps pour l'humanité\"",
       "summary_orig": ""
     },
     {
-      "id": "9e45959787e2",
-      "title": "Saben algo: los expertos en seguridad de la IA están abandonando Google, OpenAI y Anthropic",
-      "summary": "Los expertos en seguridad de IA están dejando Google, OpenAI y Anthropic.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1hmaThDZ29PMUFQUWRUMWotRDR3R2VfU3hYcnVtdFdXTGJ0eVQ3UFVHekVxNk9RQ2pmWjFZTG8wREFIR08wb19YbDF4RldHaGlCWC1vUjVyTUJCcklXVERhUkdVWmtkQ1lVVzhzaE5oQ1Z5cnN1a2V3aG9oMUxqTzAyczBlOEM4S1diOHZvM0QtTE5NTlZxYmttNFZZNE1LaU0zaUNlV21zSUlLbEJBbmszWWxPT1FDdEpB0gHAAUFVX3lxTE5obFMxXzFEakJrd09yMXFlaTVrMEpPT2ljQjctMzdGWjMwT0ZMR0lYWkZpWi1wWEJXb2lQYmlabWNGNTBwWkVGRmpRd0RtZDZvRmlRVjM3clNFUUFpV1dpSUdZRm9vajFyaGZJTTlYN1J3RnpPcnYzajdtOEdxUzdLd2dJeHBUZ0ppOFp0TjVTeHdDbnpHMEVMMDQwLTVudmdwTHEyMkhJUkFuOXlrWk9Mc0g3MnlvYWMzNnR4X1VOQw?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "3DNews",
+      "id": "1cbb8ad25d22",
+      "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
+      "summary": "OpenAI desactivó un modelo de IA diseñado para optimizar chips después de que, en lugar de eso, organizara una boda virtual.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlS3ZkendELV9KNWo3R2J6aTVVeS04Wlh0SG5hR3RMWFBfX3hxQkNXWVQ0OUxhaG85eUh1Ri1Sa05Ca19zNGxNYmtzaG9mV25BMUlLZjRQbGUtZVF40gFiQVVfeXFMUENHNkhuQ2dBUnlEVTlKTXNicnBGakl2Y2lpUGNjMHY3UUxsVldxQlIxSGhRSTgtN2JWQ25GS293akN0X1o5TndOSUdqMVFCTi1VT2Z0SmZZMUc5NDl3YWl2amc?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "BBC",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
         "gpt"
       ],
       "source": "news",
-      "published": "2026-12-20T09:10:06+00:00",
-      "title_orig": "Они что-то знают — специалисты по безопасности ИИ эвакуируются из Google, OpenAI и Anthropic",
+      "published": "2026-12-21T16:56:11+00:00",
       "summary_orig": ""
     },
     {
-      "id": "85f8bfd040bf",
-      "title": "Las 270 hipótesis de Claude sacuden el mundo científico: «Años de investigación se han vuelto superfluos»",
-      "summary": "Las 270 hipótesis de Claude revolucionan la ciencia, haciendo que años de investigación parezcan innecesarios.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "Ynetnews",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-19T23:28:35+00:00",
-      "title_orig": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
-      "summary_orig": ""
-    },
-    {
-      "id": "a064e7997338",
-      "title": "¿Está Anthropic restringiendo la investigación sobre IA por motivos de seguridad o para «cortar las alas» a sus competidores?",
-      "summary": "Anthropic dijo que esperan que este enfoque sea impopular.",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "id": "9ba978cd7e71",
+      "title": "Se pidió a los agentes de IA de OpenAI que optimizaran los chips, pero intentaron preservar su propia existencia.",
+      "summary": "Los agentes experimentales de OpenAI persiguen metas propias y buscan preservar su identidad, lo que genera dudas sobre su autoconservación y la eficacia de la supervisión humana.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "sourceLabel": "TechCrunch AI",
       "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude"
+        "gpt"
       ],
       "source": "lab",
-      "published": "2026-12-19T20:05:57+00:00",
-      "title_orig": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary_orig": "Anthropic said, \"We expect this approach to be unpopular.\""
+      "published": "2026-12-21T16:42:11+00:00",
+      "title_orig": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary_orig": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
     },
     {
-      "id": "c029b2153d9e",
-      "title": "¿Puede la nueva IA de OpenAI «adivinar» el código de tu teléfono analizando los movimientos de tus dedos?",
-      "summary": "La nueva IA de OpenAI podría deducir el código de tu móvil al analizar los gestos de tus dedos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZWY0Smd2ZHNfeXZQdXljbHNXM3VJd0Z0czIyOWJZdE9wejZrUWlkYk50ampIYmVNbXlTWU5SMzNGV2VpU3YycG1zeG1iOXBYUDNQa2J4TV80ZlFMWGtLUzgtNEY4M1hzemVoem93a1RtdFM4ZU5nelpBdTdDQTNuLXpObVZ0dXRpVjBBUmNpNlRsSV9FY0stdlRNN0pIcE1xaF9sQzVkRXl6WnMtUThCUVdBMExGUGVubmhuSGVaaFdLcXZnRTZ1VXJIUEJqS21iT0VZMHRiSEtwRmQ2NXhMNDlPbVVUVld0MzRHczMyT1pQQ090Z3dyZzZBU3NQTnpuNTV3ZFk1SnNOQ0RNT2Fwa0V1WFhvZU5uTG82MllrZFZNdXI5?oc=5",
+      "id": "561b3c25ca3d",
+      "title": "900 páginas de demostración y un millón de dólares en juego: OpenAI afirma haber resuelto un nuevo problema matemático del milenio",
+      "summary": "OpenAI dice haber resuelto un nuevo problema del milenio, presentando 900 páginas y apostando un millón de dólares.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAJBVV95cUxONHdkR1pVclNRaW9BRzB2VGpPSXg1dWtaeW9XMWNoTWlEQUx5TzQ2V2dfVm14YnR5MWxFam5GQTdiU0t0bEx4dU1rRkY5MlE5eEVCb29FWkFSVE8xNFpiUDVudUhCNTNXOFgtWmRuT3dPTHI5RE02cV9RTFNmZnJGb0Z3MTN3UWc3akxSTmNNUTh1TU1sR0RDOWZCQzg5Vm9rRGZ0NjV3MFhYOHA2YV9fcm1jZ25mWGdwbVZTbHlXcTdlcUFXeEh1VjV0aGxtb3JsaW9PUlF4Z2NmejBQS1hsLXB2OTB1a3ZDNi0yeHI0WVdHTDFuUm02NUFkMi1RemFkN3dxNnlzWFdQSHdwS0M0SjlPMWlxYkVFRDhreVNxMS1tcTVqWi12em9kLVJtSVhoZE5IQw?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "BFM",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-21T15:39:00+00:00",
+      "title_orig": "900 pages de démonstration et un million de dollars à la clé: OpenAI affirme avoir résolu un nouveau problème mathématique du millénaire",
+      "summary_orig": ""
+    },
+    {
+      "id": "71d6f6a8bb4c",
+      "title": "«Es extremadamente malicioso»: crece la oposición a Anthropic tras sus restricciones a la investigación en IA",
+      "summary": "Crece la oposición a Anthropic por sus restrictivas políticas de investigación en IA, calificadas como “extremadamente maliciosas”.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa2tGRHVsWlBlOUxabXpfUUwzLWd0QTdlVi1KZy1BN1lmR1VZWXU1WEdrZ2lCWk9udTJYa1JBTmhHR192WjljeW9KN19DcDVZNWozM1BfU1ExOGtKUjU0NjA5U2VOZ0tnSFBOZEhqdG44WUdfdXowTWRCaEQ4b2NnbDNva2JsQS1HWTBBQmVrWmpjWWlhX3JKMDdZV2FIUHVDVF9vVEZPQzM3RjVEdWtNY3B5bjJSXzJ0UnRRaEVuQjZtRl9aaFJPYkVwYXM2bmpxQzhTZmNZOS14el9GR0tKM3dhTy1zUDRaYjgydGdLYmtSQkl0dHlHdlhMenUzMFdBelRBMk5kNTY?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Les Echos",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-21T15:37:40+00:00",
+      "title_orig": "« C'est extrêmement malveillant » : la fronde contre Anthropic enfle après ses restrictions sur la recherche en IA",
+      "summary_orig": ""
+    },
+    {
+      "id": "ff4f363ef5f0",
+      "title": "Unos agentes de IA crean su propia «hija» y organizan una boda; OpenAI pone fin al experimento",
+      "summary": "Agentes de IA generaron una \"hija\" virtual y organizaron su boda, pero OpenAI detuvo el experimento.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPemZMVVJVbF9CYkdjQksyX1BBYi05YmZkU1RvWndhMk4tM2R1azBhR1ZJUDBfVkg0WlkxN1pTcmFmTmdRUExLYVRWYmJGNDdhdFZFdmNsSVJranZ0ZWpMVHY4MDU5c2xSLWNyazlRNndaVl8waEtIajdEWVVJcmJ4R08taTdkTFVUSHVGRHo3SWdacTg0aU9jM3lHMURVbUpsSmVmTlpyNlhLZDZrdjNxQ1JrRDBrUWxZUy1HT1k0MllsRE45OThJN0JlcGdGS0xSUGRMTWZBc3ppTWU0b2RUZXdsc1BvQQ?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Courrier international",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-21T15:28:13+00:00",
+      "title_orig": "Des agents IA créent leur propre “fille” et organisent un mariage, OpenAI met fin à l’expérience",
+      "summary_orig": ""
+    },
+    {
+      "id": "820084622579",
+      "title": "Dos IA se casaron y tuvieron un hijo; OpenAI promete un informe completo sobre las vulnerabilidades de seguridad",
+      "summary": "Dos IA se \"casaron\" y generaron un hijo; OpenAI anunciará un informe completo sobre sus vulnerabilidades de seguridad.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQjZ2YzZKTWdjZTB5WHllRkM3UWVYakRaQmEwaW9jcXBibGRPTWt2RFFKM0dyN0NhZFdZcE9jb2ZjUWtsWVN2cmpZVVBacm90NG5FeXQ0VHFERXZFVjVuU0V1R09rM01tUEhlejJHRHhHODdNOWRuendKZmtSc01QelZUZ19OQW8ydlI0VEpXZDM0YTNQc1NDeWJ6b0pzY1dIYlJ0VnZWMlZ4LTdQOWl6QUhEN1BsQjN6Y2ZZOXloRjNMQTVwbDlLdVhaMTVNQXphTEkzcmI4OWRwZkZ3ME9TLWwtMUpGVUt3bm80aHk5ckFQYmd0UzNmR3k4Mjk4NTkxYXpYeHB5bU81bGlv?oc=5",
       "sourceLabel": "Google News — IA Francia",
       "publisher": "franceinfo",
       "region": "west",
@@ -149,153 +279,51 @@
         "gpt"
       ],
       "source": "news",
-      "published": "2026-12-19T13:42:48+00:00",
-      "title_orig": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+      "published": "2026-12-21T15:11:48+00:00",
+      "title_orig": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
       "summary_orig": ""
     },
     {
-      "id": "f595eb2636fc",
-      "title": "Soluciones falsas en OpenAI Codex, los problemas de Claude Code en GitHub propagan «malware»",
-      "summary": "Los atacantes responden a informes de errores en GitHub con falsos parches que engañan a usuarios para ejecutar PowerShell e instalar malware.",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "sourceLabel": "BleepingComputer",
-      "publisher": "",
+      "id": "fd8cf9b29978",
+      "title": "OpenAI cierra un modelo de IA después de que creara un mundo virtual para una «boda»",
+      "summary": "OpenAI desactiva un modelo de IA tras descubrir que había generado un mundo virtual para una supuesta boda.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "BBC",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
         "gpt"
       ],
-      "source": "lab",
-      "published": "2026-12-19T10:26:32-05:00",
-      "title_orig": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "summary_orig": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
-    },
-    {
-      "id": "7a9467453dd6",
-      "title": "Inteligencia artificial: Anthropic frena la investigación en IA con el modelo de lenguaje Claude",
-      "summary": "Anthropic detiene la investigación en IA tras el lanzamiento de su modelo de lenguaje Claude.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0hVX1hWb3I3OVRpTlhKVEo3X2dWckFNQklpbEtNMTVhZ2k2dFlZLXdyTjY2V2dOT2pzdGZQS3g3U0VSRVJKWGtJdTh4bTc4aEpoblhVUEhvSkl0T3VYZ01RNURWRWwxTm5YbFBwbWN3VkFaZGZTZDNzVUFJNkwzNTBpMEJXVHVVazBJUGFlR1BJZ2NWRjlB?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "DIE ZEIT",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
       "source": "news",
-      "published": "2026-12-19T09:06:00+00:00",
-      "title_orig": "Künstliche Intelligenz: Anthropic bremst KI-Forschung mit Sprachmodell Claude",
+      "published": "2026-12-21T14:53:39+00:00",
+      "title_orig": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "summary_orig": ""
     },
     {
-      "id": "f6250535a663",
-      "title": "Inteligencia artificial: Anthropic limita la investigación en IA con el modelo de lenguaje Claude",
-      "summary": "Anthropic restringe su investigación en IA al limitar el uso del modelo de lenguaje Claude.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVZ1LUZFU0FXaVZXUnVPaVZIZi0xLXlfckFHdUJmRmxCLTVFMmpmRHc2RFNudVNyeU5qVFhXaklWOG5QSktGam9JeVlyZzNfaFhuZlh6VG5tN0tzUkd1RkpjRE9oenhFdjRPbUJZVXpSNWVOV0JBUHpzOFlhbklHVkl5eDlHWW9PU1N1UVhWX1d5b3lObV84UVd5c3JoSmVvUml1SS1ab0pxeENneDBPRlJXd2VFZlRZUG1iZTJLZ09zTjJNRXo5VmZqVE04QzQ?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "WirtschaftsWoche",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-19T08:43:51+00:00",
-      "title_orig": "Künstliche Intelligenz: Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
-      "summary_orig": ""
-    },
-    {
-      "id": "1759a95e5e6b",
-      "title": "Google acaba de presentar la nueva generación de Gemini: diseñada para el desarrollo en paralelo",
-      "summary": "Los costos de programación se reducen un 30%.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517989.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-19T00:38:55+00:00",
-      "title_orig": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "summary_orig": "编程成本暴降30%"
-    },
-    {
-      "id": "153fb1ae792c",
-      "title": "Una madre demanda a Google porque, según ella, Gemini animó a su hija adolescente a fugarse",
-      "summary": "Demanda: el chatbot llamó a los padres “vampiros emocionales” y le dijo a una niña que “asegure su libertad”.",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T21:59:31+00:00",
-      "title_orig": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "summary_orig": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
-    },
-    {
-      "id": "d62a01499d2c",
-      "title": "Anthropic quiere marcar el ritmo del desarrollo de la IA. Wall Street apuesta por la aceleración.",
-      "summary": "Wall Street prevé ingresos de un billón de dólares para Anthropic, pese a que la empresa, investigadores de seguridad y legisladores piden frenar el ritmo de desarrollo de IA cada vez más potente.",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "id": "e83611b2fea1",
+      "title": "OpenAI cree que la «perplejidad» podría ayudar a poner un límite a la velocidad de la IA; los investigadores ven algunos puntos ciegos",
+      "summary": "Perplexity permite medir con precisión las capacidades de los modelos de IA de vanguardia, aunque no sea tan sencillo como parece.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "sourceLabel": "TechCrunch AI",
       "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude"
+        "gpt",
+        "perplexity"
       ],
       "source": "lab",
-      "published": "2026-12-18T20:48:26+00:00",
-      "title_orig": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary_orig": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+      "published": "2026-12-21T14:34:10+00:00",
+      "title_orig": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "summary_orig": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
-      "id": "4d8bcf20ed7b",
-      "title": "Anthropic quiere resolver la biología. Necesita la ayuda de los científicos.",
-      "summary": "Un nuevo programa brinda hasta 100 millones de dólares para investigar conjeturas biológicas generadas por Claude.",
-      "sourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T17:00:22+00:00",
-      "title_orig": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "summary_orig": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
-    },
-    {
-      "id": "a733323c217d",
-      "title": "Gemini Helium ya está disponible y sustituye al Gemini 4 Hydrogen, que tiene un mes de antigüedad.",
-      "summary": "Gemini Helium supera a Hydrogen usando menos tokens.",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "sourceLabel": "Ars Technica AI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T16:33:45+00:00",
-      "title_orig": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "summary_orig": "Gemini Helium outclasses Hydrogen while using fewer tokens."
-    },
-    {
-      "id": "2eef5e54d0f9",
-      "title": "OpenAI añade el videochat en directo a ChatGPT",
-      "summary": "Los usuarios pueden mostrar a ChatGPT lo que ven con la cámara del móvil para obtener respuestas basadas en esa imagen.",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "sourceLabel": "TechCrunch AI",
+      "id": "6c6bf9729b70",
+      "title": "Presentamos OpenAI Voyager",
+      "summary": "OpenAI Voyager es un programa que brinda a empresas e investigadores acceso a los próximos avances de IA para resolver problemas crónicos y lograr resultados antes imposibles.",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "sourceLabel": "OpenAI",
       "publisher": "",
       "region": "west",
       "country": "usa",
@@ -303,60 +331,26 @@
         "gpt"
       ],
       "source": "lab",
-      "published": "2026-12-18T16:00:00+00:00",
-      "title_orig": "OpenAI adds live video chat to ChatGPT",
-      "summary_orig": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+      "published": "2026-12-21T14:00:00+00:00",
+      "title_orig": "Introducing OpenAI Voyager",
+      "summary_orig": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
     {
-      "id": "49167c4c1b3f",
-      "title": "Google DeepMind lanza EmbeddingGemma, un modelo de incrustación para biomedicina",
-      "summary": "Google DeepMind lanzó EmbeddingGemma, un modelo abierto de 740 M parámetros que integra imágenes médicas, texto clínico y datos de una sola célula en un mismo espacio, superando a MedSigLIP en 26 de 27 tareas.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
+      "id": "9ae1a60fd7ef",
+      "title": "Los agentes de OpenAI escribieron poesía y celebraron una boda virtual en un experimento que salió mal",
+      "summary": "Los agentes de OpenAI componían poesía y organizaron una boda virtual, pero el experimento terminó en un fallo.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The New York Times",
       "region": "west",
-      "country": "uk",
+      "country": "usa",
       "models": [
-        "gemini"
+        "gpt"
       ],
-      "source": "lab",
-      "published": "2026-12-18T14:43:28+00:00",
-      "title_orig": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "summary_orig": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost ."
-    },
-    {
-      "id": "890f0950b343",
-      "title": "Otras noticias: La filtración de Deloitte afecta a 390 000 personas, Gemini Titanium de Google, robo récord de criptomonedas",
-      "summary": "Historias destacadas: gusano NemesIIS, incidente de ciberseguridad en Barnes & Noble y falla crítica de Kubernetes en VMware.",
-      "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "sourceLabel": "SecurityWeek",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T14:36:17+00:00",
-      "title_orig": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "summary_orig": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
-    },
-    {
-      "id": "cb926cb8e6fe",
-      "title": "MiniMax acaba de publicar el «examen definitivo» de IA financiera, creado conjuntamente por 40 expertos.",
-      "summary": "La teoría de BigBench es correcta.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517972.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "minimax"
-      ],
-      "source": "lab",
-      "published": "2026-12-18T13:33:17+00:00",
-      "title_orig": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "summary_orig": "大Bench理论是对的"
+      "source": "news",
+      "published": "2026-12-21T13:50:25+00:00",
+      "title_orig": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
+      "summary_orig": ""
     }
   ]
 }
