@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-21T20:59:55",
+ "actualizado": "2026-12-22T18:54:30",
  "fuentes": [
   "huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "openrouter.ai/api/v1/models"
  ],
  "total": 60,
- "con_precio": 46,
+ "con_precio": 47,
  "modelos": [
   {
    "modelo": "GPT-6.3 Astra (Max)",
-   "elo": 1545,
+   "elo": 1547,
    "org": "openai",
    "licencia": "cerrado",
    "rank": 1,
-   "votos": 4143,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 5008,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 8.0,
    "precio_out": 40.0,
    "context": 1050000
   },
   {
    "modelo": "Gemini 4 Carbon (High)",
-   "elo": 1537,
+   "elo": 1539,
    "org": "google",
    "licencia": "cerrado",
    "rank": 2,
-   "votos": 12069,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 12857,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 4.0,
    "precio_out": 20.0,
    "context": 1048576
@@ -37,8 +37,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 3,
-   "votos": 44564,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 44426,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 4.0,
    "precio_out": 20.0,
    "context": 1048576
@@ -49,59 +49,59 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 4,
-   "votos": 13829,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 14782,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 3.0,
    "precio_out": 15.0,
    "context": 1048576
-  },
-  {
-   "modelo": "Claude Opus 5.5 (High)",
-   "elo": 1511,
-   "org": "anthropic",
-   "licencia": "cerrado",
-   "rank": 5,
-   "votos": 24236,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 4.0,
-   "precio_out": 20.0,
-   "context": 1000000
   },
   {
    "modelo": "Claude Fable 5.1 (Max)",
    "elo": 1511,
    "org": "anthropic",
    "licencia": "cerrado",
-   "rank": 6,
-   "votos": 27156,
-   "fecha_leaderboard": "2026-12-18",
+   "rank": 5,
+   "votos": 27422,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 10.0,
    "precio_out": 50.0,
    "context": 1000000
+  },
+  {
+   "modelo": "Claude Opus 5.5 (High)",
+   "elo": 1510,
+   "org": "anthropic",
+   "licencia": "cerrado",
+   "rank": 6,
+   "votos": 24612,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 4.0,
+   "precio_out": 20.0,
+   "context": 1000000
+  },
+  {
+   "modelo": "Gemini 4 Hydrogen (xHigh)",
+   "elo": 1507,
+   "org": "google",
+   "licencia": "cerrado",
+   "rank": 7,
+   "votos": 13898,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 1.5,
+   "precio_out": 7.5,
+   "context": 1048576
   },
   {
    "modelo": "Claude Opus 5 (Max)",
    "elo": 1506,
    "org": "anthropic",
    "licencia": "cerrado",
-   "rank": 7,
-   "votos": 35311,
-   "fecha_leaderboard": "2026-12-18",
+   "rank": 8,
+   "votos": 35301,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
-  },
-  {
-   "modelo": "Gemini 4 Hydrogen (xHigh)",
-   "elo": 1506,
-   "org": "google",
-   "licencia": "cerrado",
-   "rank": 8,
-   "votos": 12936,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 1.5,
-   "precio_out": 7.5,
-   "context": 1048576
   },
   {
    "modelo": "Muse Wonder (Max)",
@@ -109,20 +109,20 @@
    "org": "meta",
    "licencia": "cerrado",
    "rank": 9,
-   "votos": 24740,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 25614,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 4.0,
    "precio_out": 20.0,
    "context": 1048576
   },
   {
    "modelo": "Gemini Helium (xHigh)",
-   "elo": 1503,
+   "elo": 1504,
    "org": "google",
    "licencia": "cerrado",
    "rank": 10,
-   "votos": 5582,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 5576,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.5,
    "precio_out": 7.5,
    "context": 1048576
@@ -133,32 +133,32 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 11,
-   "votos": 72828,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 72762,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
   },
   {
    "modelo": "Claude Opus 4.6 (High)",
-   "elo": 1502,
+   "elo": 1501,
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 12,
-   "votos": 83742,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 83673,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
   },
   {
    "modelo": "Gemini 3.8 Flash (High)",
-   "elo": 1499,
+   "elo": 1500,
    "org": "google",
    "licencia": "cerrado",
    "rank": 13,
-   "votos": 108650,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 116289,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.825,
    "precio_out": 4.125,
    "context": 1048576
@@ -169,20 +169,20 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 14,
-   "votos": 88547,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 88456,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
   },
   {
    "modelo": "Muse Spark 1.3 (Max)",
-   "elo": 1492,
+   "elo": 1493,
    "org": "meta",
    "licencia": "cerrado",
    "rank": 15,
-   "votos": 38714,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 39576,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.25,
    "precio_out": 4.25,
    "context": 1048576
@@ -194,7 +194,7 @@
    "licencia": "open",
    "rank": 16,
    "votos": 4024,
-   "fecha_leaderboard": "2026-12-18",
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.435,
    "precio_out": 0.87,
    "context": 1048576
@@ -205,8 +205,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 17,
-   "votos": 45001,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 44974,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 10.0,
    "precio_out": 50.0,
    "context": 1000000
@@ -217,8 +217,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 18,
-   "votos": 63760,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 63708,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
@@ -229,8 +229,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 19,
-   "votos": 32829,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 32798,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.75,
    "precio_out": 3.75,
    "context": 1048576
@@ -241,17 +241,17 @@
    "org": "alibaba",
    "licencia": "cerrado",
    "rank": 20,
-   "votos": 48751,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 49666,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Muse Spark 1.2 (xHigh)",
-   "elo": 1485,
+   "elo": 1484,
    "org": "meta",
    "licencia": "cerrado",
    "rank": 21,
-   "votos": 24527,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 24922,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.25,
    "precio_out": 4.25,
    "context": 1048576
@@ -262,8 +262,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 22,
-   "votos": 64820,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 64721,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
@@ -274,35 +274,35 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 23,
-   "votos": 47111,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 47068,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.5,
    "precio_out": 9.0,
    "context": 1048576
-  },
-  {
-   "modelo": "Claude Fable 5.2 (Max)",
-   "elo": 1481,
-   "org": "anthropic",
-   "licencia": "cerrado",
-   "rank": 24,
-   "votos": 10305,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 8.0,
-   "precio_out": 40.0,
-   "context": 1000000
   },
   {
    "modelo": "Gemini 3.1 Pro Preview",
    "elo": 1480,
    "org": "google",
    "licencia": "cerrado",
-   "rank": 25,
-   "votos": 131202,
-   "fecha_leaderboard": "2026-12-18",
+   "rank": 24,
+   "votos": 131109,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 2.0,
    "precio_out": 12.0,
    "context": 1048576
+  },
+  {
+   "modelo": "Claude Fable 5.2 (Max)",
+   "elo": 1480,
+   "org": "anthropic",
+   "licencia": "cerrado",
+   "rank": 25,
+   "votos": 10635,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 8.0,
+   "precio_out": 40.0,
+   "context": 1000000
   },
   {
    "modelo": "Gemini 3 Pro",
@@ -310,8 +310,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 26,
-   "votos": 41723,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 41706,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Muse Spark 1.1",
@@ -319,8 +319,8 @@
    "org": "meta",
    "licencia": "cerrado",
    "rank": 27,
-   "votos": 45060,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 45039,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.25,
    "precio_out": 4.25,
    "context": 1048576
@@ -331,8 +331,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 28,
-   "votos": 35024,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 34996,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.75,
    "precio_out": 3.75,
    "context": 1048576
@@ -343,34 +343,22 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 29,
-   "votos": 45876,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 45854,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 1.5,
    "precio_out": 9.0,
    "context": 1048576
   },
   {
    "modelo": "GLM-5.3 (Max)",
-   "elo": 1476,
+   "elo": 1477,
    "org": "zai",
    "licencia": "open",
    "rank": 30,
-   "votos": 42595,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 43393,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.077,
    "precio_out": 1.554,
-   "context": 1048576
-  },
-  {
-   "modelo": "Kimi K3 (Max)",
-   "elo": 1475,
-   "org": "moonshot",
-   "licencia": "cerrado",
-   "rank": 31,
-   "votos": 51763,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 0.192,
-   "precio_out": 15.9,
    "context": 1048576
   },
   {
@@ -378,9 +366,21 @@
    "elo": 1475,
    "org": "meta",
    "licencia": "cerrado",
+   "rank": 31,
+   "votos": 13914,
+   "fecha_leaderboard": "2026-12-20"
+  },
+  {
+   "modelo": "Kimi K3 (Max)",
+   "elo": 1475,
+   "org": "moonshot",
+   "licencia": "cerrado",
    "rank": 32,
-   "votos": 13921,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 52544,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 0.192,
+   "precio_out": 15.9,
+   "context": 1048576
   },
   {
    "modelo": "Qwen3.7-Max-Preview",
@@ -388,29 +388,29 @@
    "org": "alibaba",
    "licencia": "cerrado",
    "rank": 33,
-   "votos": 3876,
-   "fecha_leaderboard": "2026-12-18"
-  },
-  {
-   "modelo": "Qwen3.5-Max-Preview",
-   "elo": 1471,
-   "org": "alibaba",
-   "licencia": "cerrado",
-   "rank": 34,
-   "votos": 22300,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 3877,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "GPT-5.5 (High)",
    "elo": 1471,
    "org": "openai",
    "licencia": "cerrado",
-   "rank": 35,
-   "votos": 67730,
-   "fecha_leaderboard": "2026-12-18",
+   "rank": 34,
+   "votos": 67675,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 30.0,
    "context": 1050000
+  },
+  {
+   "modelo": "Qwen3.5-Max-Preview",
+   "elo": 1471,
+   "org": "alibaba",
+   "licencia": "cerrado",
+   "rank": 35,
+   "votos": 22280,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Claude Sonnet 5.5 (xHigh)",
@@ -418,34 +418,34 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 36,
-   "votos": 22883,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 23275,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 2.0,
    "precio_out": 10.0,
    "context": 1000000
   },
   {
-   "modelo": "GLM-5.2 (Max)",
-   "elo": 1469,
+   "modelo": "GLM-5.3-Flash",
+   "elo": 1470,
    "org": "zai",
    "licencia": "open",
    "rank": 37,
-   "votos": 53603,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 0.62,
-   "precio_out": 2.42,
+   "votos": 75222,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 0.11,
+   "precio_out": 0.6,
    "context": 1048576
   },
   {
-   "modelo": "GLM-5.3-Flash",
-   "elo": 1469,
+   "modelo": "GLM-5.2 (Max)",
+   "elo": 1470,
    "org": "zai",
    "licencia": "open",
    "rank": 38,
-   "votos": 72155,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 0.042,
-   "precio_out": 0.184,
+   "votos": 53541,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 0.62,
+   "precio_out": 2.42,
    "context": 1048576
   },
   {
@@ -454,8 +454,8 @@
    "org": "openai",
    "licencia": "cerrado",
    "rank": 39,
-   "votos": 63657,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 63624,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 2.5,
    "precio_out": 15.0,
    "context": 1050000
@@ -466,8 +466,8 @@
    "org": "baidu",
    "licencia": "cerrado",
    "rank": 40,
-   "votos": 38791,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 38754,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "GPT-5.5",
@@ -475,8 +475,8 @@
    "org": "openai",
    "licencia": "cerrado",
    "rank": 41,
-   "votos": 69326,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 69270,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 30.0,
    "context": 1050000
@@ -487,8 +487,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 42,
-   "votos": 31060,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 31050,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Muse Ember 1.0 (Max)",
@@ -496,8 +496,8 @@
    "org": "meta",
    "licencia": "cerrado",
    "rank": 43,
-   "votos": 13308,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 14256,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "MiMo-V2.5-Pro",
@@ -505,19 +505,19 @@
    "org": "xiaomi",
    "licencia": "open",
    "rank": 44,
-   "votos": 76099,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 76047,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "GLM-5.1",
-   "elo": 1462,
+   "elo": 1463,
    "org": "zai",
    "licencia": "open",
    "rank": 45,
-   "votos": 66458,
-   "fecha_leaderboard": "2026-12-18",
-   "precio_in": 0.966,
-   "precio_out": 3.036,
+   "votos": 66401,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 1.25,
+   "precio_out": 4.0,
    "context": 204800
   },
   {
@@ -526,8 +526,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 46,
-   "votos": 62624,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 62571,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
@@ -538,8 +538,8 @@
    "org": "moonshot",
    "licencia": "cerrado",
    "rank": 47,
-   "votos": 13832,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 14511,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.23,
    "precio_out": 8.991,
    "context": 1048576
@@ -550,8 +550,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 48,
-   "votos": 69533,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 69492,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 3.0,
    "precio_out": 15.0,
    "context": 1000000
@@ -562,8 +562,8 @@
    "org": "google",
    "licencia": "cerrado",
    "rank": 49,
-   "votos": 124475,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 124424,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "GPT-5.6 Sol (xHigh)",
@@ -571,8 +571,8 @@
    "org": "openai",
    "licencia": "cerrado",
    "rank": 50,
-   "votos": 43480,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 43463,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 30.0,
    "context": 1050000
@@ -583,8 +583,8 @@
    "org": "moonshot",
    "licencia": "open",
    "rank": 51,
-   "votos": 39314,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 39284,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.65,
    "precio_out": 3.41,
    "context": 262144
@@ -595,8 +595,8 @@
    "org": "alibaba",
    "licencia": "cerrado",
    "rank": 52,
-   "votos": 40954,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 40941,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.32,
    "precio_out": 1.28,
    "context": 1000000
@@ -607,8 +607,8 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 53,
-   "votos": 63560,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 63541,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 1000000
@@ -619,8 +619,8 @@
    "org": "openai",
    "licencia": "cerrado",
    "rank": 54,
-   "votos": 66668,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 66639,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 2.5,
    "precio_out": 15.0,
    "context": 1050000
@@ -631,8 +631,8 @@
    "org": "deepseek",
    "licencia": "open",
    "rank": 55,
-   "votos": 56434,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 56385,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Grok 4.20 Beta (Reasoning, 0309)",
@@ -640,8 +640,8 @@
    "org": "xAI",
    "licencia": "cerrado",
    "rank": 56,
-   "votos": 65215,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 65163,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "Grok 4.20 Multi-Agent Beta (0309)",
@@ -649,8 +649,8 @@
    "org": "xAI",
    "licencia": "cerrado",
    "rank": 57,
-   "votos": 63817,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 63771,
+   "fecha_leaderboard": "2026-12-20"
   },
   {
    "modelo": "MiMo-V2.6-Flash",
@@ -658,8 +658,8 @@
    "org": "xiaomi",
    "licencia": "open",
    "rank": 58,
-   "votos": 46282,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 49539,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 0.14,
    "precio_out": 0.28,
    "context": 1048576
@@ -670,20 +670,23 @@
    "org": "anthropic",
    "licencia": "cerrado",
    "rank": 59,
-   "votos": 71971,
-   "fecha_leaderboard": "2026-12-18",
+   "votos": 71948,
+   "fecha_leaderboard": "2026-12-20",
    "precio_in": 5.0,
    "precio_out": 25.0,
    "context": 200000
   },
   {
-   "modelo": "amazon-nova-experimental-chat (26-02-10)",
+   "modelo": "GPT-5.6 Terra (xHigh)",
    "elo": 1449,
-   "org": "amazon",
+   "org": "openai",
    "licencia": "cerrado",
    "rank": 60,
-   "votos": 3494,
-   "fecha_leaderboard": "2026-12-18"
+   "votos": 48203,
+   "fecha_leaderboard": "2026-12-20",
+   "precio_in": 2.0,
+   "precio_out": 12.0,
+   "context": 1050000
   }
  ]
 }

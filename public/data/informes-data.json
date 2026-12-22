@@ -1,1099 +1,5 @@
 [
   {
-    "fecha": "2026-11-22",
-    "total": 320,
-    "por_seccion": {
-      "novedades": [
-        {
-          "titulo": "Why data centers are at the center of the Big Tech backlash",
-          "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Binding of Isaac developer removes AI music from Repentance Plus",
-          "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-          "fuente": "The Verge AI",
-          "resumen": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff d...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Perplexity and Intelligence",
-          "url": "https://openai.com/index/perplexity-and-intelligence",
-          "fuente": "OpenAI",
-          "resumen": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Banks Have Had It Up to Here With Your AI Agent",
-          "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-          "fuente": "Wired",
-          "resumen": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-          "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-          "fuente": "BleepingComputer",
-          "resumen": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-          "seccion": "novedades",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-          "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-          "url": "https://www.qbitai.com/2026/11/511904.html",
-          "fuente": "QbitAI",
-          "resumen": "用葡萄糖发电控制血糖。",
-          "seccion": "novedades",
-          "pais": "china",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The UN fails to agree on rules regulating ‘killer robots’",
-          "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-          "fuente": "The Verge AI",
-          "resumen": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Google AI Previews Tool Retrieval in the Gemini API for Large Tool Libraries",
-          "url": "https://www.marktechpost.com/2026/11/22/google-gemini-api-tool-retrieval/",
-          "fuente": "MarkTechPost",
-          "resumen": "Google launched Gemini API Tool Retrieval in preview. Agents keep a large tool library on standby and load each parameter schema only when needed, inside one Interactions API request. The post Google ...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Here are the top AI agents that can live in your text messages",
-          "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "fuente": "TechCrunch AI",
-          "resumen": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-          "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-          "fuente": "The Verge AI",
-          "resumen": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahj...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-          "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-          "fuente": "The Hacker News",
-          "resumen": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux server...",
-          "seccion": "novedades",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-          "url": "https://www.qbitai.com/2026/11/511870.html",
-          "fuente": "QbitAI",
-          "resumen": "",
-          "seccion": "novedades",
-          "pais": "china",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The most misunderstood graph in AI just got a major update",
-          "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-          "fuente": "MIT Tech Review AI",
-          "resumen": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Combatting adversarial distillation",
-          "url": "https://openai.com/index/combatting-adversarial-distillation",
-          "fuente": "OpenAI",
-          "resumen": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Google rolls out new search homepage with AI chat history and no search button",
-          "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-          "fuente": "Ars Technica AI",
-          "resumen": "Google search is making it even easier to access AI tools on the search page.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-          "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-          "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-          "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-          "fuente": "The Verge AI",
-          "resumen": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applicati...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "AI may not work like the human brain after all, scientists discover",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
-          "fuente": "ScienceDaily AI",
-          "resumen": "AI may not think like the human brain after all, according to a striking new discovery that challenges how scientists understand artificial intelligence. Researchers found that even AI models that clo...",
-          "seccion": "novedades",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Chips can survive the space environment — can their financing?",
-          "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-          "fuente": "The Verge AI",
-          "resumen": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded ...",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "url": "https://openai.com/business/customer-stories/hebbia",
-          "fuente": "OpenAI",
-          "resumen": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Can AI help scientists identify promising drug candidates?",
-          "url": "https://openai.com/index/introducing-medchembench",
-          "fuente": "OpenAI",
-          "resumen": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "OpenAI, Anthropic and rivals seek AI agent rules to prevent commerce chaos",
-          "url": "https://www.coindesk.com/tech/2026/11/21/openai-anthropic-and-rivals-seek-ai-agent-rules-to-prevent-commerce-chaos",
-          "fuente": "CoinDesk",
-          "resumen": "OpenAI, Anthropic, and other technology giants are backing standards designed to enable agents to work together without putting any one company in control.",
-          "seccion": "novedades",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        }
-      ],
-      "usos": [
-        {
-          "titulo": "A Team of Researchers from Columbia and CertiK Introduce TensorLean for Formal Verification of GPU Kernels",
-          "url": "https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/",
-          "fuente": "MarkTechPost",
-          "resumen": "TensorLean, from Columbia University and CertiK, formally verifies production GPU kernels at the PTX level using Lean. It checked 149 kernel instances, proved 83 correct, and found 38 bugs in FlashAtt...",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-          "fuente": "OpenAI",
-          "resumen": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-          "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-          "fuente": "Ars Technica AI",
-          "resumen": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-          "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-          "fuente": "BleepingComputer",
-          "resumen": "Bell Canada has confirmed that an \"agentic\" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision ...",
-          "seccion": "usos",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "In Security, Words Matter as Much as Tools, Maybe More",
-          "url": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-          "fuente": "Dark Reading",
-          "resumen": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
-          "seccion": "usos",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Introducing OpenAI for Chile",
-          "url": "https://openai.com/index/introducing-openai-for-chile",
-          "fuente": "OpenAI",
-          "resumen": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Astra for Law leads in legal intelligence",
-          "url": "https://openai.com/index/astra-law-6-2",
-          "fuente": "OpenAI",
-          "resumen": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "More ways to move care forward with ChatGPT for Healthcare",
-          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-          "fuente": "OpenAI",
-          "resumen": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Building AI that can work across the enterprise",
-          "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-          "fuente": "MIT Tech Review AI",
-          "resumen": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Orga...",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
-          "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-          "fuente": "Google Developers",
-          "resumen": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth...",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
-          "url": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/",
-          "fuente": "Google Developers",
-          "resumen": "This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstrates how to deploy a...",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "From prompt to app: Build with Google Maps in AI Studio",
-          "url": "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
-          "fuente": "Google Developers",
-          "resumen": "Developers can now build applications powered by Google Maps Platform directly within Google AI Studio by prompting Gemini with real-world geospatial concepts. The integration eliminates traditional c...",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Advancing computer-use agents for healthcare teams",
-          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-          "fuente": "OpenAI",
-          "resumen": "",
-          "seccion": "usos",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Major Brazilian Signature Apps Enable RCE & Fraud",
-          "url": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
-          "fuente": "Dark Reading",
-          "resumen": "Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs.",
-          "seccion": "usos",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        }
-      ],
-      "economia": [
-        {
-          "titulo": "NVIDIA Releases Alpamayo 2 Edge: A 2B Reasoning VLA for DRIVE Thor",
-          "url": "https://www.marktechpost.com/2026/11/22/nvidia-alpamayo-2-edge-2b-reasoning-vla-drive-thor/",
-          "fuente": "MarkTechPost",
-          "resumen": "NVIDIA released Alpamayo 2 Edge, a 2B-class reasoning vision-language-action model that plans driving trajectories and explains them on DRIVE AGX Thor, at 160 to 190 ms pixel-to-trajectory latency. Th...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "A tale of two Nvidias",
-          "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-          "fuente": "TechCrunch AI",
-          "resumen": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost",
-          "url": "https://www.marktechpost.com/2026/11/22/best-personal-ai-agents-2026/",
-          "fuente": "MarkTechPost",
-          "resumen": "Hermes Agent, OpenClaw, Gemini Spark, OpenAI dots, Meta Muse and Perplexity Personal Computer ranked on memory, security defaults and real cost. The post Best Personal AI Agents in 2026: OpenClaw, Her...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Can Anthropic afford to put safety first?",
-          "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-          "fuente": "The Verge AI",
-          "resumen": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public ...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The fallout from Nvidia’s Jensen Huang scandal continues",
-          "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-          "fuente": "TechCrunch AI",
-          "resumen": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue....",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "XRP falls 10% as long bets unwind and ETF assets slip below $1 billion",
-          "url": "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion",
-          "fuente": "CoinDesk",
-          "resumen": "The token broke its previous November lows during Saturday's crypto selloff, with long positions accounting for most XRP liquidations and technical indicators showing further weakness.",
-          "seccion": "economia",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-          "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-          "fuente": "TechCrunch AI",
-          "resumen": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Meta’s new Muse Charm device may cost $300",
-          "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-          "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-          "fuente": "Wired",
-          "resumen": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allie...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The unfolding Jensen Huang scandal: a timeline",
-          "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Anthropic’s IPO could deliver $156B to charity",
-          "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-          "fuente": "TechCrunch AI",
-          "resumen": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-          "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Everful has raised $48.5 million to expand its factory-direct sourcing platform, helping retailers source products from overseas manufacturers.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-          "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-          "url": "https://openai.com/business/customer-stories/sumitomo-life",
-          "fuente": "OpenAI",
-          "resumen": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The AI Hype Index: AI is everywhere",
-          "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-          "fuente": "MIT Tech Review AI",
-          "resumen": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you migh...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-          "url": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-          "fuente": "Dark Reading",
-          "resumen": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Bitcoin price drops to $60K as Anthropic drops to $87 in tech sell-off",
-          "url": "https://cointelegraph.com/markets/bitcoin-hits-new-20-week-low-anthropic-drops-87-tech-sell-off?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "fuente": "Cointelegraph",
-          "resumen": "Bitcoin price strength felt pressure from falling US equities as traders reassessed AI prospects after Anthropic’s IPO.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Former Point72 head of proprietary research says AI could turn data into a new asset class for Wall Street",
-          "url": "https://www.coindesk.com/markets/2026/11/20/former-point72-head-of-proprietary-research-says-ai-could-turn-data-into-a-new-asset-class-for-wall-street",
-          "fuente": "CoinDesk",
-          "resumen": "A former Point72 executive says AI could reshape Wall Street's data market, turning once-exclusive information into a source of revenue and financing.",
-          "seccion": "economia",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "NVIDIA AI Releases Nemotron-Labs-Sigma, a Continuous Diffusion Language Model with 14 checkpoints at 3B/8B",
-          "url": "https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/",
-          "fuente": "MarkTechPost",
-          "resumen": "NVIDIA released Nemotron-Labs-Sigma, 14 open 3B and 8B continuous diffusion language model checkpoints. Sigma denoises text in a learned 16-D embedding space, distills to few-step samplers, and decode...",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Live news: Bitcoin slips to fresh lows below $59,000 as Anthropic slides after Nasdaq debut",
-          "url": "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut",
-          "fuente": "CoinDesk",
-          "resumen": "BlackRock’s bitcoin ETF saw a record $541.1 million outflow as the U.S. tech selloff spread to Asia, sending South Korea’s Kospi down more than 5%.",
-          "seccion": "economia",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        }
-      ],
-      "futuro": [
-        {
-          "titulo": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-          "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-          "fuente": "TechCrunch AI",
-          "resumen": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-          "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-          "fuente": "Ars Technica AI",
-          "resumen": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Deploying Daybreak Red",
-          "url": "https://openai.com/business/learn/deploying-daybreak-red",
-          "fuente": "OpenAI",
-          "resumen": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "AI agents are getting wallets. Is Hong Kong ready for them?",
-          "url": "https://www.scmp.com/tech/big-tech/article/3375253/ai-agents-are-getting-wallets-hong-kong-ready-them",
-          "fuente": "SCMP Business",
-          "resumen": "Minds by Animoca Brands, an agentic artificial intelligence platform created by the Web3 firm, is riding on Hong Kong’s push to turn automated agents into everyday shopping tools, piloting live transa...",
-          "seccion": "futuro",
-          "pais": "china",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Managing frontier AI risk: From training to deployment",
-          "url": "https://openai.com/index/managing-frontier-ai-risk",
-          "fuente": "OpenAI",
-          "resumen": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The Path to AI Autonomy in the SOC",
-          "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-          "fuente": "The Hacker News",
-          "resumen": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agen...",
-          "seccion": "futuro",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "VanEck to end Gemini ETF custody deals, keeps Coinbase",
-          "url": "https://cointelegraph.com/news/vaneck-gemini-etf-custody-end-keep-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "fuente": "Cointelegraph",
-          "resumen": "VanEck plans to end Gemini’s custody agreements for three crypto ETFs in February 2027, while Coinbase will continue serving as a custodian for the funds.",
-          "seccion": "futuro",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Building trustworthy AI by fencing it in, not predicting it",
-          "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-          "fuente": "MIT Tech Review AI",
-          "resumen": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send message...",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Ars Live: What do drone strikes on data centers mean for the future? Talk at 1 pm EST today",
-          "url": "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/",
-          "fuente": "Ars Technica AI",
-          "resumen": "Ars Live discussion is happening today, November 17, at 1 pm Eastern Time.",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-          "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
-          "fuente": "Google Developers",
-          "resumen": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous v...",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch",
-          "url": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/",
-          "fuente": "Google Developers",
-          "resumen": "How we eliminated floating-point train–inference logprob drift for on-policy LLM reinforcement learning across 64 Cloud TPU v5p chips using a generalizable four-part JAX and Pallas recipe in Tunix.",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "‘Haven assets’: China’s battered consumer stocks back in demand amid AI slump",
-          "url": "https://www.scmp.com/business/china-business/article/3374970/haven-assets-chinas-battered-consumer-stocks-back-demand-amid-ai-slump",
-          "fuente": "SCMP Business",
-          "resumen": "China’s investors are taking refuge in beaten-down consumer stocks to ride out the turmoil in AI trading, as a sell-off of technology stocks prompts the country’s securities regulator to deny rumours ...",
-          "seccion": "futuro",
-          "pais": "china",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Can AI help build a healthier future?",
-          "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-          "fuente": "Microsoft Research",
-          "resumen": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physi...",
-          "seccion": "futuro",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        }
-      ],
-      "seguridad": [
-        {
-          "titulo": "The vibe-coding revolution is coming to all the gadgets",
-          "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-          "fuente": "The Verge AI",
-          "resumen": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscriber...",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-          "fuente": "BleepingComputer",
-          "resumen": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-          "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-          "fuente": "BleepingComputer",
-          "resumen": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
-          "url": "https://cointelegraph.com/news/upbit-bithumb-suspend-cyber-transfers-bridge-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "fuente": "Cointelegraph",
-          "resumen": "Cyber reported unexpected minting of CYBER tokens on Solana, followed by tokens moving out of its Ethereum bridge lockbox, prompting an investigation.",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-          "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-          "fuente": "The Hacker News",
-          "resumen": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of th...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "The Outages Are Just Getting Started",
-          "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-          "fuente": "Wired",
-          "resumen": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell.",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-          "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-          "fuente": "SecurityWeek",
-          "resumen": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Sa...",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-          "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-          "fuente": "BleepingComputer",
-          "resumen": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in custom...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-          "fuente": "BleepingComputer",
-          "resumen": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addre...",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-          "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-          "fuente": "Ars Technica AI",
-          "resumen": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-          "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-          "fuente": "BleepingComputer",
-          "resumen": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "FBI reportedly hacked again, this time targeting nationwide police database",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-          "fuente": "BleepingComputer",
-          "resumen": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-          "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-          "fuente": "SecurityWeek",
-          "resumen": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability. The post Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day appear...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-          "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-          "fuente": "The Hacker News",
-          "resumen": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could ...",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-          "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-          "fuente": "The Hacker News",
-          "resumen": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that th...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-          "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-          "fuente": "The Hacker News",
-          "resumen": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Th...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-          "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-          "fuente": "The Hacker News",
-          "resumen": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited...",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "These tech outages are giving Y2K, AI agent style",
-          "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-          "fuente": "TechCrunch AI",
-          "resumen": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-          "seccion": "seguridad",
-          "pais": "usa",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-          "fuente": "Dark Reading",
-          "resumen": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
-          "seccion": "seguridad",
-          "pais": "china",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "Wrapped Monero token crashes 99.8% amid suspected $13.5M exploit",
-          "url": "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "fuente": "Cointelegraph",
-          "resumen": "Bitquery traced $13.5 million in suspicious sales of the wrapped Monero token, as its operator blamed a security breach and promised to reimburse affected traders.",
-          "seccion": "seguridad",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        }
-      ],
-      "x": [
-        {
-          "titulo": "This is the most important thing OpenAI has published in awhile. We are providing a lot of transparency into our pretraining progress and hope we can agree as a frield to common limits. I think that…",
-          "url": "https://x.com/sama/status/2124551594691932405",
-          "fuente": "X @sama",
-          "resumen": "369.030 visualizaciones · 4.100 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-22"
-        },
-        {
-          "titulo": "GLM 5.3 and DeepSeek V4.1 Flash are now 60% off in OpenCode",
-          "url": "https://x.com/opencode/status/2124265178267005017",
-          "fuente": "X @opencode",
-          "resumen": "475.444 visualizaciones · 4.286 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-21"
-        },
-        {
-          "titulo": "It is amazing that human language turned out to be so unreasonably effective at modeling the universe that training a system to predict what comes next in a sentence would get us this far.",
-          "url": "https://x.com/emollick/status/2124010579836768572",
-          "fuente": "X @emollick",
-          "resumen": "474.637 visualizaciones · 16.738 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-21"
-        },
-        {
-          "titulo": "How AI is helping scientists uncover new leads for understanding and treating neurodegenerative diseases—and the brain research behind our collaboration with @perturbai_tx and @scrippsresearch:",
-          "url": "https://x.com/OpenAI/status/2123899406550528422",
-          "fuente": "X @OpenAI",
-          "resumen": "311.082 visualizaciones · 2.696 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-20"
-        },
-        {
-          "titulo": "Distillation can reproduce powerful AI capabilities without the safeguards built around them. We’re sharing new research on our work to combat distillation of our models, how these capabilities trans…",
-          "url": "https://x.com/OpenAI/status/2123862344422088794",
-          "fuente": "X @OpenAI",
-          "resumen": "1.899.911 visualizaciones · 4.765 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-20"
-        },
-        {
-          "titulo": "MedChemBench is a new benchmark for AI reasoning in medicinal chemistry. It shows the progress our frontier models have made in their ability to help scientists use AI to identify promising drug cand…",
-          "url": "https://x.com/OpenAI/status/2123856316187975756",
-          "fuente": "X @OpenAI",
-          "resumen": "494.905 visualizaciones · 4.940 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-20"
-        },
-        {
-          "titulo": "Anthropic’s co-founders on the story so far. Told by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah",
-          "url": "https://x.com/AnthropicAI/status/2123822989154369958",
-          "fuente": "X @AnthropicAI",
-          "resumen": "470.376 visualizaciones · 4.932 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-20"
-        },
-        {
-          "titulo": "🚨 Announcing Gemini Neon on Abacus AI Agent - Gemini Neon will power complex agents - Compare and contrast with Fable, Opus, and Astra - Build anything with just text prompts Neon tends to be slower…",
-          "url": "https://x.com/bindureddy/status/2123596262713020527",
-          "fuente": "X @bindureddy",
-          "resumen": "3.187.122 visualizaciones · 376 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-20"
-        },
-        {
-          "titulo": "We've partnered with @Microsoft to bring Hermes Agent to the enterprise. Hermes Enterprise now works inside Microsoft Teams, the Microsoft Store and Azure. In Teams, employees hand Hermes work like f…",
-          "url": "https://x.com/NousResearch/status/2123535954946257096",
-          "fuente": "X @NousResearch",
-          "resumen": "723.171 visualizaciones · 8.681 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-19"
-        },
-        {
-          "titulo": "Remarks from Anthropic CEO @DarioAmodei on our initial public offering: My co-founders and I started Anthropic because we believe that the most powerful technology of our time should be built for the…",
-          "url": "https://x.com/AnthropicAI/status/2123461658890686863",
-          "fuente": "X @AnthropicAI",
-          "resumen": "2.132.550 visualizaciones · 12.358 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-19"
-        },
-        {
-          "titulo": "\\ thank-you \\ to the people behind these projects. Meet a few of them:",
-          "url": "https://x.com/claudeai/status/2123431910991155403",
-          "fuente": "X @claudeai",
-          "resumen": "778.217 visualizaciones · 15.218 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-19"
-        },
-        {
-          "titulo": "whoever finds and posts a pic of dax's favorite ice cream shop in GTA6 gets 1 year of OpenCode Go for free hint he lives in Peacock Bay",
-          "url": "https://x.com/opencode/status/2123297341679554787",
-          "fuente": "X @opencode",
-          "resumen": "327.178 visualizaciones · 3.518 me gusta",
-          "seccion": "x",
-          "pais": "global",
-          "fecha": "2026-11-19"
-        }
-      ]
-    },
-    "por_pais": {
-      "usa": 171,
-      "china": 27,
-      "global": 122
-    },
-    "fuentes": [
-      {
-        "nombre": "OpenAI",
-        "url": "https://openai.com/news/rss.xml"
-      },
-      {
-        "nombre": "Google AI",
-        "url": "https://blog.google/technology/ai/rss/"
-      },
-      {
-        "nombre": "DeepMind",
-        "url": "https://deepmind.google/blog/rss.xml"
-      },
-      {
-        "nombre": "NVIDIA Blog",
-        "url": "https://blogs.nvidia.com/feed/"
-      },
-      {
-        "nombre": "Microsoft Research",
-        "url": "https://www.microsoft.com/en-us/research/feed/"
-      },
-      {
-        "nombre": "MarkTechPost",
-        "url": "https://www.marktechpost.com/feed/"
-      },
-      {
-        "nombre": "BAIR Berkeley",
-        "url": "https://bair.berkeley.edu/blog/feed.xml"
-      },
-      {
-        "nombre": "Google Developers",
-        "url": "https://developers.googleblog.com/feeds/posts/default"
-      },
-      {
-        "nombre": "Hugging Face",
-        "url": "https://huggingface.co/blog/feed.xml"
-      },
-      {
-        "nombre": "TechCrunch AI",
-        "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-      },
-      {
-        "nombre": "The Verge AI",
-        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      {
-        "nombre": "MIT Tech Review AI",
-        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
-      },
-      {
-        "nombre": "Ars Technica AI",
-        "url": "https://arstechnica.com/ai/feed/"
-      },
-      {
-        "nombre": "Synced",
-        "url": "https://syncedreview.com/feed/"
-      },
-      {
-        "nombre": "QbitAI",
-        "url": "https://www.qbitai.com/feed"
-      },
-      {
-        "nombre": "SCMP Business",
-        "url": "https://www.scmp.com/rss/92/feed"
-      },
-      {
-        "nombre": "arXiv cs.AI",
-        "url": "https://rss.arxiv.org/rss/cs.AI"
-      },
-      {
-        "nombre": "arXiv cs.CL",
-        "url": "https://rss.arxiv.org/rss/cs.CL"
-      },
-      {
-        "nombre": "The Verge",
-        "url": "https://www.theverge.com/rss/index.xml"
-      },
-      {
-        "nombre": "Wired",
-        "url": "https://www.wired.com/feed/rss"
-      },
-      {
-        "nombre": "ScienceDaily AI",
-        "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml"
-      },
-      {
-        "nombre": "ScienceDaily Biotech",
-        "url": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml"
-      },
-      {
-        "nombre": "Nature Biotech",
-        "url": "https://www.nature.com/nbt/rss/current"
-      },
-      {
-        "nombre": "CoinDesk",
-        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"
-      },
-      {
-        "nombre": "Cointelegraph",
-        "url": "https://cointelegraph.com/rss"
-      },
-      {
-        "nombre": "The Hacker News",
-        "url": "https://feeds.feedburner.com/TheHackersNews"
-      },
-      {
-        "nombre": "Schneier on Security",
-        "url": "https://www.schneier.com/feed/atom/"
-      },
-      {
-        "nombre": "Krebs on Security",
-        "url": "https://krebsonsecurity.com/feed/"
-      },
-      {
-        "nombre": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/feed/"
-      },
-      {
-        "nombre": "SecurityWeek",
-        "url": "https://www.securityweek.com/feed/"
-      },
-      {
-        "nombre": "Dark Reading",
-        "url": "https://www.darkreading.com/rss.xml"
-      },
-      {
-        "nombre": "CISA Advisories",
-        "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
-      },
-      {
-        "nombre": "Google Security Blog",
-        "url": "https://security.googleblog.com/feeds/posts/default"
-      }
-    ],
-    "resumen_dia": "Los centros de datos se convierten en el foco de la polémica contra las grandes tecnológicas, mientras que NVIDIA lanza una nueva versión de su chip de inferencia para vehículos y Anthropic enfrenta dudas sobre su capacidad financiera para priorizar la seguridad. En el ámbito de la IA generativa, OpenAI detalla cómo mantiene la velocidad de ChatGPT y se publican comparativas de los mejores agentes personales, mientras que la industria bancaria y de seguridad critica cada vez más la dependencia de asistentes de IA. Además, se reportan incidentes de privacidad y ciberataques, desde la eliminación de música generada por IA en un videojuego indie hasta robos de datos empresariales y alertas falsas de armas disparadas por algoritmos."
-  },
-  {
     "fecha": "2026-11-23",
     "total": 750,
     "por_seccion": {
@@ -31451,5 +30357,1027 @@
       }
     ],
     "resumen_dia": "Google lanzó su guía con los 70 mejores trucos y prompts de IA, mientras OpenAI presentó Voyager y mostró cómo CodeRabbit transforma ideas en software usando Codex. En el sector empresarial, Anthropic presentó los modelos Sonnet y Opus con habilidades 3D, Earendil sacó el sistema operativo abierto Pi Roam y la startup Instinct habilitó búsquedas en Amazon mediante Alexa; al mismo tiempo, la escasez de mano de obra impulsa a robots a construir granjas solares en EE. UU. Además, Coinbase anunció el fin de la era de tokens especulativos y Genscript vio subir sus acciones tras el impulso de la IA en el descubrimiento de fármacos."
+  },
+  {
+    "fecha": "2026-12-22",
+    "total": 1494,
+    "por_seccion": {
+      "novedades": [
+        {
+          "titulo": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "fuente": "DeepMind",
+          "resumen": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+          "fuente": "Ars Technica AI",
+          "resumen": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Are we in the middle of the next crypto war?",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "AI in science: 5 existential questions, answered",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "fuente": "MIT Tech Review AI",
+          "resumen": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "fuente": "The Verge AI",
+          "resumen": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Meta Muses can now talk to each other",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "fuente": "The Verge AI",
+          "resumen": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, ...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Opening an OpenAI Office in Canada",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "fuente": "OpenAI",
+          "resumen": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "The smart home in 2026 was all talk",
+          "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+          "fuente": "The Verge",
+          "resumen": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+          "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+          "fuente": "Wired",
+          "resumen": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+          "url": "https://www.qbitai.com/2026/12/518871.html",
+          "fuente": "QbitAI",
+          "resumen": "允悲！",
+          "seccion": "novedades",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "German police investigate teen behind AI-built Prime Market drug platform",
+          "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+          "fuente": "BleepingComputer",
+          "resumen": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+          "seccion": "novedades",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+          "url": "https://www.qbitai.com/2026/12/518834.html",
+          "fuente": "QbitAI",
+          "resumen": "WALL-B具身通用模型撑起复杂任务",
+          "seccion": "novedades",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+          "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+          "seccion": "novedades",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+          "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+          "seccion": "novedades",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "70 of our most helpful tips and prompts of 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "fuente": "Google AI",
+          "resumen": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Why biologists sense an AI reckoning ahead",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "fuente": "MIT Tech Review AI",
+          "resumen": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific con...",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "腾势Z9S预售，迪迪虾也要上车了",
+          "url": "https://www.qbitai.com/2026/12/518830.html",
+          "fuente": "QbitAI",
+          "resumen": "纯电续航1100km",
+          "seccion": "novedades",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "fuente": "OpenAI",
+          "resumen": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+          "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+          "fuente": "SecurityWeek",
+          "resumen": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Group...",
+          "seccion": "novedades",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "fuente": "Ars Technica AI",
+          "resumen": "Developers are turning free data export into shareable cards.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "When AI can outthink us, what still makes humans special?",
+          "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+          "fuente": "Ars Technica AI",
+          "resumen": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Archetyp dark web marketplace admin gets nine years in prison",
+          "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+          "fuente": "BleepingComputer",
+          "resumen": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+          "seccion": "novedades",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+          "url": "https://www.qbitai.com/2026/12/518852.html",
+          "fuente": "QbitAI",
+          "resumen": "",
+          "seccion": "novedades",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Robots build solar farms as US solar power growth faces labor shortage",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+          "fuente": "Ars Technica AI",
+          "resumen": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+          "seccion": "novedades",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "usos": [
+        {
+          "titulo": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+          "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+          "fuente": "SecurityWeek",
+          "resumen": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Pract...",
+          "seccion": "usos",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Genscript shares surge 13% in Hong Kong as AI drug discovery fuels reports of expansion",
+          "url": "https://www.scmp.com/business/china-business/article/3378846/genscript-shares-surge-13-hong-kong-ai-drug-discovery-fuels-reports-expansion",
+          "fuente": "SCMP Business",
+          "resumen": "Genscript Biotech’s Hong Kong shares have surged following a report that it plans to aggressively expand capacity next year, in what could be a boost to China’s biotech sector amid growing investor ap...",
+          "seccion": "usos",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Modernizing enterprise infrastructure for AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "fuente": "MIT Tech Review AI",
+          "resumen": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar...",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+          "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+          "fuente": "Google Developers",
+          "resumen": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migra...",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+          "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+          "fuente": "Google Developers",
+          "resumen": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up ...",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+          "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+          "fuente": "Google Developers",
+          "resumen": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retrie...",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Securing machine-to-machine access to Gemini Enterprise agents",
+          "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+          "fuente": "Google Developers",
+          "resumen": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authenti...",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "fuente": "DeepMind",
+          "resumen": "",
+          "seccion": "usos",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+          "fuente": "Dark Reading",
+          "resumen": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+          "seccion": "usos",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "economia": [
+        {
+          "titulo": "AI models cast doubt on agentic payments gaining traction in 2027",
+          "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+          "seccion": "economia",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+          "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+          "fuente": "CoinDesk",
+          "resumen": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January.",
+          "seccion": "economia",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+          "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+          "fuente": "CoinDesk",
+          "resumen": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron.",
+          "seccion": "economia",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Pricing will remain the same for both models.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+          "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+          "fuente": "SecurityWeek",
+          "resumen": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cybe...",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "fuente": "Wired",
+          "resumen": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "When we look at AI all we see is ourselves",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "fuente": "The Verge AI",
+          "resumen": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine ...",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "fuente": "OpenAI",
+          "resumen": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "fuente": "Wired",
+          "resumen": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "How SelectQuote Turned Compliance Into Better Access Control",
+          "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+          "fuente": "Dark Reading",
+          "resumen": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+          "seccion": "economia",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "fuente": "OpenAI",
+          "resumen": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "3 things we learned from 60 million AI interactions",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "fuente": "Google AI",
+          "resumen": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "fuente": "Ars Technica AI",
+          "resumen": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "A Kill Switch for AI Chips Is a Security Nightmare",
+          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+          "fuente": "Wired",
+          "resumen": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "fuente": "Ars Technica AI",
+          "resumen": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "fuente": "Ars Technica AI",
+          "resumen": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+          "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "fuente": "Google Developers",
+          "resumen": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and r...",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Google AI Studio: Publish more, see your data, track usage",
+          "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+          "fuente": "Google Developers",
+          "resumen": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic ...",
+          "seccion": "economia",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "futuro": [
+        {
+          "titulo": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha...",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+          "fuente": "Ars Technica AI",
+          "resumen": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Hardening Neural Networks for Space",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "fuente": "BAIR Berkeley",
+          "resumen": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware ...",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Your Post-Quantum Migration Needs Five Deadlines",
+          "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+          "fuente": "The Hacker News",
+          "resumen": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30,...",
+          "seccion": "futuro",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+          "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+          "fuente": "MarkTechPost",
+          "resumen": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox ag...",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "fuente": "OpenAI",
+          "resumen": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "fuente": "Ars Technica AI",
+          "resumen": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+          "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "fuente": "Google Developers",
+          "resumen": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tun...",
+          "seccion": "futuro",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "seguridad": [
+        {
+          "titulo": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "fuente": "Wired",
+          "resumen": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+          "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "fuente": "The Hacker News",
+          "resumen": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "fuente": "The Hacker News",
+          "resumen": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even ...",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+          "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+          "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Hackers Accessed Data of 26.5 Million Yazio Users",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+          "fuente": "SecurityWeek",
+          "resumen": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared ...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+          "fuente": "BleepingComputer",
+          "resumen": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+          "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "fuente": "Cointelegraph",
+          "resumen": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+          "fuente": "BleepingComputer",
+          "resumen": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from ...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "fuente": "The Hacker News",
+          "resumen": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, E...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Game Over: Continue?",
+          "url": "https://www.securityweek.com/game-over-continue/",
+          "fuente": "SecurityWeek",
+          "resumen": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "fuente": "The Verge AI",
+          "resumen": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v...",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+          "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+          "fuente": "SecurityWeek",
+          "resumen": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source...",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "fuente": "TechCrunch AI",
+          "resumen": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "fuente": "TechCrunch AI",
+          "resumen": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "1 Million Email Addresses Exposed in Nestle Data Breach",
+          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+          "fuente": "SecurityWeek",
+          "resumen": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared fir...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+          "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+          "fuente": "The Hacker News",
+          "resumen": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language mode...",
+          "seccion": "seguridad",
+          "pais": "china",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+          "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+          "fuente": "SecurityWeek",
+          "resumen": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hacker...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+          "fuente": "BleepingComputer",
+          "resumen": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+          "seccion": "seguridad",
+          "pais": "usa",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+          "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+          "fuente": "SecurityWeek",
+          "resumen": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cybera...",
+          "seccion": "seguridad",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        }
+      ],
+      "x": [
+        {
+          "titulo": "You can now save logins for the sites you use with Claude. When a task needs one, Claude can sign in and keep going. By default, you approve each sign-in. Rolling out in beta on Pro, Max, and Ultra p…",
+          "url": "https://x.com/claudeai/status/2135407515081064800",
+          "fuente": "X @claudeai",
+          "resumen": "413.171 visualizaciones · 7.692 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+          "url": "https://x.com/sama/status/2135179055028662577",
+          "fuente": "X @sama",
+          "resumen": "450.167 visualizaciones · 5.643 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models. We’re sharing w…",
+          "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+          "fuente": "X @AnthropicAI",
+          "resumen": "744.500 visualizaciones · 3.808 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-22"
+        },
+        {
+          "titulo": "Some early experiments with Claude Opus 5.6 and Claude Sonnet 5.6: 26 letters teach themselves to cross a room in a physics simulation, then they race. Built by @TylerNishida with Opus 5.6.",
+          "url": "https://x.com/claudeai/status/2135145195868155910",
+          "fuente": "X @claudeai",
+          "resumen": "665.609 visualizaciones · 7.988 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release. Working with maintainers, we’ve also heard how important it is for everyone…",
+          "url": "https://x.com/OpenAI/status/2135114759423078503",
+          "fuente": "X @OpenAI",
+          "resumen": "1.520.173 visualizaciones · 10.654 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "One last thing: for the holidays, we’re increasing usage limits up to 2x on eligible paid plans until Jan 3, 4pm PT. Details and terms below.",
+          "url": "https://x.com/claudeai/status/2135101202266481127",
+          "fuente": "X @claudeai",
+          "resumen": "412.166 visualizaciones · 4.596 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious. I have many things to share. In this post alone: novel video games, a movie, 30 years of human research done…",
+          "url": "https://x.com/emollick/status/2135097816351699390",
+          "fuente": "X @emollick",
+          "resumen": "344.066 visualizaciones · 2.479 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "Claude Opus 5.6 and Sonnet 5.6 are here:",
+          "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+          "fuente": "X @AnthropicAI",
+          "resumen": "878.283 visualizaciones · 19.075 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods. Read more here:",
+          "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+          "fuente": "X @AnthropicAI",
+          "resumen": "527.357 visualizaciones · 3.824 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention. We will use what we learn…",
+          "url": "https://x.com/sama/status/2135018874408239401",
+          "fuente": "X @sama",
+          "resumen": "2.045.001 visualizaciones · 23.830 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models.",
+          "url": "https://x.com/OpenAI/status/2135014462595944703",
+          "fuente": "X @OpenAI",
+          "resumen": "448.939 visualizaciones · 1.384 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        },
+        {
+          "titulo": "Access to OpenAI Voyager will depend on the problems organizations are looking to solve and the capabilities they need. We plan to expand access and bring some of these capabilities to our broadly av…",
+          "url": "https://x.com/OpenAI/status/2135014464370151864",
+          "fuente": "X @OpenAI",
+          "resumen": "373.129 visualizaciones · 1.738 me gusta",
+          "seccion": "x",
+          "pais": "global",
+          "fecha": "2026-12-21"
+        }
+      ]
+    },
+    "por_pais": {
+      "usa": 1335,
+      "china": 21,
+      "global": 138
+    },
+    "fuentes": [
+      {
+        "nombre": "OpenAI",
+        "url": "https://openai.com/news/rss.xml"
+      },
+      {
+        "nombre": "Google AI",
+        "url": "https://blog.google/technology/ai/rss/"
+      },
+      {
+        "nombre": "DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml"
+      },
+      {
+        "nombre": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/feed/"
+      },
+      {
+        "nombre": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/feed/"
+      },
+      {
+        "nombre": "MarkTechPost",
+        "url": "https://www.marktechpost.com/feed/"
+      },
+      {
+        "nombre": "BAIR Berkeley",
+        "url": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      {
+        "nombre": "Google Developers",
+        "url": "https://developers.googleblog.com/feeds/posts/default"
+      },
+      {
+        "nombre": "Hugging Face",
+        "url": "https://huggingface.co/blog/feed.xml"
+      },
+      {
+        "nombre": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      {
+        "nombre": "The Verge AI",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      {
+        "nombre": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+      },
+      {
+        "nombre": "Ars Technica AI",
+        "url": "https://arstechnica.com/ai/feed/"
+      },
+      {
+        "nombre": "Synced",
+        "url": "https://syncedreview.com/feed/"
+      },
+      {
+        "nombre": "QbitAI",
+        "url": "https://www.qbitai.com/feed"
+      },
+      {
+        "nombre": "SCMP Business",
+        "url": "https://www.scmp.com/rss/92/feed"
+      },
+      {
+        "nombre": "arXiv cs.AI",
+        "url": "https://rss.arxiv.org/rss/cs.AI"
+      },
+      {
+        "nombre": "arXiv cs.CL",
+        "url": "https://rss.arxiv.org/rss/cs.CL"
+      },
+      {
+        "nombre": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml"
+      },
+      {
+        "nombre": "Wired",
+        "url": "https://www.wired.com/feed/rss"
+      },
+      {
+        "nombre": "ScienceDaily AI",
+        "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml"
+      },
+      {
+        "nombre": "ScienceDaily Biotech",
+        "url": "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml"
+      },
+      {
+        "nombre": "Nature Biotech",
+        "url": "https://www.nature.com/nbt/rss/current"
+      },
+      {
+        "nombre": "CoinDesk",
+        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+      },
+      {
+        "nombre": "Cointelegraph",
+        "url": "https://cointelegraph.com/rss"
+      },
+      {
+        "nombre": "The Hacker News",
+        "url": "https://feeds.feedburner.com/TheHackersNews"
+      },
+      {
+        "nombre": "Schneier on Security",
+        "url": "https://www.schneier.com/feed/atom/"
+      },
+      {
+        "nombre": "Krebs on Security",
+        "url": "https://krebsonsecurity.com/feed/"
+      },
+      {
+        "nombre": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/feed/"
+      },
+      {
+        "nombre": "SecurityWeek",
+        "url": "https://www.securityweek.com/feed/"
+      },
+      {
+        "nombre": "Dark Reading",
+        "url": "https://www.darkreading.com/rss.xml"
+      },
+      {
+        "nombre": "CISA Advisories",
+        "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+      },
+      {
+        "nombre": "Google Security Blog",
+        "url": "https://security.googleblog.com/feeds/posts/default"
+      }
+    ],
+    "resumen_dia": "DeepMind avanza con una herramienta de supervisión en tiempo real para agentes de IA, mientras Google impulsa la integración de Gemini Enterprise y la migración a LiteRT para crear aplicaciones más rápidas y ligeras. En el ámbito empresarial, Cognition lanza su agente de codificación Devin para iPhone y iPad, Genscript ve subir sus acciones tras expandir su descubrimiento de fármacos con IA, y se discuten nuevas estrategias de infraestructura y tokenización en el sector financiero. Además, se intensifican los debates sobre la seguridad, con un ciberataque que afecta a una plataforma de salud y análisis que cuestionan el futuro de los pagos automatizados y la posible “guerra cripto”."
   }
 ]
