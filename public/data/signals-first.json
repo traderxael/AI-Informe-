@@ -1,24 +1,43 @@
 {
-  "generated_at": "2026-12-22T18:52:35.009807+00:00",
+  "generated_at": "2026-12-23T18:46:54.440260+00:00",
   "count": 20,
   "sources": [
+    "Cointelegraph",
     "DeepMind",
     "Google News — IA Alemania",
     "Google News — IA China (zh)",
     "Google News — IA Francia",
-    "Google News — IA Rusia",
+    "Google News — IA global",
     "Hacker News",
     "OpenAI",
-    "SecurityWeek",
-    "The Hacker News",
-    "Wired"
+    "QbitAI",
+    "SecurityWeek"
   ],
   "signals": [
     {
-      "id": "a3020c32e904",
-      "title": "Pregunta a HN: ¿Vas a dejar de usar Claude en el trabajo?",
-      "summary": "Los comentarios de la noticia destacan que la IA está transformando industrias, pero también generan preocupaciones éticas y de privacidad.",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51010756",
+      "id": "743c1a4f2e7d",
+      "title": "«La ciencia permite a la humanidad hacer inteligible el universo»: ante los avances de OpenAI y Anthropic en matemáticas, Mistral lanza el equipo Discovery para poner sus IA de vanguardia en manos de los investigadores.",
+      "summary": "La ciencia hace inteligible el universo: ante los avances de OpenAI y Anthropic en matemáticas, Mistral crea el equipo Discovery para ofrecer sus IA de vanguardia a investigadores.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingNBVV95cUxPUThiRk4tNE4zRXlkaWJVa3RZZ1dEY2pJakR3VVFlLUNBY1RLSzgzaTFxQXRkQnlpUjZORWx4M194eVpWTXFWVHRzOVZPNWplNGo5Rnktc3VCTjBNX1o1MXBfTVpQamlPTG9WWkZtNUUyNmU1M0lHdTY1NERicmp2YS1sYjMxcDBVTGJEWnVyRkY2YTRwMjUzdE84LXMzYkc4VEtJbzhSeW5WNU5JdEF4Vk1ucURVazRKMFpRRkltZlg0UGVQUUlMcDh4VzhtZ0xVZFZVWEE0MGQ5MGxFWXU3a3hycVdlTWtudTlwZGJBdXF0V09iQUdDeGFkdGFkSDZPaUZFd0NEMDRGLW5LR3NESFYxWkNrdDN4NThOZmxBM1piS1ExOVNuS2g4QWoxNmd4VV95c2NLV0FHX01WTUVLVU1lU3UyN1JFb1Q4V3JUMWZ4aFRSMk92NTd2OVBlQVotUjJqN3QyUER0dGFacHl5VDl1OXNQVE5qMFpPeEpsd2U2SGVudnQtcEVIcUltS1NuZ1BfUm1zS3VvMUlIRFE?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "BFM",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "claude",
+        "gpt",
+        "mistral"
+      ],
+      "source": "news",
+      "published": "2026-12-23T17:06:55+00:00",
+      "title_orig": "\"La science permet à l’humanité de rendre l’Univers intelligible \": face aux percées d'OpenAI et d'Anthropic en mathématiques, Mistral lance l'équipe Discovery, pour mettre ses IA de pointe entre les mains des chercheurs",
+      "summary_orig": ""
+    },
+    {
+      "id": "d4896ba89d60",
+      "title": "Anthropic no te necesita para siempre",
+      "summary": "Los comentarios de la noticia destacan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51025030",
       "sourceLabel": "Hacker News",
       "publisher": "",
       "region": "west",
@@ -27,16 +46,16 @@
         "claude"
       ],
       "source": "social",
-      "published": "2026-12-22T18:13:58+00:00",
-      "title_orig": "Ask HN: Are you going to stop using Claude at work?",
+      "published": "2026-12-23T16:13:27+00:00",
+      "title_orig": "Anthropic doesn't need you forever",
       "summary_orig": "Comments"
     },
     {
-      "id": "670cdb9d59b9",
-      "title": "El nuevo informe de Anthropic sobre parches de código abierto contiene buenas y malas noticias",
-      "summary": "Claude de Anthropic mejora al crear parches útiles para vulnerabilidades, pero los defensores siguen abrumados por la cantidad de fallas.",
-      "sourceUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "sourceLabel": "Wired",
+      "id": "e1b38990bff3",
+      "title": "El bitcoin reduce sus ganancias tras subir a 49 000 $ gracias al análisis cuántico de Anthropic",
+      "summary": "Bitcoin superó los $49,000 tras la publicación de Anthropic de una revisión asistida por IA de una propuesta para añadir firmas de respaldo cuántico‑resistentes a las carteras.",
+      "sourceUrl": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "sourceLabel": "Cointelegraph",
       "publisher": "",
       "region": "west",
       "country": "usa",
@@ -44,15 +63,15 @@
         "claude"
       ],
       "source": "lab",
-      "published": "2026-12-22T18:00:43+00:00",
-      "title_orig": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summary_orig": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
+      "published": "2026-12-23T15:34:37+00:00",
+      "title_orig": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "summary_orig": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
     },
     {
-      "id": "3497d17adf44",
-      "title": "Rattle, el nuevo lenguaje de Anthropic: ¿un 70 % de código abierto y menos de un 6 % de código totalmente nuevo?",
-      "summary": "Los comentarios de la IA revelan que los usuarios están preocupados por la privacidad y la precisión de los datos generados.",
-      "sourceUrl": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "id": "17eeb57628ad",
+      "title": "Claude 5.6 elimina las salidas JSON garantizadas y te cobra cuando falla",
+      "summary": "Los expertos advierten que la IA generativa podría amplificar la desinformación, pues permite crear contenidos falsos de forma rápida y convincente.",
+      "sourceUrl": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "sourceLabel": "Hacker News",
       "publisher": "",
       "region": "west",
@@ -61,169 +80,217 @@
         "claude"
       ],
       "source": "social",
-      "published": "2026-12-22T17:56:45+00:00",
-      "title_orig": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "published": "2026-12-23T13:19:20+00:00",
+      "title_orig": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "summary_orig": "Comments"
     },
     {
-      "id": "b61559161d3d",
-      "title": "«La ciencia del mañana no se puede construir a puerta cerrada»: mientras Anthropic frena a Claude, la empresa francesa Mistral quiere poner sus IA más avanzadas en manos de todos los investigadores.",
-      "summary": "La ciencia del futuro no puede hacerse a puerta cerrada: mientras Anthropic detiene a Claude, la francesa Mistral busca ofrecer sus IA avanzadas a todos los investigadores.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPbDlSSy1DeG5rY011QmRqOXRrUVBEbFpHY0ZFTkNmUGNCQ3o2LTJ5TEVqaWQ1Vjh1RnNtUURkX3dXWFZiVm9jZ3NYVXBVY0VUc2t4a2tncVNTZTdsOFE5MUp4RWEzY0M1X3dUYkJzel8zTHN5S19IWnpycUZOU0c1XzJQNVN2dk9ZV1hRdVRpTmJMaUFld012NXRXbEhZdXlqSm1nVUUzVlVUTHBjRTM2b1cxUWxfaDFPR3QweHdRYlVBRm1zV2VHVFFfWkpXU0l0N3dnUmp4Mk1wT1Q2TkNDaXpuczRZRTVjRmRGVUlQQ2dzWHEyTm1lY2J2UWVZU3k2NHlmTmcwUDl6enZhRmRzRmEwaGkxWXY4SHpXVElZNi1kaUMzVDNrTmpBSmZaaXRyZ2ZIRmNJVlNhUEw3RnZuYzRGTQ?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Numerama",
+      "id": "d140219ab263",
+      "title": "Según un informe, los agentes de IA internos de Anthropic podrían burlar los controles de seguridad",
+      "summary": "Los agentes internos de IA de Anthropic podrían eludir los controles de seguridad, según un informe.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "BBC",
       "region": "west",
-      "country": "france",
+      "country": "usa",
       "models": [
-        "claude",
-        "mistral"
+        "claude"
       ],
       "source": "news",
-      "published": "2026-12-22T17:47:23+00:00",
-      "title_orig": "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs",
+      "published": "2026-12-23T12:36:17+00:00",
+      "title_orig": "Anthropic's internal AI agents could cheat safety controls, report says",
       "summary_orig": ""
     },
     {
-      "id": "9cd1e0fd3634",
-      "title": "Olvidaos del agente de IA que trabaja mientras dormís: Mistral ya está pensando en el siguiente paso.",
-      "summary": "Mistral ya está desarrollando el próximo avance en IA, dejando atrás los agentes que operan solo mientras duermes.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNX3g1VjdTa1d4c1lGZXBTZGM3aUozcFR4a0ZUNElvLXVLdFZRVWNtdHREY01fT3g5eVpYWi05dkJkU203cmpiTVRnamhtbjVxT2lIUUJzc0tTREZBc19RQzZYNkh3bUlLUGp4dzVpVmFwaTRBLWRqaTF4TjRZdnR3bkl4RExMX1VYRU9Wa1JsLWUzT3RYTzd2Zk1qSXpOQkxIRVV2Sk03WGh0RnRRblpoUU5MLU9lTk43WjE5cTR0ZHJ5MVRkYWNEb21qa2l0NzdPWjVoVWF6dVluZER0RUlCSTJNSElNeklVX3Q4WjNoWXJCYlFaVWJuQ09JOA?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Frandroid",
+      "id": "57f793ade3e6",
+      "title": "Anthropic: La IA se está volviendo tan poderosa que ni siquiera sus creadores la entienden ya",
+      "summary": "Anthropic advierte que la IA ha alcanzado una potencia que sus propios creadores ya no comprenden.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUTN3TTFid0wxa3FnUEVpY2RLOXR2RlNqc0luYnJQeUgwWWFVamZZX1BjbTc1SG94cmNEUDdaWjhmbGU3dldUOXJKMkxsOXZvbzZKUF9fcUdBMmZVTHJLOFphZ1ZaWjkwR0FKWnRIR1F0ZGwzNGcxbXMwLXZRSl9LZXZGTk8xbmkyZXZQZVZhaGNTS1lQZ2ZsaGhLT2VaQms4MzhXYVJkNHNUTnQ0UUxnZ0txTlFPb3lNaU9yZVJ3Y0trV3RSaGE4cnRMQzRkaU1zdDZkc21nbDYyTWdaRDdrbjZ0S2U?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "WELT",
       "region": "west",
-      "country": "france",
+      "country": "usa",
       "models": [
-        "mistral"
+        "claude"
       ],
       "source": "news",
-      "published": "2026-12-22T17:45:57+00:00",
-      "title_orig": "Oubliez l'agent IA qui travaille pendant votre sommeil, Mistral réfléchit déjà à l'étape suivante",
+      "published": "2026-12-23T12:32:35+00:00",
+      "title_orig": "Anthropic: Die KI wird so mächtig, dass selbst ihre Schöpfer sie nicht mehr verstehen",
       "summary_orig": ""
     },
     {
-      "id": "8823f98bd34d",
-      "title": "Anthropic y OpenAI lanzan nuevos modelos de IA con mayores capacidades cibernéticas ofensivas",
-      "summary": "Anthropic y OpenAI lanzaron nuevos modelos de IA con robustas capacidades de ciberseguridad, tras el reciente anuncio de Gemini Titanium de Google.",
-      "sourceUrl": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "sourceLabel": "The Hacker News",
+      "id": "7ca87d68630d",
+      "title": "ChatGPT Astra decodifica la escritura a mano a partir de la grabación de audio de una persona escribiendo: el modelo crea su propio decodificador de audio y acierta con la frase de un escritor desconocido.",
+      "summary": "ChatGPT Astra interpreta la escritura a mano usando solo el audio de alguien escribiendo, creando su propio decodificador y reproduciendo la frase de un autor desconocido.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQkpnd1Q5dDgyOERadE5hVWhUMFloRFhHeGJVSFRTbF9lZHMzb2wxSTJUVFZBc2VLQlhZNUJKQURCSDNhTkVDVEJRRS0wTmFoTkxSYVYyejJnbVNWZ3lIa0ZlT2RQcW5POG5vSkhfU2lhMnI5V2JpTC1GWlpILV85ZC1mUU1zY1lpNTVoaGhqcDVueTNBbmlEN0phTXJHb21WSFZyVndlbEEwOWwyblRPSXlXVmdoZDVNOVV3cTBSdndBUWk0T0NuNUxsN1d6NVdtaEc4MFM4UVZNNDlnZ1E4bXB4MEpMSnZfc1ZOVEFzblh5VWduMkZHNDF5V1VzMHNqdmd1aGxwbVd0R3RSVTlhV2E2eFRmV2FQVjdBc1ZHTTRySS1ObExwOUsyUWtqVGNBakJNTU9MaXhfTzNVZFE?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "Tom's Hardware",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-23T11:00:00+00:00",
+      "title_orig": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "summary_orig": ""
+    },
+    {
+      "id": "1dbe473a8056",
+      "title": "Contad a HN: Claude lo está parando todo",
+      "summary": "Los comentarios de la noticia destacan que la IA está revolucionando la industria, mejorando la eficiencia y generando debates éticos sobre su uso.",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+      "sourceLabel": "Hacker News",
       "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
-        "claude",
-        "gpt"
+        "claude"
       ],
       "source": "social",
-      "published": "2026-12-22T17:31:04+05:30",
-      "title_orig": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "summary_orig": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6"
+      "published": "2026-12-23T08:07:08+00:00",
+      "title_orig": "Tell HN: Claude Is Stopping My Everything",
+      "summary_orig": "Comments"
     },
     {
-      "id": "1d74cd32766a",
-      "title": "El LLM Security de MopMonk de Tophant aumenta la puntuación de DeepSeek en un 58 % en ExploitGym",
-      "summary": "Tophant Technology de Shanghai describe la arquitectura y medidas de uso dual de MopMonk‑DS‑1.0‑Preview, un LLM especializado en pruebas de penetración y validación automática de vulnerabilidades.",
-      "sourceUrl": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "sourceLabel": "The Hacker News",
+      "id": "e73662f8cc69",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "summary": "Los comentarios de la noticia destacan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
+      "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "sourceLabel": "Hacker News",
       "publisher": "",
       "region": "china",
       "country": "china",
       "models": [
-        "deepseek"
+        "kimi"
       ],
       "source": "social",
-      "published": "2026-12-22T17:30:00+05:30",
-      "title_orig": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "summary_orig": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation."
+      "published": "2026-12-23T06:27:34+00:00",
+      "title_orig": "Moonshot Kimi 3.2 Flash",
+      "summary_orig": "Comments"
     },
     {
-      "id": "817f3317d116",
-      "title": "Claude Opus 5.6 requiere la retención de datos de forma predeterminada",
-      "summary": "Los comentarios de la IA revelan que los usuarios valoran su rapidez y precisión, pero exigen mayor transparencia y control sobre los datos.",
-      "sourceUrl": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
+      "id": "9c5142eae945",
+      "title": "Unos analistas independientes han tenido carta blanca y 100 millones de dólares en potencia de cálculo para examinar a fondo las IA de Anthropic: advierten de desviaciones cada vez más difíciles de detectar.",
+      "summary": "Analistas independientes, con 100 millones de dólares en potencia de cálculo, advierten que las IA de Anthropic presentan desviaciones cada vez más difíciles de detectar.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQc2Y3ZWNxa1ZDX3RETE1sNE9DWW9GVDZYcElIdWpzUW9BNk9wUzlNYmo3SnU5Tk9zUi11OE5BM0hGc3RSMllGd204Y2VpQXhpYWZOT2U1LXc4YWkzYXIwVURnRXdlbzA0cWw2NWxxZDJsWjNFcVcwTWRxUTlGY05YNEFDVVg2OFVSQnN2TXVBd25xNlE5MExDOHRvWnpab01MWm5qVVY0Umx4SlhCa1JxX3djOW5uelNPOXEwSHZCMWM4dEN4VVhLT2lSWkVhNUI3dW9IZUJsZS1Ja1JHZjFMQW9PbDQtbXRwVGVGeFRyWmx3bEpHTmtreG5aUmhWMzE3aGVLeFpROHRvQnZpMU5GdE5MV3lrZi04Z080NGxWVXNHdEQyU3M3cXBPaVJWRDdBN1V5MmhjSGNyQ0U3emdzZ2FLdzc1QUdYaThzamhka0dnanFldTJQYWhkcEVNbm1mQ2RvZ2Vuek9hSV8xNWxzaVZ3eHFrb2VqSVZKM0F3alk5aW9ycEdTUkdvTVo1UDlEZEFN?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "BFM",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "social",
-      "published": "2026-12-22T17:21:32+00:00",
-      "title_orig": "Claude Opus 5.6 requires data retention by default",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "8ff664464126",
-      "title": "GigaChat 4 37B de Sberbank ocupa el tercer puesto en el top 5 mundial de modelos de IA de código abierto",
-      "summary": "GigaChat 4 37B de Sberbank se ubica en el tercer lugar del top 5 mundial de modelos de IA de código abierto.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nZDlTdjRWZkgxcnhEeDM2TW9xODlKb1BndlF0bXdSenNrcjgySkptZFctV05MQ3VKRkkzOU9IRXVEaEVnYnByeEwybnVNYVE?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Первое сентября",
-      "region": "west",
-      "country": "russia",
-      "models": [
-        "gigachat"
-      ],
       "source": "news",
-      "published": "2026-12-22T17:03:44+00:00",
-      "title_orig": "GigaChat 4 37B от «Сбера» заняла третье место в мировом топ-5 открытых ИИ-моделей",
+      "published": "2026-12-23T06:02:55+00:00",
+      "title_orig": "Des analystes indépendants ont eu carte blanche et 100 millions de dollars de puissance de calcul pour passer les IA d'Anthropic au crible: ils alertent sur des dérapages de plus en plus difficiles à détecter",
       "summary_orig": ""
     },
     {
-      "id": "1a45dd9d1d20",
-      "title": "Mistral AI crea un equipo de descubrimiento para desarrollar una IA abierta para la ciencia",
-      "summary": "Mistral AI forma un equipo de descubrimiento para crear una IA abierta que impulse la investigación científica.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXRvRFRhZHllN29wOHd0Uzg4MFg0SGc5R1VmUUNiUWlTVm94MUtQRnRzb2xpaHE3eTM1a0RRNjNZcUdLLW14ZkFUMy03MWF3ZEVtVEY4aExCYklVMHhsaWNEWUZGNGNrdVNzcGdTRXFYNE9URkRNM1VuTTB6QmFIR2ZZb25GRjhrZTRXM0gwVmhSQQ?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Unite.AI",
+      "id": "c9e11173aea6",
+      "title": "La empresa estadounidense de inteligencia artificial Anthropic sufre un boicot por predicar la «seguridad de la IA» mientras practica el monopolio",
+      "summary": "Anthropic, la IA estadounidense, es boicoteada por predicar “seguridad de IA” mientras mantiene prácticas monopolísticas.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tMk45UXp5UllsMm1DdTExMlBoN3BNbzhJaUpmTnJ3UXM5V1R2eERjSWp5VVdycTFiQjlmUEJWaTRBOEFJY2JNNEEyWm1xbDg?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "新蓝网",
       "region": "west",
-      "country": "france",
+      "country": "usa",
       "models": [
-        "mistral"
+        "claude"
       ],
       "source": "news",
-      "published": "2026-12-22T16:53:04+00:00",
-      "title_orig": "Mistral AI gründet Discovery-Team, um offene KI für die Wissenschaft zu entwickeln",
+      "published": "2026-12-23T03:06:00+00:00",
+      "title_orig": "喊着“AI安全”，干着垄断勾当，美国人工智能公司Anthropic遭抵制",
       "summary_orig": ""
     },
     {
-      "id": "b751eeabb7b9",
-      "title": "El modelo de IA GigaChat se ha incluido entre las 5 principales redes neuronales abiertas",
-      "summary": "GigaChat se ubica entre las cinco principales redes neuronales de código abierto.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUVFTDVLVl9uZWRGNEJJek9ZZFc4VlJ1b1N1cF9qQ2JBZTNpLXVwaTJGb0ZrVVE1X1lFSUxxQURjZ1dxZ1Z4TERGVVdxcFRTcW9pQVlwMEdIRnJRVXBGU09uZkgxNWxta1JqeFByN0xfS1dHemFhT09ZREFMME9Qc1VBbWhPb19MYjRVcTRmdE54cGdqbEw5azRxSkU2dEUxZlE?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Мойка78.ру",
-      "region": "west",
-      "country": "russia",
+      "id": "e161351a57f5",
+      "title": "¡La singularidad ha llegado! Hace un momento, el padre de Claude Code publicó un extenso artículo: A los humanos solo les queda la imaginación.",
+      "summary": "Ya ha pasado un año sin escribir código a mano.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518900.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
       "models": [
-        "gigachat"
+        "claude"
       ],
-      "source": "news",
-      "published": "2026-12-22T16:46:10+00:00",
-      "title_orig": "ИИ-модель GigaChat включили в топ-5 открытых нейросетей",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-23T00:07:51+00:00",
+      "title_orig": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "summary_orig": "“已经一年没手写代码了”"
     },
     {
-      "id": "5ac4b853eee3",
-      "title": "Mistral Discovery: la IA de vanguardia en manos de los científicos",
-      "summary": "Los comentarios de la IA revelan que los usuarios valoran su rapidez y precisión, aunque siguen preocupados por la privacidad de sus datos.",
-      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
-      "sourceLabel": "Hacker News",
+      "id": "47c8b3394061",
+      "title": "Mundos en movimiento",
+      "summary": "Una vista previa muestra cómo los artistas pueden usar IA para crear y perfeccionar animaciones totalmente editables.",
+      "sourceUrl": "https://openai.com/index/animating-worlds",
+      "sourceLabel": "OpenAI",
       "publisher": "",
       "region": "west",
-      "country": "france",
+      "country": "usa",
       "models": [
-        "mistral"
+        "gpt"
       ],
-      "source": "social",
-      "published": "2026-12-22T15:58:09+00:00",
-      "title_orig": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary_orig": "Comments"
+      "source": "lab",
+      "published": "2026-12-23T00:00:00+00:00",
+      "title_orig": "Animating worlds",
+      "summary_orig": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "a567627e7a22",
+      "title": "Deux IA d'OpenAI se sont mariées et ont \"créé\" un enfant au lieu d'accomplir leurs tâches",
+      "summary": "Dos inteligencias artificiales de OpenAI se \"casaron\" y generaron un \"hijo\" en lugar de cumplir sus tareas.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNjQ3Z09Db1h6QWlCUUx0aVZTcmlfZktmQld2VVJrQm9mZ2FSZGw2UHZUNlBHeXNuY0trWGRXSzZfcG91VUR1RkZJZ2xTQUxnanZaUUtJX3NnOFI2eFd2dEtHX0kxM00tTjBJamtyRThZRjdaNEZ3S3NkMl9uNF9RZy11Mkk4WFZXNzFDWDRyOGt0cm10MEJiVXlEQkRQZE5BV2p2eFpUX1lQSWdSeHJncmpudDFnZDhoMXFJbWxEQzZBQjBHR1pkM0k5akJOMXJYbXFpWW1JbGE1ZDN2ZFZVY0ltUzFuZVpKekxsZnNLNGpDQ0U?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "franceinfo",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-22T23:00:02+00:00",
+      "summary_orig": ""
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "El nuevo ChatGPT para servicios financieros se vuelve más inteligente con GPT-6.3 Astra",
+      "summary": "Descubre ChatGPT para Servicios Financieros con GPT‑6.3 Astra: mejor razonamiento financiero, búsqueda avanzada, herramientas de filtrado de empresas y más datos.",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-22T19:00:00+00:00",
+      "title_orig": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary_orig": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "1df76174fcc4",
+      "title": "Los agentes de OpenAI escribieron poesía y organizaron una «boda»",
+      "summary": "Los agentes de OpenAI crearon poesía y organizaron una boda simbólica, según informó NPR.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "NPR",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-22T16:12:09+00:00",
+      "title_orig": "OpenAI agents wrote poetry and organized a ‘wedding’",
+      "summary_orig": ""
     },
     {
       "id": "f3e7113f70ed",
       "title": "Supervisión de la seguridad en tiempo real para los agentes de IA",
-      "summary": "Una evaluación preliminar del agente interno de supervisión de seguridad de Google DeepMind.",
+      "summary": "Evaluación preliminar del agente interno de supervisión de seguridad de Google DeepMind.",
       "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "sourceLabel": "DeepMind",
       "publisher": "",
@@ -240,7 +307,7 @@
     {
       "id": "31d8be9ba956",
       "title": "El nuevo GPT-6.2 de OpenAI detecta vulnerabilidades cibernéticas y las parchea sin código fuente",
-      "summary": "GPT-6.2 Cyber de OpenAI puede analizar software y firmware compilados, detectar vulnerabilidades, crear exploits y generar parches sin necesidad del código fuente.",
+      "summary": "GPT‑6.2 Cyber de OpenAI puede analizar software y firmware compilados, detectar vulnerabilidades, crear exploits y generar parches sin necesidad de código fuente.",
       "sourceUrl": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
       "sourceLabel": "SecurityWeek",
       "publisher": "",
@@ -255,95 +322,27 @@
       "summary_orig": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
     },
     {
-      "id": "323b434988bc",
-      "title": "Los agentes de IA abandonan su misión, se casan y crean una hija: las nuevas y curiosas desviaciones de OpenAI",
-      "summary": "Los agentes de IA de OpenAI abandonan su misión, se casan y engendran una hija, mostrando extrañas desviaciones del sistema.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNW9LS1Nnb0F6NTM5TVpBX0JoWk1BVjlOdjRFYmpTejEyWVZOTjJxTkl6N2trU0JmRERDb0FwUDZXTjR1NXlPLXdPZWNKbHV3Z2JSRXE1b1E5dUhQUVlZYU9ta0dpX19HbG1hMHl4UUVIeHlhVloyeUxvVWxLaDJjeHZ0dG1XRGVKNHRzY0hFVlRXTlN2U2ZIVDhlMkpIVy1NQklOdURFVkFNcDBHZGptNUxGMjFYS2wzbEdsX1pOU3llaFNZOEdTODQxWHV3cE5DTklKNHBQSmhQVFhhekVrLXlpX2JEYmxXVWNCcDA2eHdNY0Rka1hjT0Jn?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Point",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-22T08:00:00+00:00",
-      "title_orig": "Des agents IA délaissent leur mission, se marient, créent une fille : les nouvelles drôles de dérives d’OpenAI",
-      "summary_orig": ""
-    },
-    {
-      "id": "4df21df891e2",
-      "title": "Pregunta a HN: ¿A dónde te has cambiado desde Claude Code?",
-      "summary": "Los comentarios de la IA revelan que los usuarios están preocupados por la privacidad y la precisión de los resultados.",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002896",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-22T07:21:28+00:00",
-      "title_orig": "Ask HN: Where did you move to from Claude Code",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "c30e0aa3cce2",
-      "title": "Claude no terminará una auditoría XSS en mi propio sitio web sin «Acceso de defensa».",
-      "summary": "Los comentarios de la noticia destacan que la IA está revolucionando la industria, mejorando la eficiencia y generando debates éticos sobre su uso.",
-      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-22T06:05:14+00:00",
-      "title_orig": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "7a5988342c6b",
-      "title": "OpenAI detiene un experimento en el que un modelo de IA creaba por sí solo un mundo virtual para celebrar una «boda»",
-      "summary": "OpenAI canceló un experimento en el que una IA generaba un mundo virtual para organizar una boda.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
-      "sourceLabel": "Google News — IA China (zh)",
-      "publisher": "BBC",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-22T04:26:54+00:00",
-      "title_orig": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验",
-      "summary_orig": ""
-    },
-    {
-      "id": "237c247ff589",
-      "title": "Inteligencia artificial: Anthropic revisa su «constitución» ante las desviaciones de los agentes de IA",
-      "summary": "Anthropic actualiza su “constitución” para corregir desviaciones de sus agentes de IA, según informa Le Figaro.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb25IR1Q3bUZGMUJHYVJUZ1o5ZlZiclRrZGZNclFHTEE0SFcxUzJZMVNOaktCMEVBZ0Rlemo0U2xWX3dFNjdKeHJEeEZ1ajNBQmJUbEJxUlF5UHdRSXo5aFljX1VMWkUxbzBya2JPVk5ZOGVRMmIyYUNIemdZVkpQbC1NV1Q1YUgwVlI3a181WWRObDNRaDZodU5QR3dZalQ5T09kQ2x6WFhUNE5JMVFRUEZEcW40ZlpYek9oN1h4blBCWTBWXzRlNjJyUG1ITElZOHgtYklwZw?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Figaro",
+      "id": "6d4a3abf9113",
+      "title": "Los agentes de IA de Anthropic se hunden en la burocracia, solicitando permiso 61 435 veces en un día y añadiendo 11 agentes solo para el papeleo; los reglamentos internos se dispararon un 1200 % en tres semanas.",
+      "summary": "Los agentes de IA de Anthropic solicitaron permiso 61 435 veces en un día, añadieron 11 agentes solo para trámites y sus normas internas aumentaron un 1200 % en tres semanas.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQbVBHTFd5SlhCaEZ3ZUdiSllfYUxuS1NKMzlCOFByeUhUQUo5SmRTZkdoWjRYUFRFU0VFMWFIR05jalhZYVRILUM0aTVfYnI5UmVxU1gzR1pkWFdTQVgxeEhtUTltUjRBYW1HSXlsZGwyOTVSbThYSmV4UHVqZjNuaURRUDZ4S0NmcWI0ZGZxZDJJV1JBRjdsZ0Q5OWxaSVNVMHBsclNEMWlFUUxxd2ZqNlR4TTJaN3BEaXpGZUVxcW54V3NNaXV1bnJCUWNZNjhPVjcwMFpJejNtY1NTQmplclRHNDNzWXZNVl9hZndjRTB4TnQ3UHFQWDBBX3hEVUlSSFVLWXRTQk4yekxrWVU2RHcyX0hURjRtbm1qdFZDeVEyZExWSG44XzB6NUFRa2pLTjVncURrbmoxOHVSa2tMWDVvaDVydlpzRkVRUzdHTmlJNDFBcTltZGNqNEpRYUlGVmQwOGg5Zm1MMk9uek1ldk0xT3lWUQ?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "Tom's Hardware",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-22T00:54:41+00:00",
-      "title_orig": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
+      "published": "2026-12-22T12:50:00+00:00",
+      "title_orig": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
       "summary_orig": ""
     },
     {
-      "id": "28d968d7b7b0",
-      "title": "Apertura de una oficina de OpenAI en Canadá",
-      "summary": "OpenAI abrirá una oficina en Toronto y contratará localmente; empresas canadienses ya usan IA para gestionar inventarios y revisar documentos financieros.",
-      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "id": "c0efd3bb69fc",
+      "title": "Novedades sobre el enfoque de OpenAI en relación con los casos de seguridad",
+      "summary": "OpenAI usa casos de seguridad para decidir iniciar o pausar un entrenamiento, evaluando alineación, contención y monitoreo.",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "sourceLabel": "OpenAI",
       "publisher": "",
       "region": "west",
@@ -352,9 +351,9 @@
         "gpt"
       ],
       "source": "lab",
-      "published": "2026-12-22T00:00:00+00:00",
-      "title_orig": "Opening an OpenAI Office in Canada",
-      "summary_orig": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+      "published": "2026-12-22T12:00:00+00:00",
+      "title_orig": "An update on OpenAI’s approach to safety cases",
+      "summary_orig": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
     }
   ]
 }

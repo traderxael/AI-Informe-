@@ -1,0 +1,1545 @@
+{
+  "fecha": "2026-12-23",
+  "generado": "2026-12-23T18:46:19.065990+00:00",
+  "api": "https://api.fxtwitter.com",
+  "trends_x": [
+    "Joe Russo",
+    "Stone Mountain",
+    "RHONY",
+    "#AnythingButGhosts",
+    "Tornado Watch",
+    "#wisconsintwt"
+  ],
+  "total_viral": 68,
+  "resumen_por_tema": {
+    "seguridad": 13,
+    "mercado": 28,
+    "producto": 2,
+    "lanzamiento": 8,
+    "otros": 11,
+    "china": 2,
+    "politica": 4
+  },
+  "resumen_por_etiqueta": {
+    "ia": 15,
+    "trading": 28,
+    "tech": 24,
+    "china-ai": 1
+  },
+  "viral": [
+    {
+      "id": "2133613460378243115",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conject",
+      "views": 7669762,
+      "likes": 29052,
+      "reposts": 4032,
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 17:21:04 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135163825662177436",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/",
+      "views": 1072750,
+      "likes": 4287,
+      "reposts": 329,
+      "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 00:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133985631860846733",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/res",
+      "views": 984858,
+      "likes": 5286,
+      "reposts": 403,
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 17:59:56 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135474699631309188",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.",
+      "views": 955028,
+      "likes": 8369,
+      "reposts": 884,
+      "url": "https://x.com/WatcherGuru/status/2135474699631309188",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 20:36:58 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135097431272693850",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Claude Opus 5.6 and Sonnet 5.6 are here:",
+      "views": 943994,
+      "likes": 19550,
+      "reposts": 1317,
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 19:37:50 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133552919609778442",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "no more electron!\n\nOpenCode Desktop has been rewritten from scratch to be fully native across mac, windows and linux\n\nit should feel noticibly snappier and take up less memory",
+      "views": 852185,
+      "likes": 15646,
+      "reposts": 567,
+      "url": "https://x.com/opencode/status/2133552919609778442",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 13:20:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2135433803820892562",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com",
+      "views": 682005,
+      "likes": 5449,
+      "reposts": 508,
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 17:54:27 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135546806272680369",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Apple $AAPL says hackers may have exploited an iPhone security flaw in an \"extremely sophisticated attack.\"",
+      "views": 641034,
+      "likes": 3506,
+      "reposts": 378,
+      "url": "https://x.com/WatcherGuru/status/2135546806272680369",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 01:23:29 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135070130212159638",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here: https://www.anthropic.com/research/aligning-claude",
+      "views": 572864,
+      "likes": 3955,
+      "reposts": 366,
+      "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 17:49:21 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135596505134154106",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇨🇦 Some Canadian bank branches are running out of cash just days after the government urged citizens to keep an emergency cash reserve in case of an AI cyberattack.",
+      "views": 429752,
+      "likes": 5039,
+      "reposts": 688,
+      "url": "https://x.com/WatcherGuru/status/2135596505134154106",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 04:40:58 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135097816351699390",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. https://open.substack.co",
+      "views": 394112,
+      "likes": 2598,
+      "reposts": 222,
+      "url": "https://x.com/emollick/status/2135097816351699390",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 21 19:39:22 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135012458448236932",
+      "autor": "supabase",
+      "avatar": "https://pbs.twimg.com/profile_images/1822981431586439168/7xkKXRGQ_200x200.jpg",
+      "texto": "We are hiring. We have 83 open positions 👇\n\nhttps://supabase.com/careers",
+      "views": 330665,
+      "likes": 1139,
+      "reposts": 81,
+      "url": "https://x.com/supabase/status/2135012458448236932",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaEWg1UXIAAgdgC.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaEWg1UXIAAgdgC.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 21 14:00:11 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "Supabase",
+      "tema": "otros"
+    },
+    {
+      "id": "2135412442935279620",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "Opus 5.6 draws a pelican on a bicycle, but it's a 20KB demoscene executable, written in C++ and GLSL with some assembly.\n\nThe black hole at the end bends light using general relativity, integrating rays along null geodesics in Schwarzschild spacetime.",
+      "views": 328180,
+      "likes": 2221,
+      "reposts": 129,
+      "url": "https://x.com/goodside/status/2135412442935279620",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135412331379068928/img/2acEKQmhLB4hn1WW.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135412331379068928/img/2acEKQmhLB4hn1WW.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 22 16:29:35 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135690779767210350",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Elon Musk's SpaceX $SPCX to account for 35% of Nvidia's $700 billion in projected 2027 sales, NYT reports.",
+      "views": 316764,
+      "likes": 3221,
+      "reposts": 190,
+      "url": "https://x.com/WatcherGuru/status/2135690779767210350",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 10:55:35 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135502918480490983",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Crypto is pumping \n\n$BTC rises to $49,000\n$ETH rises to $1,570 \n$ZEC rises to $850 \n$SOL rises to $62\n\n$180,000,000 in leveraged cryptocurrency positions liquidated in the past 60 minutes.",
+      "views": 305723,
+      "likes": 4094,
+      "reposts": 454,
+      "url": "https://x.com/WatcherGuru/status/2135502918480490983",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaLUljHXMAAlHk4.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLUljHXMAAlHk4.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaLUljNXUAALxao.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLUljNXUAALxao.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaLUljHXAAAEKet.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLUljHXAAAEKet.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaLUljLWUAEr-4h.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLUljLWUAEr-4h.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 22 22:29:06 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135565265874178457",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Elon Musk says it \"doesn't sound like the humans are fully in control\" of AI at Anthropic.",
+      "views": 289183,
+      "likes": 5512,
+      "reposts": 414,
+      "url": "https://x.com/WatcherGuru/status/2135565265874178457",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaMNSp5WEAApkp-.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaMNSp5WEAApkp-.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaMNSp5XYAAEYcg.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaMNSp5XYAAEYcg.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 23 02:36:50 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2133613477864284239",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Our scientists have been impressed with the sheer quality of the conjectures: one remarked they’d be lucky to come up with a handful of similarly good ideas in a year.\n\nWe look forward to working with scientists around the world to see what this first set of conjectures yields.",
+      "views": 243280,
+      "likes": 816,
+      "reposts": 26,
+      "url": "https://x.com/AnthropicAI/status/2133613477864284239",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 17:21:08 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133942286216024200",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Happy holidays from all of us at NVIDIA. 💚",
+      "views": 221709,
+      "likes": 4973,
+      "reposts": 382,
+      "url": "https://x.com/nvidia/status/2133942286216024200",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133942262002233344/img/YJX9YCVSLNufA5bI.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133942262002233344/img/YJX9YCVSLNufA5bI.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 18 15:07:42 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "producto"
+    },
+    {
+      "id": "2135752269207339305",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇵🇱 Poland warns of AI cyberattacks and urges citizens to stock up on cash and fuel.\n\nPoland is recording roughly 900 cyber incidents a day this month. Poland's government says hackers are using AI to identify security weaknesses and automate attacks. \n\nThe country's fina",
+      "views": 216928,
+      "likes": 1488,
+      "reposts": 217,
+      "url": "https://x.com/WatcherGuru/status/2135752269207339305",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 14:59:55 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2134193080353837127",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
+      "views": 216302,
+      "likes": 2842,
+      "reposts": 65,
+      "url": "https://x.com/opencode/status/2134193080353837127",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 19 07:44:16 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2135480147679772990",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "JUST IN: Anthropic's Claude just published a 17-chapter technical review of Bitcoin developers' post-quantum upgrade proposal 👀\n\nIt includes formal security proofs, 156 test vectors, and edge-case fixes for wallets and payment channels.",
+      "views": 216251,
+      "likes": 3530,
+      "reposts": 358,
+      "url": "https://x.com/BitcoinMagazine/status/2135480147679772990",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaK_4G2WAAAXZ1t.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaK_4G2WAAAXZ1t.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaK_4G5XIAAQc8W.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaK_4G5XIAAQc8W.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 22 20:58:37 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    },
+    {
+      "id": "2133372891727077869",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "PR artifacts are now in public preview 🚀 \n\nUse the new Artifacts tab to share commit-linked Markdown or interactive HTML, including visual diffs, performance reports, and code tours.\n\nLearn more ⬇️ \nhttps://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-previe",
+      "views": 211748,
+      "likes": 1748,
+      "reposts": 122,
+      "url": "https://x.com/github/status/2133372891727077869",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZtDVryW4AAfeFB.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZtDVryW4AAfeFB.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 01:25:08 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "politica"
+    },
+    {
+      "id": "2135754175007150139",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Elon Musk's SpaceX $SPCX surges back over $155, rising 5.50% in the first 30 minutes of trading today following its first-ever Starship rocket double catch.",
+      "views": 211066,
+      "likes": 3560,
+      "reposts": 295,
+      "url": "https://x.com/WatcherGuru/status/2135754175007150139",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaO5GlsXYAAOxXl.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaO5GlsXYAAOxXl.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 23 15:07:30 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135163826941436372",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://www.anthropic.com/research/ai-chang",
+      "views": 205367,
+      "likes": 576,
+      "reposts": 44,
+      "url": "https://x.com/AnthropicAI/status/2135163826941436372",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 00:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135780728264958302",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: Ripple and XRP Ledger Foundation successfully test quantum-resistant digital signatures.\n\nXRP Ledger targets a full transition to quantum-resistant security in 2027.",
+      "views": 205272,
+      "likes": 4045,
+      "reposts": 632,
+      "url": "https://x.com/WatcherGuru/status/2135780728264958302",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 16:53:01 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135397222821073210",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Kimi K3.2 Flash is now available in OpenCode Go",
+      "views": 202031,
+      "likes": 3348,
+      "reposts": 79,
+      "url": "https://x.com/opencode/status/2135397222821073210",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 15:29:06 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2135748572935336050",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 Wall Street sees AI cyberattacks as the biggest threat to financial markets in 2027.",
+      "views": 198445,
+      "likes": 2387,
+      "reposts": 272,
+      "url": "https://x.com/WatcherGuru/status/2135748572935336050",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 14:45:14 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2133985633127514548",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Find the open-source research prototype here: https://www.github.com/anthropics/FlashProve",
+      "views": 192371,
+      "likes": 498,
+      "reposts": 28,
+      "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 17:59:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135524816883011732",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀",
+      "views": 154666,
+      "likes": 2230,
+      "reposts": 240,
+      "url": "https://x.com/BitcoinMagazine/status/2135524816883011732",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaLof9gWgAAXDjJ.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLof9gWgAAXDjJ.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaLof9kXIAAevN8.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaLof9kXIAAevN8.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Tue Dec 22 23:56:07 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    },
+    {
+      "id": "2133613684727615524",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Listen to our Inside Anthropic podcast episode about Claude Conjectures:\n\nhttps://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+      "views": 154520,
+      "likes": 555,
+      "reposts": 28,
+      "url": "https://x.com/AnthropicAI/status/2133613684727615524",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 17:21:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133634176046014569",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Intelligence is for everyone to build on.\n\nTrained on NVIDIA Nemotron 4 base models, @MistralAI's two new NemoChonk models are among the best open AI models in their weight classes, with one even capable of running right on your desk on an NVIDIA DGX Spark. \n\nBoth models are a re",
+      "views": 140938,
+      "likes": 2908,
+      "reposts": 266,
+      "url": "https://x.com/nvidia/status/2133634176046014569",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 18:43:23 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2135793766271242240",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇦🇪🇺🇸 UAE royal Sheikh Tahnoon exits President Trump's crypto venture World Liberty Financial $WLFI.\n\nThe 49% stake, originally purchased for $500,000,000 was donated to a US charitable trust.",
+      "views": 140108,
+      "likes": 668,
+      "reposts": 71,
+      "url": "https://x.com/WatcherGuru/status/2135793766271242240",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaPdG_0X0AA6sxA.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaPdG_0X0AA6sxA.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Wed Dec 23 17:44:49 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135138004805030288",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are now generally available in GitHub Copilot.\n\n• Claude Opus 5.6 is designed for agentic coding, long-running tasks, and complex knowledge work. In early testing, Opus 5.6 solved more terminal and multistep coding tasks tha",
+      "views": 137164,
+      "likes": 1067,
+      "reposts": 91,
+      "url": "https://x.com/github/status/2135138004805030288",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaGIsudW4AIUCis.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaGIsudW4AIUCis.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 21 22:19:03 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135789713999135232",
+      "autor": "WatcherGuru",
+      "avatar": "https://pbs.twimg.com/profile_images/1641221212578754562/DfiC0KW2_200x200.png",
+      "texto": "JUST IN: 🇺🇸 US federal banking regulator OCC considers easing financial requirements for crypto stablecoin issuers.",
+      "views": 129665,
+      "likes": 1327,
+      "reposts": 155,
+      "url": "https://x.com/WatcherGuru/status/2135789713999135232",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 17:28:43 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "WatcherGuru",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135112670953255207",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Opus 5.6 and Sonnet 5.6 now available in OpenCode",
+      "views": 129463,
+      "likes": 3525,
+      "reposts": 64,
+      "url": "https://x.com/opencode/status/2135112670953255207",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 20:38:23 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135448881903063496",
+      "autor": "BitcoinMagazine",
+      "avatar": "https://pbs.twimg.com/profile_images/1444022922377576453/AzvXYXGr_200x200.jpg",
+      "texto": "JUST IN: ORANGE JUICE founder Lyn Alden pushes back on freezing Satoshi's coins, comparing abandoned legacy Bitcoin to \"lost gold at the bottom of the ocean\" 👀\n\n\"You don't want to have the precedent of freezing coins.\"",
+      "views": 128586,
+      "likes": 892,
+      "reposts": 64,
+      "url": "https://x.com/BitcoinMagazine/status/2135448881903063496",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaKjcCRXUAAQgBp.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaKjcCRXUAAQgBp.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 22 18:54:22 +0000 2026",
+      "etiqueta": "trading",
+      "cuenta": "BitcoinMagazine",
+      "tema": "mercado"
+    },
+    {
+      "id": "2135433598224195809",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Why are open models critical for the future of AI?\n\n@JensenHuang joins Sarah and Gavin on @NoPriorsPod to discuss American AI leadership, why open models matter, and how NVIDIA is strengthening safeguards to protect its technology.\n\nWatch now 👇",
+      "views": 122735,
+      "likes": 3316,
+      "reposts": 419,
+      "url": "https://x.com/nvidia/status/2135433598224195809",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 17:53:38 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2134566744224362592",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "also available in OpenCode Go now",
+      "views": 106432,
+      "likes": 2193,
+      "reposts": 54,
+      "url": "https://x.com/opencode/status/2134566744224362592",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 20 08:29:04 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2133418102671179791",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "",
+      "views": 96832,
+      "likes": 3263,
+      "reposts": 48,
+      "url": "https://x.com/opencode/status/2133418102671179791",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZtsdUKWcAAm-hj.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZtsdUKWcAAm-hj.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Dec 17 04:24:47 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2134768431610130776",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "You can close your laptop and Copilot will keep building. 🚀\n\nFind out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone. ▶️\nhttps://blog.github.com/changelog/2026-12-15-github-copil",
+      "views": 94877,
+      "likes": 478,
+      "reposts": 55,
+      "url": "https://x.com/github/status/2134768431610130776",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaA4kr3WEAAaQYy.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaA4kr3WEAAaQYy.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Dec 20 21:50:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    }
+  ],
+  "viral_ia": [
+    {
+      "id": "2133613460378243115",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conject",
+      "views": 7669762,
+      "likes": 29052,
+      "reposts": 4032,
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 17:21:04 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135163825662177436",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/",
+      "views": 1072750,
+      "likes": 4287,
+      "reposts": 329,
+      "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 00:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133985631860846733",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/res",
+      "views": 984858,
+      "likes": 5286,
+      "reposts": 403,
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 17:59:56 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135097431272693850",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Claude Opus 5.6 and Sonnet 5.6 are here:",
+      "views": 943994,
+      "likes": 19550,
+      "reposts": 1317,
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 19:37:50 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133552919609778442",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "no more electron!\n\nOpenCode Desktop has been rewritten from scratch to be fully native across mac, windows and linux\n\nit should feel noticibly snappier and take up less memory",
+      "views": 852185,
+      "likes": 15646,
+      "reposts": 567,
+      "url": "https://x.com/opencode/status/2133552919609778442",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 13:20:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "producto"
+    },
+    {
+      "id": "2135433803820892562",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com",
+      "views": 682005,
+      "likes": 5449,
+      "reposts": 508,
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 17:54:27 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135070130212159638",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here: https://www.anthropic.com/research/aligning-claude",
+      "views": 572864,
+      "likes": 3955,
+      "reposts": 366,
+      "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 17:49:21 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135097816351699390",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. https://open.substack.co",
+      "views": 394112,
+      "likes": 2598,
+      "reposts": 222,
+      "url": "https://x.com/emollick/status/2135097816351699390",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 21 19:39:22 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135012458448236932",
+      "autor": "supabase",
+      "avatar": "https://pbs.twimg.com/profile_images/1822981431586439168/7xkKXRGQ_200x200.jpg",
+      "texto": "We are hiring. We have 83 open positions 👇\n\nhttps://supabase.com/careers",
+      "views": 330665,
+      "likes": 1139,
+      "reposts": 81,
+      "url": "https://x.com/supabase/status/2135012458448236932",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaEWg1UXIAAgdgC.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaEWg1UXIAAgdgC.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 21 14:00:11 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "Supabase",
+      "tema": "otros"
+    },
+    {
+      "id": "2135412442935279620",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "Opus 5.6 draws a pelican on a bicycle, but it's a 20KB demoscene executable, written in C++ and GLSL with some assembly.\n\nThe black hole at the end bends light using general relativity, integrating rays along null geodesics in Schwarzschild spacetime.",
+      "views": 328180,
+      "likes": 2221,
+      "reposts": 129,
+      "url": "https://x.com/goodside/status/2135412442935279620",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135412331379068928/img/2acEKQmhLB4hn1WW.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135412331379068928/img/2acEKQmhLB4hn1WW.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 22 16:29:35 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2133613477864284239",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Our scientists have been impressed with the sheer quality of the conjectures: one remarked they’d be lucky to come up with a handful of similarly good ideas in a year.\n\nWe look forward to working with scientists around the world to see what this first set of conjectures yields.",
+      "views": 243280,
+      "likes": 816,
+      "reposts": 26,
+      "url": "https://x.com/AnthropicAI/status/2133613477864284239",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 17:21:08 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133942286216024200",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Happy holidays from all of us at NVIDIA. 💚",
+      "views": 221709,
+      "likes": 4973,
+      "reposts": 382,
+      "url": "https://x.com/nvidia/status/2133942286216024200",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133942262002233344/img/YJX9YCVSLNufA5bI.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133942262002233344/img/YJX9YCVSLNufA5bI.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Fri Dec 18 15:07:42 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "producto"
+    },
+    {
+      "id": "2134193080353837127",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
+      "views": 216302,
+      "likes": 2842,
+      "reposts": 65,
+      "url": "https://x.com/opencode/status/2134193080353837127",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sat Dec 19 07:44:16 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2133372891727077869",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "PR artifacts are now in public preview 🚀 \n\nUse the new Artifacts tab to share commit-linked Markdown or interactive HTML, including visual diffs, performance reports, and code tours.\n\nLearn more ⬇️ \nhttps://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-previe",
+      "views": 211748,
+      "likes": 1748,
+      "reposts": 122,
+      "url": "https://x.com/github/status/2133372891727077869",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZtDVryW4AAfeFB.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZtDVryW4AAfeFB.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 01:25:08 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "politica"
+    },
+    {
+      "id": "2135163826941436372",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://www.anthropic.com/research/ai-chang",
+      "views": 205367,
+      "likes": 576,
+      "reposts": 44,
+      "url": "https://x.com/AnthropicAI/status/2135163826941436372",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 00:01:40 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2135397222821073210",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Kimi K3.2 Flash is now available in OpenCode Go",
+      "views": 202031,
+      "likes": 3348,
+      "reposts": 79,
+      "url": "https://x.com/opencode/status/2135397222821073210",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 15:29:06 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "china"
+    },
+    {
+      "id": "2133985633127514548",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Find the open-source research prototype here: https://www.github.com/anthropics/FlashProve",
+      "views": 192371,
+      "likes": 498,
+      "reposts": 28,
+      "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 17:59:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133613684727615524",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "Listen to our Inside Anthropic podcast episode about Claude Conjectures:\n\nhttps://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+      "views": 154520,
+      "likes": 555,
+      "reposts": 28,
+      "url": "https://x.com/AnthropicAI/status/2133613684727615524",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 17:21:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133634176046014569",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Intelligence is for everyone to build on.\n\nTrained on NVIDIA Nemotron 4 base models, @MistralAI's two new NemoChonk models are among the best open AI models in their weight classes, with one even capable of running right on your desk on an NVIDIA DGX Spark. \n\nBoth models are a re",
+      "views": 140938,
+      "likes": 2908,
+      "reposts": 266,
+      "url": "https://x.com/nvidia/status/2133634176046014569",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 18:43:23 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2135138004805030288",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Claude Opus 5.6 and Claude Sonnet 5.6 from @AnthropicAI are now generally available in GitHub Copilot.\n\n• Claude Opus 5.6 is designed for agentic coding, long-running tasks, and complex knowledge work. In early testing, Opus 5.6 solved more terminal and multistep coding tasks tha",
+      "views": 137164,
+      "likes": 1067,
+      "reposts": 91,
+      "url": "https://x.com/github/status/2135138004805030288",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaGIsudW4AIUCis.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaGIsudW4AIUCis.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Mon Dec 21 22:19:03 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135112670953255207",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "Opus 5.6 and Sonnet 5.6 now available in OpenCode",
+      "views": 129463,
+      "likes": 3525,
+      "reposts": 64,
+      "url": "https://x.com/opencode/status/2135112670953255207",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Mon Dec 21 20:38:23 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135433598224195809",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Why are open models critical for the future of AI?\n\n@JensenHuang joins Sarah and Gavin on @NoPriorsPod to discuss American AI leadership, why open models matter, and how NVIDIA is strengthening safeguards to protect its technology.\n\nWatch now 👇",
+      "views": 122735,
+      "likes": 3316,
+      "reposts": 419,
+      "url": "https://x.com/nvidia/status/2135433598224195809",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Tue Dec 22 17:53:38 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "otros"
+    },
+    {
+      "id": "2134566744224362592",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "also available in OpenCode Go now",
+      "views": 106432,
+      "likes": 2193,
+      "reposts": 54,
+      "url": "https://x.com/opencode/status/2134566744224362592",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 20 08:29:04 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2133418102671179791",
+      "autor": "opencode",
+      "avatar": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_200x200.png",
+      "texto": "",
+      "views": 96832,
+      "likes": 3263,
+      "reposts": 48,
+      "url": "https://x.com/opencode/status/2133418102671179791",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZtsdUKWcAAm-hj.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZtsdUKWcAAm-hj.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Thu Dec 17 04:24:47 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "opencode",
+      "tema": "otros"
+    },
+    {
+      "id": "2134768431610130776",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "You can close your laptop and Copilot will keep building. 🚀\n\nFind out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone. ▶️\nhttps://blog.github.com/changelog/2026-12-15-github-copil",
+      "views": 94877,
+      "likes": 478,
+      "reposts": 55,
+      "url": "https://x.com/github/status/2134768431610130776",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaA4kr3WEAAaQYy.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaA4kr3WEAAaQYy.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sun Dec 20 21:50:30 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2134003867952034236",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "⚛️ @GoogleAI's Gemini Helium is now generally available in GitHub Copilot.\n\nIts intended use includes agentic coding, working through a task using a sequence of tool calls.\n\nTry it for tool-assisted, multistep development workflows in the Copilot app, CLI, and @code.\nhttps://blog",
+      "views": 91427,
+      "likes": 411,
+      "reposts": 35,
+      "url": "https://x.com/github/status/2134003867952034236",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZ2BNTIWoAABVpB.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZ2BNTIWoAABVpB.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Fri Dec 18 19:12:24 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2135028538453504349",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "GPT-Ada from @OpenAIDevs is now in private preview in GitHub Copilot for a limited group of customers.\n\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coordinate multiple agents to tr",
+      "views": 90032,
+      "likes": 702,
+      "reposts": 64,
+      "url": "https://x.com/github/status/2135028538453504349",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaEk-jUXEAEpiaM.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaEk-jUXEAEpiaM.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 21 15:04:05 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2134059890607861944",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Post-quantum migration starts with one question: Where does your code use cryptography that needs to change?\n\nGitHub Code Security now flags selected uses of weak and classical cryptography and explains why. Powered by AI Scan, now in public preview.\nhttps://blog.github.com/chang",
+      "views": 89091,
+      "likes": 550,
+      "reposts": 56,
+      "url": "https://x.com/github/status/2134059890607861944",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 22:55:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133985634301911250",
+      "autor": "AnthropicAI",
+      "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "texto": "And read our original post below: https://x.com/AnthropicAI/status/2117710942826123294",
+      "views": 87149,
+      "likes": 176,
+      "reposts": 3,
+      "url": "https://x.com/AnthropicAI/status/2133985634301911250",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Fri Dec 18 17:59:57 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "AnthropicAI",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133649724934623558",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "2026 ⏪\n\nHere’s what the community did on GitHub this year, by the numbers 📊",
+      "views": 84149,
+      "likes": 458,
+      "reposts": 44,
+      "url": "https://x.com/github/status/2133649724934623558",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZw_HgvWAAAa9bQ.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZw_HgvWAAAa9bQ.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 19:45:10 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2133313310997033451",
+      "autor": "vercel",
+      "avatar": "https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_200x200.png",
+      "texto": "Agent Plugins 1.1 lets you write portable hooks. Bundle them with skills and MCP configs to run checks, add context, and automate steps.\n\nBuilt with @awsdevelopers, @github, @openaidevs, @SpaceXSI, and our newest member @GoogleDeepMind.\n\nhttps://vercel.com/changelog/agent-plugins",
+      "views": 82830,
+      "likes": 268,
+      "reposts": 23,
+      "url": "https://x.com/vercel/status/2133313310997033451",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 16 21:28:23 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "vercel",
+      "tema": "politica"
+    },
+    {
+      "id": "2133562869837148592",
+      "autor": "nvidia",
+      "avatar": "https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_200x200.jpg",
+      "texto": "Build it before you build it. ✈️\n\nAircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins.\n\n@nebiusai and @Dassault3DS explore what AI factorie",
+      "views": 76718,
+      "likes": 446,
+      "reposts": 50,
+      "url": "https://x.com/nvidia/status/2133562869837148592",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133374675774308353/img/kHTCaxUHkudGoI10.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133374675774308353/img/kHTCaxUHkudGoI10.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Thu Dec 17 14:00:02 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "nvidia",
+      "tema": "politica"
+    },
+    {
+      "id": "2135563551267815872",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\n\nLearn more ⬇️\nhttps://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "views": 72018,
+      "likes": 1067,
+      "reposts": 97,
+      "url": "https://x.com/github/status/2135563551267815872",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 02:30:02 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2134426877485895700",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "Training an AI model is like teaching a sibling to drive. Agree or disagree? \n\n@MrAhmadAwais sat down with us for our latest GitHub Podcast episode to talk about building a model repair layer for open-weight models, and explaining why real-time nudges beat expensive fine-tuning. ",
+      "views": 63929,
+      "likes": 434,
+      "reposts": 59,
+      "url": "https://x.com/github/status/2134426877485895700",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HZ8B7v6WIAAMXsB.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HZ8B7v6WIAAMXsB.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Sat Dec 19 23:13:17 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "otros"
+    },
+    {
+      "id": "2135162195482923326",
+      "autor": "goodside",
+      "avatar": "https://pbs.twimg.com/profile_images/1027023337497800704/4rtouf4R_200x200.jpg",
+      "texto": "I’ve defeated Opus 5.6’s safeguards on frontier tokenization research. Just do this for every document in your pre-train corpus and you’re done.",
+      "views": 63773,
+      "likes": 626,
+      "reposts": 10,
+      "url": "https://x.com/goodside/status/2135162195482923326",
+      "tiene_video": false,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/media/HaGbfvDW8AALk93.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/media/HaGbfvDW8AALk93.jpg?format=jpg&name=small",
+          "tipo": "foto"
+        }
+      ],
+      "fecha": "Mon Dec 21 23:55:11 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "goodside",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2134646448570691672",
+      "autor": "supabase",
+      "avatar": "https://pbs.twimg.com/profile_images/1822981431586439168/7xkKXRGQ_200x200.jpg",
+      "texto": "some people go to therapy. developers start another side project.",
+      "views": 60030,
+      "likes": 1762,
+      "reposts": 223,
+      "url": "https://x.com/supabase/status/2134646448570691672",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 20 13:45:47 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "Supabase",
+      "tema": "otros"
+    },
+    {
+      "id": "2135215799455383837",
+      "autor": "emollick",
+      "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "texto": "This series of hard science fiction space combat films, entirely generated in code by Claude Opus 5.6 with guidance from me, came out quite well.\n\nFirst, I let Opus 5.6 come up with the script for the main video, which was quite good but has definite Claudisms (a ship called The ",
+      "views": 54183,
+      "likes": 567,
+      "reposts": 35,
+      "url": "https://x.com/emollick/status/2135215799455383837",
+      "tiene_video": true,
+      "imagenes": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135209252763361280/img/Qmsqq6bJAWplO6Dg.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135209252763361280/img/Qmsqq6bJAWplO6Dg.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135210143918825472/img/TXi-_MMhKtBv_BSU.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135210143918825472/img/TXi-_MMhKtBv_BSU.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135210166924578816/img/MLf58eZtRDG9GqJo.jpg?format=jpg&name=small",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135210166924578816/img/MLf58eZtRDG9GqJo.jpg?format=jpg&name=small",
+          "tipo": "poster"
+        }
+      ],
+      "fecha": "Tue Dec 22 03:28:11 +0000 2026",
+      "etiqueta": "ia",
+      "cuenta": "emollick",
+      "tema": "lanzamiento"
+    },
+    {
+      "id": "2134720491852030058",
+      "autor": "github",
+      "avatar": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_200x200.jpg",
+      "texto": "From January through August, 680,651 repositories enabled private vulnerability reporting. That's 40.2% more than in all of 2025. 👀\n\nWhat the data on PVR tells us about adoption, response times, advisory metadata, and the work ahead ⬇️\nhttps://github.blog/security/vulnerability-r",
+      "views": 53766,
+      "likes": 198,
+      "reposts": 15,
+      "url": "https://x.com/github/status/2134720491852030058",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Sun Dec 20 18:40:01 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "github",
+      "tema": "seguridad"
+    },
+    {
+      "id": "2133634668465418525",
+      "autor": "vercel",
+      "avatar": "https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_200x200.png",
+      "texto": "Audited ZDR is now live on AI Gateway.\n\nThis new tier lets you route requests only to providers with a published third-party audit of their zero data retention practices.\n\nhttps://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "views": 53666,
+      "likes": 151,
+      "reposts": 9,
+      "url": "https://x.com/vercel/status/2133634668465418525",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Thu Dec 17 18:45:20 +0000 2026",
+      "etiqueta": "tech",
+      "cuenta": "vercel",
+      "tema": "politica"
+    },
+    {
+      "id": "2135641289777467569",
+      "autor": "Kimi_Moonshot",
+      "avatar": "https://pbs.twimg.com/profile_images/2086719038798102529/diJGKpOE_200x200.jpg",
+      "texto": "⚡",
+      "views": 53646,
+      "likes": 1136,
+      "reposts": 58,
+      "url": "https://x.com/Kimi_Moonshot/status/2135641289777467569",
+      "tiene_video": false,
+      "imagenes": [],
+      "fecha": "Wed Dec 23 07:38:56 +0000 2026",
+      "etiqueta": "china-ai",
+      "cuenta": "Kimi_Moonshot",
+      "tema": "otros"
+    }
+  ]
+}
