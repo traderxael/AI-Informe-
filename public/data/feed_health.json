@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-23T18:48:52",
+ "generado": "2026-12-24T18:28:53",
  "total_feeds": 33,
- "ok": 33,
+ "ok": 32,
  "vacios": 0,
- "rotos": 0,
+ "rotos": 1,
  "feeds": [
   {
    "nombre": "OpenAI",
    "url": "https://openai.com/news/rss.xml",
-   "items": 1491,
+   "items": 1492,
    "estado": "ok",
    "detalle": ""
   },
@@ -120,14 +120,14 @@
   {
    "nombre": "arXiv cs.AI",
    "url": "https://rss.arxiv.org/rss/cs.AI",
-   "items": 492,
+   "items": 453,
    "estado": "ok",
    "detalle": ""
   },
   {
    "nombre": "arXiv cs.CL",
    "url": "https://rss.arxiv.org/rss/cs.CL",
-   "items": 193,
+   "items": 207,
    "estado": "ok",
    "detalle": ""
   },
@@ -162,9 +162,9 @@
   {
    "nombre": "Nature Biotech",
    "url": "https://www.nature.com/nbt/rss/current",
-   "items": 8,
-   "estado": "ok",
-   "detalle": ""
+   "items": 0,
+   "estado": "error",
+   "detalle": "sin respuesta"
   },
   {
    "nombre": "CoinDesk",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-12-23T18:48:50"
+  "actualizado": "2026-12-24T18:28:51"
  }
 }
