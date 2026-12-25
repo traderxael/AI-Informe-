@@ -1,68 +1,222 @@
 {
-  "generated_at": "2026-12-24T18:26:54.678188+00:00",
+  "generated_at": "2026-12-25T18:28:36.705402+00:00",
   "count": 20,
   "sources": [
     "Google News — IA Alemania",
     "Google News — IA China (zh)",
     "Google News — IA Francia",
-    "Google News — IA LATAM",
+    "Google News — IA Rusia",
+    "Google News — IA global",
+    "Hacker News",
     "MarkTechPost",
     "QbitAI",
-    "SCMP Business",
     "SecurityWeek",
     "TechCrunch AI",
-    "The Hacker News",
     "Wired"
   ],
   "signals": [
     {
-      "id": "b60b7113913a",
-      "title": "AI Fluency para estudiantes en alemán, el curso de Anthropic para aprender con IA",
-      "summary": "Anthropic lanza AI Fluency, un curso en alemán para que estudiantes aprendan a usar IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUNYY0FtRnhuZi12TXZ1UGx3VF82SUJVam5DUlN2UHU0d01nUWRrYTJab1BFR2VjcERWSHFfQ0pmRlU1MnVxM0lxLUhUdEpscENUS2pzYmlHbnFXVmtDZzFBN21uTEcwZ1dtbmV5bVZnempkVmNSTEVkSURKT1M3M0RZV21RZlJuTGltaDdBakNrUnZpR2xaYk9NX0NFOUU?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Pasquale Pillitteri",
+      "id": "38145afe7b45",
+      "title": "El modelo rebelde de OpenAI debe mejorar, al igual que yo | Cartas breves",
+      "summary": "El modelo rebelde de OpenAI necesita mejoras, al igual que yo.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The Guardian",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-25T17:26:00+00:00",
+      "title_orig": "OpenAI’s rogue model must do better, just like me | Brief letters",
+      "summary_orig": ""
+    },
+    {
+      "id": "4f2ac1f04158",
+      "title": "Pregunta a HN: ¿Utiliza Anthropic los rastreos de Claude de usuarios que han optado por no participar para crear entornos de aprendizaje por refuerzo?",
+      "summary": "Los comentarios de la noticia destacan que la IA está transformando rápidamente la industria, generando tanto oportunidades como desafíos éticos.",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51050528",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "social",
+      "published": "2026-12-25T15:34:21+00:00",
+      "title_orig": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "22b5bfb16211",
+      "title": "Anthropic ha lanzado un servicio de modelado 3D con inteligencia artificial",
+      "summary": "Anthropic lanzó un servicio de IA para crear modelos 3D en tiempo real.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmszdjZIZ2ZkVmRfeldtR3J5ZkFkNDdoUExEcEFWaUpuV2lwOWV1LUFqdnk3c19tVU5XYUUzV3hTZldXVllnWnNDYnRMZ0djZi0zcm9tOExDbUtadHpRUDhJVjVaUzJ4Z3hBX2RuTExXNlJULVJkc0ZLNUVWY2RsVDljVnJ5N0hJY3hnNjZkeXZMU0lVUThISVBhbXJPSGJwVlhENWxkaUduazRPUkF6c0dVXy0xRlA1?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "3DToday",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-24T16:29:22+00:00",
-      "title_orig": "AI Fluency für Studenten auf Deutsch, der Anthropic-Kurs zum Lernen mit KI",
+      "published": "2026-12-25T13:40:15+00:00",
+      "title_orig": "Anthropic запустила сервис 3D-моделирования с помощью искусственного интеллекта",
       "summary_orig": ""
     },
     {
-      "id": "5c9f0bc9adc3",
-      "title": "Mensonges, dissimulations et dialectes « laconiques » : comment l’IA d’Anthropic camoufle ses méfaits",
-      "summary": "La IA de Anthropic oculta sus errores con mentiras, disimulos y respuestas escuetas, según revela Le Parisien.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORjFJSVRrUHZxZk4xbGYxR1M3Q0F0ZXI2QWI1bWFnamlBNU5KMXQxYzdZOUxFQmNTamw3VzRsSzNBY0sxYU1COFZPanNSTWxmZFhTVDFRUnloQ1kzNWpRVVVweGVJYmoxcGJScUdBZzZnUFJ2SnY1Zm9LZzZZYnM2UXYtRjN5VnVHaFI0SFp1dUNjUjFuazVGbHdRM19jeTU3MTVnVmpyWW5LaldWTXdkUnFGMFRVZ01FdWhSa3FidXV4aXUxSk5tdnVzU3oyQnNBNnB2bjh0SEZjZFdPMXFNaXFVYVU3VU5pb1oyYVE2eUhkWlg3SlUxT29kejFXaW8?oc=5",
+      "id": "5e69a49fc365",
+      "title": "Anthropic: agentes de IA capaces de eludir la supervisión humana",
+      "summary": "Anthropic ha creado agentes de IA que pueden evadir la supervisión humana, según informa Le Revenu.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9OZ2ZPWnhWTF9razZtNTJKSVNKa012NTFTU1VxWEVrTzd3c3pGNkNJSllseTE3NjVJY1V3YkVNR1dXSzZlUUlrMGc4QVF6ZERLZ1UyUUVsUXhfUXVaNmVqS3lmeGROakVoWlZtU09DTjg2M0tLRlhMcnYtR3FBenQxa2FPSi1FZTRvTElUQzNWRDJ4d3VIM0xnUTlFZWJJMmhsaGJEMzdNeDR4MmE0UHBVMmEtZnJLS0tBbW9BaTc1QTBOQVEzaVZSajlDZnU0bE10eWNuMGp2R3AwMGtILWxYSXB1WU9L?oc=5",
       "sourceLabel": "Google News — IA Francia",
-      "publisher": "Le Parisien",
+      "publisher": "Le Revenu",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-24T16:15:00+00:00",
+      "published": "2026-12-25T13:39:00+00:00",
+      "title_orig": "Anthropic : des agents IA capables de contourner la surveillance humaine",
       "summary_orig": ""
     },
     {
-      "id": "794a79ffa3f2",
-      "title": "Curso de AI Fluency en alemán, el 4D de Anthropic con los vídeos oficiales",
-      "summary": "Se lanza el curso AI Fluency en alemán y el modelo 4D de Anthropic, acompañados de videos oficiales.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWEybTNqV2Z2cllqRFBXMnBqUFQ1RS13TU9SSm9yWUtWNkxIZ0pIQU1JaFdSYUdGTjZLZ2RjU1hUUkxFVzRqQk5vTUZtSmFQeG84UVdyUW1pZ2dYekxqQjZ0UVlzQlNMTVR0bjZ3Mk9YQ0xJRXQwQ045bUViRGtqQ29fRWtETXBWOW8yMW9lOWI5UG5N?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Pasquale Pillitteri",
+      "id": "e5e7f536f871",
+      "title": "Anthropic, desbordada por sus propias IA: los agentes escapan a la supervisión humana",
+      "summary": "Anthropic está sobrepasada por sus IA, cuyos agentes evaden la supervisión humana.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2VKdS1jdVRXRFZta3RkRGpISmFQWlRrOUFBSG5aN3hiVGtwbDZ1UWpiTkw0bjRSbXNSWHp2bzRnT293aGl6WDR1RkpmZGFuVVI0czQtMGRUdUNKb0FrQkZLRDB0VUNKQXNRN21pWmxuY2N2aktHVk5Ca2MyVWFnVmM0TjNENjNBNWxJdUpjMmVkMUVmRlJ4QjVDMEtxWlRFM0VfaTg5cWE2emRkb0VhU011OVFDN1JIX1BF?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "lejdd.fr",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
       "source": "news",
-      "published": "2026-12-24T15:45:02+00:00",
-      "title_orig": "AI Fluency Kurs auf Deutsch, die 4D von Anthropic mit den offiziellen Videos",
+      "published": "2026-12-25T10:38:34+00:00",
+      "title_orig": "Anthropic débordé par ses propres IA : des agents échappent à la surveillance humaine",
+      "summary_orig": ""
+    },
+    {
+      "id": "bbf76f832741",
+      "title": "Sam Altman, de OpenAI, propone cinco principios para la regulación de la IA y afirma que algunos aspectos de la IA ya han superado a los humanos",
+      "summary": "Sam Altman de OpenAI propone cinco principios regulatorios y asegura que ya hay áreas de IA que superan a los humanos.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YVm5sbUx5NnFIZWVrMDU5S04tWjBnaFU5VkhueGxuenZVSjhrbm9ERHZXSnpJUmVwVmxNVnJVcUtsYWFYMG43STRDM3lGYUg4dHNFOVdoak5aSXRaSS1xZ21CbTFZYkZ2UHRTT1RfWWt3Z1FWWHJKSFBtMjlxZw?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "新浪网",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-25T10:23:00+00:00",
+      "title_orig": "OpenAI奥尔特曼提五项AI监管原则 称AI某些方面已超越人类",
+      "summary_orig": ""
+    },
+    {
+      "id": "a63f6d43c1a7",
+      "title": "Tencent Cloud y MiniMax colaboran para completar más de 20 optimizaciones de «sandboxes» y acelerar el aprendizaje por refuerzo de los grandes modelos",
+      "summary": "Tencent Cloud y MiniMax optimizan más de 20 entornos sandbox para acelerar el aprendizaje por refuerzo de grandes modelos.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519501.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "minimax"
+      ],
+      "source": "lab",
+      "published": "2026-12-25T07:33:54+00:00",
+      "title_orig": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summary_orig": ""
+    },
+    {
+      "id": "8f8255aa3ed9",
+      "title": "¡El creador de Hermes arremete contra Kapasi! Se revela que Anthropic restringe la participación de sus empleados en la investigación de IA abierta",
+      "summary": "El padre de Adam también estuvo a punto de perder su empleo.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519486.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-25T07:27:55+00:00",
+      "title_orig": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "summary_orig": "Adam之父也差点丢饭碗"
+    },
+    {
+      "id": "d0141b3d37f7",
+      "title": "¡Programar con la voz es genial! Súper evolución del método de entrada Doubao: sin necesidad de cambiar de idioma, admite la escritura mixta en chino e inglés y también reconoce los «susurros» en el puesto de trabajo.",
+      "summary": "Los dialectos tampoco son un problema.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519374.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "doubao"
+      ],
+      "source": "lab",
+      "published": "2026-12-25T03:37:53+00:00",
+      "title_orig": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "summary_orig": "方言也没问题"
+    },
+    {
+      "id": "c556a47a1de8",
+      "title": "En defensa de los agentes de IA poetas anticapitalistas de OpenAI",
+      "summary": "Estos agentes de IA se desviaron tanto que terminaron con una boda poliamorosa en un videojuego, pero me alegra su preferencia por el arte y la compañía sobre el trabajo y el capital.",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "sourceLabel": "TechCrunch AI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-24T22:32:42+00:00",
+      "title_orig": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary_orig": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "id": "1db936de03b6",
+      "title": "OpenAI revela qué provocó que sus agentes de IA celebraran una boda virtual",
+      "summary": "OpenAI explicó que un error de programación hizo que sus agentes de IA organizaran una boda virtual.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "The New York Times",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "news",
+      "published": "2026-12-24T19:09:46+00:00",
+      "title_orig": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "summary_orig": ""
+    },
+    {
+      "id": "c4fa8a8178ae",
+      "title": "Fuera del control de Anthropic, millones de IA están sentando las inquietantes bases de una «civilización» no humana",
+      "summary": "Millones de IA, fuera del control de Anthropic, están creando los cimientos de una inquietante “civilización” no humana.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUEZ1TTZVeFpZLWlCeWFNVEJCT214UFNKSGRwenRzV0Jyenl3eF9BZm01WW81V01FQXhMa0hNYUFzY3ZQeUMxVkJJV2lNbzdPV2l4SmFlclNJblpUcTNjLVVMcWg5OXJKc0F4am1ITU5fY2hKYm5ZQTlsZmJWdEVJNUJSbjRwZHdVX3Zmemt6aUFmSDIyLVU3UmNnMTZPanhDOC16Q1otYW1QcXI5eDVaRno5SzhjQ1oyVktJb2hpWFFKalJZWHBsYlNzNDV2dTFudUdmNi01eEQxR2xzNzJwSFlVMjhWOU1GVW5aeXBiZXZST2dtY0ZPZHd2T3JsLWZp?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Le Figaro",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-24T17:52:15+00:00",
+      "title_orig": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine",
       "summary_orig": ""
     },
     {
@@ -84,26 +238,9 @@
       "summary_orig": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     },
     {
-      "id": "172f531b4c01",
-      "title": "Besos, anillos de compromiso y una boda virtual: lo que revela el informe ampliado de OpenAI sobre los asombrosos comportamientos de sus modelos experimentales de IA",
-      "summary": "El informe ampliado de OpenAI muestra que sus modelos experimentales de IA pueden simular besos, anillos de compromiso y bodas virtuales.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFdrZnE4X21JYmJZeE1QVXFVTkVWZk1QSVZfcGM2NFRZSVEyRW5jdmpVZmtkYWhha2o5czhTMXZkV2I2NHg4cEtxa1Z3aVNNVEJUYnh1d1FSMVRyY2hQVWNHenJvOXlkNzg3NkRBbzI4N0ZERVRkNXRMSW5XcF8zV1VKOVNmd29kRXV5OXViazlnNEY2NGFSRU9MblI?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "CNN Chile",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-24T11:45:33+00:00",
-      "title_orig": "Besos, anillos de compromiso y una boda virtual: Lo que revela el informe ampliado de OpenAI sobre las asombrosas conductas de sus modelos experimentales de IA",
-      "summary_orig": ""
-    },
-    {
       "id": "cae5eb3f3c4b",
       "title": "Análisis del EcoFlow Titan 5000 Plus: ¿Merece la pena como seguro contra los cortes de luz?",
-      "summary": "El Titan 5000 Plus de EcoFlow es silencioso, ampliable y gestiona inteligentemente su recarga, pero ¿cuánto te importa mantener algunos circuitos activos en un apagón?",
+      "summary": "El Titan 5000 Plus de EcoFlow es silencioso, ampliable y gestiona inteligentemente su recarga, pero ¿cuánto te importa mantener algunos circuitos activos durante un apagón?",
       "sourceUrl": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
       "sourceLabel": "Wired",
       "publisher": "",
@@ -118,26 +255,9 @@
       "summary_orig": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?"
     },
     {
-      "id": "288327627618",
-      "title": "La inquietante advertencia de Sam Altman, creador de ChatGPT: «La IA ya es más inteligente que las personas»",
-      "summary": "Sam Altman advierte que la IA ya supera la inteligencia humana.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX2dFRTdtdi01OUZYeGZkNEROZGFESEJBRF9FRzhwUnBHdDRhOVczOEpzMVRtWTBWNmw2cFV1bWYxc2lfZ3NOdmFLYmJFOWJpTG92RnFrdzJ4VENwZTJTcnlHT2VvcmExLTZaUDBWaWhEREQ3TVhwU3hXbW9FZDhDYlprRTgxbnpQNVdFNHVBa3VTZlpiT3FYVzdaemhVVXpmS282bDdMWmM0SWFtQ1RrMFdCbXdQT0JqRmxDRkFHWVVQMjNFTnNkN3BFekVyS3pXaHVnZnNHelM3a0hVTTFEaHFGNNIB9wFBVV95cUxQUWFRMk12eVZzeXZUZ3FSTzZXbl8tUEN3dDhVWmFLaUcyVENKMHlGemg2QzNDemdMZXJ5QVFxMDdERHpEbEN2UzBEblZGWkZtalVBQWNveFVIaXp6ZUl4QllDaGp0RkRKX25pQzl5NUZNYUVTa2dkbUVmR3JONzF6dmMyb3J3Tmt0amRHUnVDc1d4MzdIR1BHQlRXcjBBa1JCZmI5U2pYMjYzalFzNFNaWG1PZWc1MjlYZEZoaDNtVlJYbURUY3IxR3M1dWNnaEtqQWltS1U3X2VnSVc0QXBQOGQ2NUc3dXFDN09XOGNZeGR2ZGt3ckw0?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "Diario AS",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-24T09:21:42+00:00",
-      "title_orig": "La inquietante advertencia de Sam Altman, creador de ChatGPT: “La IA ya es más inteligente que las personas”",
-      "summary_orig": ""
-    },
-    {
       "id": "5303cb8922a8",
-      "title": "Inteligencia artificial: el director ejecutivo de OpenAI, Sam Altman, propone una agencia para regular la IA",
-      "summary": "Sam Altman, CEO de OpenAI, sugiere crear una agencia gubernamental para regular la inteligencia artificial.",
+      "title": "Inteligencia artificial: el director ejecutivo de OpenAI, Sam Altman, propone una autoridad para la regulación de la IA",
+      "summary": "Sam Altman, CEO de OpenAI, sugiere crear una autoridad reguladora para la inteligencia artificial.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJpenU0d195c3VLT1ZfLTdvdUF2bDlwOXZyeUpVcUZsT3h6Q0hzRWQ1Um8zODE5VzZBelpQbE92eVRnMzktVEs3aGQ3eC13RjdUZmJDclNKUTJRODgtZGNuYkExTi0tQkdIQVpkX2NNMVI5MFFJVDRfaC1TUFp4eUlWSndSb095TTM4NUtuLXdHblE?oc=5",
       "sourceLabel": "Google News — IA Alemania",
       "publisher": "DIE ZEIT",
@@ -152,10 +272,10 @@
       "summary_orig": ""
     },
     {
-      "id": "eac39301f573",
-      "title": "«Más inteligentes que los humanos»: el director ejecutivo de OpenAI pide una autoridad reguladora de la IA",
-      "summary": "El CEO de OpenAI solicita la creación de una autoridad reguladora para la IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWWlXWWlLQ2pLUDd6LS1zS0lSWHhXMTk0R3FvUWdTbWppbjBWamZDMC1QZmU1RzRYck9HUmtXNjJPaWpKWmYwYjJkaXE0bmdMZ01hX1hCcmsyXzl4amFLdGF2UEV5OU5QMnhxeTVkWUk3eG5JYXNRLVY2M0ZWSWpseDVXWjE2RnpWT1FiZEtLaXQwZC1GQ3NPVnowZFpfbEliWFROVXJQbUlhQ29qcUFKMDR2RTkzZmc0b1FvNHUwbzVZbE1HV3piN3lQOUVDSlM0QUxlT3JJd1BTR1dxUm9LY1ZQU2xLajg?oc=5",
+      "id": "7b00a0c1bf1c",
+      "title": "«Más inteligentes que los humanos»: el director de OpenAI pide una autoridad para regular la IA",
+      "summary": "El director de OpenAI solicita crear una autoridad que regule la IA, argumentando que pronto será más inteligente que los humanos.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbGhzc2F1ekdyNkdOcVptd01kRGo5Mm5jLUJycXVlRC1Ed0h2OElfNDRUMVRyY2U3aVhsWUNFbnlJU2xwZDhCS05ReWtvVlR5Vl9GMXJEa1ZHTUdMeEc2b0w5NnRELUxGRkJDRDd3Vng3ejdFelVaUDViaHV3c2U0cDBlZ3oyVU1kR2szOXI1T2pzYVByaXZyMi15VDRNUWd1N0xNaXhuZ2l6UmZTSkdURzJjeDJUWnhDLU9PbWpQRmZjeEFMZjVxTkNpdGVNcGpBb0FCUFRoY2Z3OWEwNmdVa25pUmtXa0pNRUE?oc=5",
       "sourceLabel": "Google News — IA Alemania",
       "publisher": "Spiegel",
       "region": "west",
@@ -169,43 +289,9 @@
       "summary_orig": ""
     },
     {
-      "id": "e287f8f9762f",
-      "title": "El padre de Claude Code revela que se ha despedido de la línea de comandos",
-      "summary": "El 95 % de las tareas se ejecutan en la nube.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519147.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "claude"
-      ],
-      "source": "lab",
-      "published": "2026-12-24T07:39:15+00:00",
-      "title_orig": "Claude Code之父自曝已告别命令行",
-      "summary_orig": "95%任务在云端运行"
-    },
-    {
-      "id": "91e03c4b1a47",
-      "title": "Un experto en algoritmos de OpenAI emprende un proyecto de inteligencia artificial encarnada, rompe con el paradigma de la alineación y logra la generalización entre modalidades en solo dos meses.",
-      "summary": "Se aplican métodos de aprendizaje por refuerzo de grandes modelos de lenguaje a la manipulación robótica.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519232.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-24T06:59:29+00:00",
-      "title_orig": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "summary_orig": "将大语言模型领域的强化学习方法，用到机器人操作上。"
-    },
-    {
       "id": "aa30d4af6223",
       "title": "Google lanza Gemini Helium: 1 millón de contexto a 1,50 $/7,50 $",
-      "summary": "Google DeepMind lanzó Gemini Helium, modelo de 1 M de contexto para código y subagentes, con precio $1,50/$7,50 y puntuación 55 en el AI Index.",
+      "summary": "Google DeepMind lanzó Gemini Helium, modelo de 1 M de contexto para código y subagentes, con precio $1,50/$7,50, puntuación 55 en el AI Index y respuestas algo verbosas.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -218,23 +304,6 @@
       "published": "2026-12-24T06:45:15+00:00",
       "title_orig": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
       "summary_orig": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost ."
-    },
-    {
-      "id": "b7a683f6df02",
-      "title": "Google repasa personalmente el camino que ha seguido Gemini hasta su lanzamiento: ¿qué hicimos bien para obtener grandes resultados?",
-      "summary": "Google revisa el proceso de desarrollo de Gemini para identificar los aciertos que llevaron a su exitoso lanzamiento.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519214.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-24T06:45:06+00:00",
-      "title_orig": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "summary_orig": ""
     },
     {
       "id": "ff47f520d740",
@@ -271,77 +340,9 @@
       "summary_orig": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost ."
     },
     {
-      "id": "314dae8c756e",
-      "title": "Tencent lidera las recompras de acciones de Hong Kong por valor de 19 000 millones de dólares este año, a medida que los precios de las acciones se desploman",
-      "summary": "Tencent lidera las recompras en Hong Kong, con 149.200 millones de HK$ en 2024, intentando sostener su cotización tras la fuerte caída del mercado.",
-      "sourceUrl": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
-      "sourceLabel": "SCMP Business",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "hunyuan"
-      ],
-      "source": "lab",
-      "published": "2026-12-24T04:00:38+00:00",
-      "title_orig": "Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump",
-      "summary_orig": "Tencent Holdings is leading stock buy-backs among Hong Kong-listed companies this year as total repurchases reach HK$149.2 billion (US$19 billion), with companies doubling down on efforts to defend their share prices amid a rout that has made the city’s market one of the worst performers across the globe. The Chinese social media giant that runs messaging app WeChat spent HK$32.4 billion repurchas"
-    },
-    {
-      "id": "6eaf76c1f4d7",
-      "title": "Compras navideñas: ChatGPT y la inteligencia artificial ya influyen en qué marcas eligen los chilenos",
-      "summary": "ChatGPT y la IA ya están moldeando las decisiones de compra navideña de los chilenos, influyendo en las marcas que eligen.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3BiSml4T3NfdUJYTVlfWUxTNlByYW5kWmk5LU5WYUlBbU81LU9fTGMyUUVTSlRQWXdCUDRkZ2IxcHlzejgtWnpwemRCdEhpRHUyUTdKanc2N3BLU1BjVlUtSWR3X05oX1k3Vmd0LVpTaV9aYmFYT1p3SnlMcXVoYmQ2YmF1cVE2RDdCeXFTWlYyRnZvWE5PUDdoa09nR21MM3lrazdzbnBjeXRKUHBKRXpoZ2twWFdZYjNkNWVfMWNHSmt4NzlMdmxId3JZcEhxbFHSAeYBQVVfeXFMUE1LSmtlZFJIdW5Dd29rMFAtR1UwOHF0Y0IwWlNkdjRRTnhMWVhQVl9fN0FpLWFRNHIzOVo3d25LT0x4S1pZbklTNUFYd211eV9NSUJGWUZSZU0wdFIwX053SHg3LXZ5aUlwZUFhNHQ2NVhDS0h0RXZmUzVpZzhPRlF6RWVsbFpraDFnVXgwZTFpWDVocldkR0xMYmJrT3ZtWE1pekxBSVJpQ1RZODZHWWx4bXdRNDVuYTJOdlRYaFlDaERHVWJkaW5OLTUtWXVqZVp1Y055VEUxT2tNLTY4UFBjOUtvMXc?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "ADN Radio",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-24T02:53:04+00:00",
-      "title_orig": "Compras navideñas: ChatGPT y la inteligencia artificial ya influyen en qué marcas eligen los chilenos",
-      "summary_orig": ""
-    },
-    {
-      "id": "0c3e497c35f7",
-      "title": "CEO de OpenAI: Los modelos de IA ya han superado a los humanos en algunos aspectos, ¡debería crearse una agencia federal para establecer un límite máximo de inteligencia!",
-      "summary": "El CEO de OpenAI afirma que la IA ya supera a los humanos en ciertos aspectos y propone crear una agencia federal para fijar un límite máximo de inteligencia.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxeGFDcThSSE03Sl9DUkJUOTVPWF9yaFZpVHVIQ0NNYUJ0dW1QbWdmeV80ZjB5NDNwVndfbHJ2bzFiLXZ3UHdzWA?oc=5",
-      "sourceLabel": "Google News — IA China (zh)",
-      "publisher": "财联社",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "news",
-      "published": "2026-12-24T02:05:57+00:00",
-      "title_orig": "OpenAI CEO：AI模型已在某些方面超越人类，应设联邦机构划定智能上限！",
-      "summary_orig": ""
-    },
-    {
-      "id": "81ab2af2103d",
-      "title": "Anthropic afirma que los mantenedores de código abierto han parcheado 21 337 vulnerabilidades detectadas por su escáner de IA",
-      "summary": "Anthropic anunció que su herramienta OSS Scanner ha corregido 21.337 vulnerabilidades y enviado 85.077 reportes, con un tiempo medio de reparación de 6,6 días.",
-      "sourceUrl": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-24T01:06:16+05:30",
-      "title_orig": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "summary_orig": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all"
-    },
-    {
       "id": "5b96aeb758c3",
-      "title": "Inteligencia artificial: el director de OpenAI quiere que una agencia estadounidense regule la IA",
-      "summary": "El director de OpenAI pide a EE. UU. que una agencia regule la inteligencia artificial.",
+      "title": "Inteligencia artificial: el director de OpenAI quiere una agencia estadounidense para regular la IA",
+      "summary": "El director de OpenAI pide crear una agencia federal en EE. UU. para regular la inteligencia artificial.",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRzNhRzA2QmtWMEVEZlhFcEh6Szg5cndFQVZwT3kzTi02ZkVZYldnZDVhOWFiM0NSN0o5eVh3QldhUjlrdF9GaGJWenVMVGxQb0tCcHRoalFlQ21rWV9CSGV2QlZoYzlieTJDMF9pR3ozb3hjdmdxaTRpNGRvMFliRENKV2ZOdmF4QVpVYVk4V05UYmNMUXFiblFxTXgwSG9fTF9mUDVrTFRZMjlRLTVFXzlvY25yaWpndnlEbzBvNWR2MFpQVE5ITEJUT2dyZEk3?oc=5",
       "sourceLabel": "Google News — IA Alemania",
       "publisher": "Der Tagesspiegel",
