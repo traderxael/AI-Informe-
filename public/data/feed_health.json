@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-28T22:04:17",
+ "generado": "2026-12-29T19:47:04",
  "total_feeds": 33,
- "ok": 30,
- "vacios": 2,
- "rotos": 1,
+ "ok": 33,
+ "vacios": 0,
+ "rotos": 0,
  "feeds": [
   {
    "nombre": "OpenAI",
@@ -120,16 +120,16 @@
   {
    "nombre": "arXiv cs.AI",
    "url": "https://rss.arxiv.org/rss/cs.AI",
-   "items": 0,
-   "estado": "vacio",
-   "detalle": "0 items (892 B): b'<?xml version=\\'1.0\\' encoding=\\'UTF-8\\'?>\\n<rss xmlns:arxiv=\"htt'"
+   "items": 904,
+   "estado": "ok",
+   "detalle": ""
   },
   {
    "nombre": "arXiv cs.CL",
    "url": "https://rss.arxiv.org/rss/cs.CL",
-   "items": 0,
-   "estado": "vacio",
-   "detalle": "0 items (892 B): b'<?xml version=\\'1.0\\' encoding=\\'UTF-8\\'?>\\n<rss xmlns:arxiv=\"htt'"
+   "items": 419,
+   "estado": "ok",
+   "detalle": ""
   },
   {
    "nombre": "The Verge",
@@ -162,9 +162,9 @@
   {
    "nombre": "Nature Biotech",
    "url": "https://www.nature.com/nbt/rss/current",
-   "items": 0,
-   "estado": "error",
-   "detalle": "sin respuesta"
+   "items": 8,
+   "estado": "ok",
+   "detalle": ""
   },
   {
    "nombre": "CoinDesk",
@@ -240,6 +240,6 @@
  "ranking": {
   "estado": "ok",
   "total": 60,
-  "actualizado": "2026-12-28T22:04:14"
+  "actualizado": "2026-12-29T19:47:02"
  }
 }
