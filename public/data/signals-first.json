@@ -1,22 +1,279 @@
 {
-  "generated_at": "2026-12-29T19:45:06.854906+00:00",
+  "generated_at": "2026-12-30T19:12:12.582692+00:00",
   "count": 20,
   "sources": [
     "BleepingComputer",
+    "Google News — IA Alemania",
+    "Google News — IA China (zh)",
     "Google News — IA Francia",
+    "Google News — IA LATAM",
     "Google News — IA Rusia",
-    "Hacker News",
+    "Google News — IA global",
     "MarkTechPost",
     "QbitAI",
     "SecurityWeek",
-    "TechCrunch AI",
     "The Hacker News"
   ],
   "signals": [
     {
+      "id": "883f06a84d04",
+      "title": "La empresa estadounidense de IA Anthropic sufre un boicot por parte de la comunidad mundial de desarrolladores",
+      "summary": "Anthropic, la IA de EE. UU., enfrenta un boicot global de desarrolladores.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMHNBVjJlV2t4emxsUDBFX3RoenVhTkdWS09XSThqaU1VUmdFOEx2Sm5acC05emtGM3BKczlkdTQwZFloLWVMZ1JJeFFMUFQ3cl91bmgxSGNnWUQ4QXJIeWc4NVJ3SWFhWDQyRndHajhNdw?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "新浪网",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-30T18:50:00+00:00",
+      "title_orig": "美国AI公司Anthropic遭全球开发者社区抵制",
+      "summary_orig": ""
+    },
+    {
+      "id": "6de006e8ea1e",
+      "title": "Ciberataque a Google: Hacker roba el código de dos modelos de inteligencia artificial Gemini",
+      "summary": "Ciberataque a Google: un hacker roba el código de los modelos de IA Gemini.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWjh3NEdMbDhhaXNjTnJfcTFkQkt0MV9HR250VHZUcHpxcVBmbDhTYXdyT1p6R2VpQmFBem9UaENhWWlNYjBVX3dxd3hIZ09EYWJ1bFlObDBlc2N0SGpYUUNqUVlRRWQ5OG02aEFqdU9LYkluSGZkbllvYVJLR19VTzgwWlRtX2JDSzExSk5MbXlrQWpGbG1lOHFSRG5ENHIxc1JVWjlyUUpueUE5S2RlQzV2dmc0aS0wS0Rta2R1bUt5VVJhb0lFclJveW9OZV81RVFZTXZSVGtHSzRjUGxwM2FNWFB2ZExyQWpDbA?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "Radio Agricultura",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-30T17:50:03+00:00",
+      "summary_orig": ""
+    },
+    {
+      "id": "9772d314f99a",
+      "title": "Anthropic veta a SpaceX y Tesla tras descubrir que usaban en secreto su tecnología para entrenar a Grok",
+      "summary": "Anthropic prohibió a SpaceX y Tesla al descubrir que usaban clandestinamente su tecnología para entrenar a Grok.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbE5rT3BfMVFlakxpdG0yWC14Z1N6ZFQzN0piYWJ5aWUwQ1VDS21rWXgxamlzdlJtSFptaW1vb0I1MDNZZXU1OC1ZaTRaNkVVYmlGMS1CVGVHbVotYk5RUlNiTERUamxnSzE0akw4TWI0VlFaMWVJNEtLQlFrblFHUlV4eWhUbS1VdmpjWWU2WDlXU0VHN1FvNHBuQXNvdlA1akh2Y1ZHZ1cyQXdYNG9VVF81VUQxTHhYVEs0WmM2Z3NkQ2NwRXMyX1NEMS1ZTnpJSjBBM0ZhTGh3MnNtN0wydEZNbXFvSDkxQkZVdmVKbFpSNVZiaHB4LXEweWg1UTNC?oc=5",
+      "sourceLabel": "Google News — IA LATAM",
+      "publisher": "El Economista",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude",
+        "grok"
+      ],
+      "source": "news",
+      "published": "2026-12-30T17:47:24+00:00",
+      "summary_orig": ""
+    },
+    {
+      "id": "7a24baa01d52",
+      "title": "Se sabe que SpaceX y Tesla ya no pueden utilizar los modelos de IA de la empresa de inteligencia artificial Anthropic.",
+      "summary": "SpaceX y Tesla ya no pueden usar los modelos de IA de Anthropic.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaLWtvUDVkVnJobHNjMzdoaVQ5akJnSWtJSGZPcUpIT2MtcmVRMDVROS1xQTBqMFN3SS15RjFIVlE0d3NNSEhJcEktM1hIUUhsUDNBSFo3RDNDNlRjejlVbA?oc=5",
+      "sourceLabel": "Google News — IA China (zh)",
+      "publisher": "东方财富",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-30T15:40:27+00:00",
+      "title_orig": "SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
+      "summary_orig": ""
+    },
+    {
+      "id": "dea61c2d8921",
+      "title": "«Alice AI», ChatGPT y DeepSeek se situaron entre las tres redes neuronales más populares según una encuesta",
+      "summary": "Según una encuesta, las redes neuronales más populares son Alice AI, ChatGPT y DeepSeek.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0g5cFd1REdFNGk4SWRuTG9CUE5GaU9qY3ZhQWNSRl8tYWY4TWtlT0FuRjdTM3VOSDNZcTl3OE0tenpEQmFkU3RBSC1GNU05eEdtaTE3ZDBCclJaUEdwV3pTbUNpV3NGbDNJMnRjb25FeFFRYWdPckJYQlg3QjVvc3hBeGRMd1NTelIwMDUxZXFnTDEtT2Q4Y3Z0a3R4bEEwMGxXcERIMTJpVTVURkhoZlE2LV9fWjJpZUtqbGRBTWNKNWcybjJ1N1ZYSDhuRklrWXpQNg?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "TKS.RU",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "gpt",
+        "deepseek"
+      ],
+      "source": "news",
+      "published": "2026-12-30T15:40:00+00:00",
+      "title_orig": "\"Алиса AI\", ChatGPT и DeepSeek вошли в тройку самых популярных нейросетей по итогам опроса",
+      "summary_orig": ""
+    },
+    {
+      "id": "d684b863f4f4",
+      "title": "El director de IA de Meta se disculpa por usar un insulto y llamar «estúpidos» a los humanos en un audio filtrado",
+      "summary": "El jefe de IA de Meta se disculpó por haber llamado “estúpidos” a los humanos en un audio filtrado.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "BBC",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "llama"
+      ],
+      "source": "news",
+      "published": "2026-12-30T15:32:19+00:00",
+      "title_orig": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary_orig": ""
+    },
+    {
+      "id": "69a2e16376ad",
+      "title": "El director de IA de Microsoft teme que la IA se descontrole en 2027 y afirma que no está «exagerando».",
+      "summary": "El jefe de IA de Microsoft advierte que la inteligencia artificial podría salirse de control en 2027 y asegura que no está exagerando.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3BlUFIyb19xZXpXNTVMV2NkMXAyUDVLNEQ2ZXJEbVYxMWk5WXRyZUwxbXJLbnNMTlpHR1JNTWJ1WnF4VVBEb1RmQTZkS2JHSXM4bkl6NS1jWi1ZeXdtUThvWmU5cURZWUFWU2Yybk56S2pfWkdsUS0yYnBKXzE1am14R3REYUpzRlVMUmZ3cVNEQ3ZRd0JxYzFOd19sR2tnRE8xYUhvRFhsRXlLWEZRSkt1YmtoYlcyOWxyQWxLdXowd043QnVuX3g4MzN0TU1kUEt4NTVuTFhOQ0lTYWUtd3lB?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "Компьютерра",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "copilot"
+      ],
+      "source": "news",
+      "published": "2026-12-30T13:31:45+00:00",
+      "title_orig": "Глава Microsoft AI опасается, что ИИ может выйти из-под контроля в 2027 году и говорит, что не «сгущает краски",
+      "summary_orig": ""
+    },
+    {
+      "id": "37703b1d174f",
+      "title": "Google ha informado del robo por parte de un hacker del código de sus modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon.",
+      "summary": "Google informó que un hacker robó el código de sus modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
+      "sourceLabel": "Google News — IA Rusia",
+      "publisher": "DW.com",
+      "region": "west",
+      "country": "russia",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-30T13:13:27+00:00",
+      "title_orig": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon",
+      "summary_orig": ""
+    },
+    {
+      "id": "1b89dc2b387e",
+      "title": "Google Gemini: un hacker roba el código de software de dos modelos de IA",
+      "summary": "Un hacker ha robado el código fuente de dos modelos de IA de Google Gemini.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "CHIP",
+      "region": "west",
+      "country": "germany",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-30T10:45:00+00:00",
+      "title_orig": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen",
+      "summary_orig": ""
+    },
+    {
+      "id": "47f585531942",
+      "title": "Alibaba Qwen lanza Qwen-Image-3.5 para la edición de más de 100 imágenes circulares",
+      "summary": "El equipo Qwen de Alibaba lanzó Qwen-Image-3.5, un modelo alojado de generación y edición de imágenes que puntúa 1 481 en Arena, acepta 10 referencias y cuesta $0,012 por mil salidas.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "qwen"
+      ],
+      "source": "lab",
+      "published": "2026-12-30T10:43:15+00:00",
+      "title_orig": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "summary_orig": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost ."
+    },
+    {
+      "id": "be20271e5007",
+      "title": "15 megapredicciones del genio de la IA: Anthropic multiplicado por 100, invasión de robots en 2027, explosión de ataques",
+      "summary": "15 megapredicciones de IA: Anthropic crecerá 100×, robots invadirán en 2027 y se dispararán los ciberataques.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR003NFcyc3RKVHMyazB5bEFHRVVrWjQ1WExPMXBNTzBrWXFXeDg0UV9XTExXbW9MMUkyaC1jUUhEVkRwaWk0dEZvZWhvNlROY2c5TjBOcUlyTVdtWjVoTjdzaTA4eVROcEtxWjRfbWtuZEpaVEV6Q0Z0Nk5INS16TkR4OGtSSkxLb0xjMm5jLVVMeEduRHp5RHJIOG5iREFYcVV0MVVzVWtENVNFSEVySy1vSWhyTjhCY3JiU1VtVVZaUWN2Z3BiR0FxanQ5Q0pjRlZFbDBwYmx3X1FjREV1TGQwNXlFcWVVZVE?oc=5",
+      "sourceLabel": "Google News — IA Alemania",
+      "publisher": "Der Aktionär",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-30T09:17:33+00:00",
+      "title_orig": "15 Mega-Prognosen von KI-Genie: Anthropic mit Faktor 100, Robo-Invasion 2027, Explosion der Angriffe",
+      "summary_orig": ""
+    },
+    {
+      "id": "1974534ce2f2",
+      "title": "Vulnerabilidad crítica del agente de IA de ByteDance explotada en ataques",
+      "summary": "Se corrigió la vulnerabilidad crítica en el código fuente de UI‑TARS, pero el parche nunca se publicó en NPM.",
+      "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "sourceLabel": "SecurityWeek",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "doubao"
+      ],
+      "source": "lab",
+      "published": "2026-12-30T08:22:42+00:00",
+      "title_orig": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "summary_orig": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    {
+      "id": "662a73abe3d6",
+      "title": "Según Google, un hacker robó el código de la IA Gemini 4 en una intrusión ocurrida en Navidad",
+      "summary": "Google afirma que un hacker robó el código de la IA Gemini 4 en una intrusión ocurrida durante la Navidad.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
+      "sourceLabel": "Google News — IA global",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "region": "global",
+      "country": "global",
+      "models": [
+        "gemini"
+      ],
+      "source": "news",
+      "published": "2026-12-30T08:15:20+00:00",
+      "title_orig": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "summary_orig": ""
+    },
+    {
+      "id": "caf683e0e799",
+      "title": "Alibaba lanza Qwen-Audio-4, su modelo de voz de nueva generación, que se sitúa a la cabeza mundial en síntesis de voz",
+      "summary": "El 30 de diciembre, Alibaba lanzó la nueva generación de modelo de voz Qwen‑Audio‑4.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520085.html",
+      "sourceLabel": "QbitAI",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "qwen"
+      ],
+      "source": "lab",
+      "published": "2026-12-30T06:06:28+00:00",
+      "title_orig": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "summary_orig": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
+    },
+    {
+      "id": "c96f6474ca35",
+      "title": "Con sus proyectos «Vellum» y «Panamá», Meta y Anthropic están destruyendo libros a gran escala para entrenar sus IA",
+      "summary": "Meta y Anthropic destruyen libros masivamente con los proyectos Vellum y Panamá para entrenar sus IA.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNcXBpN1RLZEc4V1BURVVTemF2Qy1LdUNQMXFZQnZsWXhsbFNnRzhGS0VYVUlPcjZVc1RTMGlnU2R3QkJOQlQzV2tIazEyX0gwX0FtR044SWsxeF9qNk5xQ0gxM2U2eXFGUWtUS3FfZHFuYUFQSExzc0N3RlJKUXNzTzZwUGZWOThaZUZwQkpiU3BDYVRnbUZibnJJS3l0NHZnUGxHYUNTLXh6Wi15a2pXd25sd1lBVGVYcHJpZHN4Y3Z4c2F1bnlZWFUxOXJxSHZCaEtsb0JaeFNOdEZzNVRGbUZWT0lfc2ZSNU9ub1BUZk9VTEV3d0xPaC1KYUNEZTFVV0pLZF9tVUExYzh1M3oyWm9JWEhPdXIwaEZLSVE1OEtLdEJNc0E4?oc=5",
+      "sourceLabel": "Google News — IA Francia",
+      "publisher": "Ouest-France",
+      "region": "west",
+      "country": "france",
+      "models": [
+        "claude"
+      ],
+      "source": "news",
+      "published": "2026-12-30T04:45:10+00:00",
+      "title_orig": "Avec leurs projets « Vellum » et « Panama », Meta et Anthropic détruisent massivement des livres pour entraîner leurs IA",
+      "summary_orig": ""
+    },
+    {
       "id": "248e80a20b90",
       "title": "Google confirma que unos hackers robaron el código del modelo de IA Gemini 4 en un ciberataque navideño",
-      "summary": "Google reveló que un atacante desconocido usó credenciales de un empleado para infiltrarse en un entorno de pruebas en la nube y robar el código de Gemini 4 Hydrogen y Carbon.",
+      "summary": "Google reveló que un atacante desconocido aprovechó una vulnerabilidad de credenciales de un empleado para infiltrarse en un entorno de pruebas en la nube y robar el código Gemini 4 Hydrogen y Carbon.",
       "sourceUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "sourceLabel": "The Hacker News",
       "publisher": "",
@@ -33,7 +290,7 @@
     {
       "id": "c8ea47fc7227",
       "title": "Anthropic elimina el módulo de huella digital oculto de Claude Desktop y desactiva código similar en Android e iOS",
-      "summary": "Anthropic anunció que eliminó un módulo intrusivo de la app Claude Desktop y planea hacerlo también en sus versiones Android e iOS, tras detener una prueba de prevención de fraude en menos del 10 % de sus cuentas.",
+      "summary": "Anthropic anunció que eliminó un módulo intrusivo de la app Claude Desktop y planea hacerlo también en sus versiones Android e iOS, tras cancelar una prueba de prevención de fraude en menos del 10 % de sus cuentas.",
       "sourceUrl": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "sourceLabel": "The Hacker News",
       "publisher": "",
@@ -46,40 +303,6 @@
       "published": "2026-12-29T21:41:45+05:30",
       "title_orig": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "summary_orig": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts."
-    },
-    {
-      "id": "fd399b960c84",
-      "title": "Unos hackers han robado el código fuente de los modelos de IA Gemini",
-      "summary": "Hackers roban el código fuente de los modelos de IA Gemini, según informa Radio Svoboda.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXlvajVncktyWmpnMzVFSDNEZXpRNkNaTk1MZlE5Smt2RFR0WUhsMTdWZ0kyTGJFNm1yX3kwU3lTc1Nhclc2TlJFbzFBYXhTVmt6YU1iRF9rRWVKNldwQTlpemdlYUdXOFFiS0pzOWJmd2hjZTNmbXRRakp3b3F4NVdCRTQwTk9aZkFKOUxmWdIBkgFBVV95cUxQcUFxZDN3WkdLa2UwaHFMR3VlV1NIdGM3UDZwVVFtaVNuRDdPWGJVbl94TFZjN2gzS0liSEJrbHhDN3NNRlhNaGZ2SUdtY2NXek5wYXNqVHVxZFppci1vR1BaeE1nOGVtX3hGZV9qOG9tYXMyNy1vUFVWVWlqMFlfOFJyVHR0NW90clY3cTZqdDNWUQ?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Радио Свобода",
-      "region": "west",
-      "country": "russia",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-29T18:52:09+00:00",
-      "title_orig": "Хакеры похитили исходный код моделей ИИ Gemini",
-      "summary_orig": ""
-    },
-    {
-      "id": "316265e313d8",
-      "title": "Anthropic: La empresa terrible, horrible, mala y pésima",
-      "summary": "Los comentarios de la IA generan polémica al sugerir que los humanos son “obsoletos” en el mercado laboral.",
-      "sourceUrl": "https://osano.ai/words/anthropic-is-evil",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-29T18:35:08+00:00",
-      "title_orig": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "summary_orig": "Comments"
     },
     {
       "id": "b5a4fe0dc482",
@@ -99,76 +322,8 @@
       "summary_orig": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
     },
     {
-      "id": "3221a224b2fe",
-      "title": "«¡Es un sueño de niño!»: un año después de su creación, esta IA menos voraz en cuanto a consumo energético y soberana convivirá con Mistral, Amazon y Google.",
-      "summary": "Un año después, la IA de bajo consumo y soberana convivirá con Mistral, Amazon y Google, cumpliendo el sueño de su creador.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZW9MRkRlOTBTNkdMZV9ZNXNkeTJVbUN4NHgxUzU3c3lUNkVsdUw4YXoycDVzX1NGeDZiRTB0Smh5ejRIcDRHbkpiSTNlOFdtNHdFNU5rdmJBRHlLb0RQTzNla0ZNOU5oNktvbE9jQ2lBY2JlMjBKM19RYUllVmpSTG1CWHNoak01YW8xNjgyTHhuZGFLY1RVdXhNb2Jid0g0dlhScFlsUVRHaTVKSF9MOHd2T1RySEJjYW8zWlExWHhWYWNlU0lpZ1l4b3VXMEZiSFo3MlVENl9ycENJTWoySUh1R0dqNnYzTjFvaXYwZzNIcThoQkI2Qk5LZUZuSXE5MXZVRUFiZERkT21fOWpReVRvOFRzSkpxUVAwS2dpQ2huUmNZQmlSaDZNWGxIQnR5NG9saU00eTh1Y1dmb0tRYndmbFU?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Ouest-France",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "news",
-      "published": "2026-12-29T17:10:05+00:00",
-      "title_orig": "« C’est un rêve de gosse ! » : un an après sa création, cette IA moins énergivore et souveraine va côtoyer Mistral, Amazon et Google",
-      "summary_orig": ""
-    },
-    {
-      "id": "71092e053bf3",
-      "title": "Google sufre un ciberataque: roban el código de dos de sus IA Gemini",
-      "summary": "Google sufrió un ciberataque que robó el código de dos de sus IA Gemini.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFRKejNrcUZYVDlYbFA5OGJQazh6aW56WEgwV3BBVkFIM3FXSkhzanVuRXZIOXdaUlQxQzJoQkswUHpoWTM1Qm95NFJ0VTVVVml0SGZydkREb0NZRzN2RlFYbDFlX1hjNDB5VWlJanM1d3NuamdsSUxYTkh4dy1NSTFBMDVDendaZy1DaWNrVDZJYmFBc1c0YjB3dmUyVWZwSzVyT0Myaw?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Cyberattaque.org",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-29T16:59:12+00:00",
-      "title_orig": "Google frappé par une cyberattaque : du code de deux de ses IA Gemini dérobé",
-      "summary_orig": ""
-    },
-    {
-      "id": "416b7ddfefab",
-      "title": "Marlin-4B, modelo de 2,6 GB que supera a Mistral 24B y Gemma 12B a 115 T/s",
-      "summary": "Los comentarios de la IA revelan que los usuarios están preocupados por la privacidad y la precisión de los datos.",
-      "sourceUrl": "https://github.com/simeronAI/marlin",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "social",
-      "published": "2026-12-29T15:45:09+00:00",
-      "title_orig": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary_orig": "Comments"
-    },
-    {
-      "id": "267d9a2dafc2",
-      "title": "Empiezo a pensar que necesito un abogado presente cuando hable con Claude.",
-      "summary": "Los comentarios de la noticia destacan que la IA está transformando industrias, pero también generan preocupación por la ética y la seguridad.",
-      "sourceUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "sourceLabel": "Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-29T14:26:54+00:00",
-      "title_orig": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "summary_orig": "Comments"
-    },
-    {
       "id": "26f6f61eeabc",
-      "title": "Los hackers explotan una vulnerabilidad crítica de ejecución remota de código (RCE) en el agente de IA de ByteDance",
+      "title": "Los hackers explotan una vulnerabilidad crítica de ejecución remota de código en el agente de IA de ByteDance",
       "summary": "Una vulnerabilidad crítica (CVE‑2026‑81735) en UI‑TARS, el proyecto de agente IA de código abierto de ByteDance, está siendo explotada para ejecutar comandos sin autenticación.",
       "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "sourceLabel": "BleepingComputer",
@@ -184,62 +339,11 @@
       "summary_orig": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
     },
     {
-      "id": "8fd5798381f4",
-      "title": "El proyecto de IA Mistral ha pedido a los usuarios que cambien sus credenciales tras una filtración",
-      "summary": "Mistral solicita a sus usuarios cambiar contraseñas tras una filtración de datos.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yMVhrR2RQc1pTSlNRZG1LWjNreDdlN0N6dE0zNGxzdTZacnJyOW1GYkpnTGY5LXRQSHA4YnhKaS1pSE5ZazdTcDBIb0oxUdIBWEFVX3lxTE1oeXdMZGlYTlZ0MTBiYU1uMmlCZC0tT0p2SlFsZmJ6ZDRWRktVdHJHQzgtTm5ENmtaVzJnU3ZOTWQ4WDRLUmxXWlBxNDJIZnFkZ3RmTHRMTEs?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Хабр",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "news",
-      "published": "2026-12-29T13:47:48+00:00",
-      "title_orig": "ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки",
-      "summary_orig": ""
-    },
-    {
-      "id": "10b019e7896d",
-      "title": "Los hackers explotan la vulnerabilidad CVSS 10.0 de ByteDance UI-TARS, que sigue sin parchearse en 3 paquetes de npm",
-      "summary": "Una vulnerabilidad crítica (CVE‑2026‑81735, CVSS 10.0) sin autenticación en ByteDance UI‑TARS permite ejecutar comandos arbitrarios y ya está siendo explotada.",
-      "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "doubao"
-      ],
-      "source": "social",
-      "published": "2026-12-29T13:20:25+05:30",
-      "title_orig": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary_orig": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,"
-    },
-    {
-      "id": "3cefd144deb0",
-      "title": "Google confirma que unos hackers robaron el código del modelo de IA Gemini 4 en una filtración",
-      "summary": "Google informó que un atacante vulneró un entorno de pruebas en la nube y robó código de dos modelos de IA Gemini.",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "sourceLabel": "BleepingComputer",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-29T10:00:16-05:00",
-      "title_orig": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary_orig": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
-    },
-    {
-      "id": "aa26a47e86b0",
-      "title": "Recopilador de datos oculto de Claude Code utilizado en menos del 10 % de los usuarios",
-      "summary": "Anthropic confirmó que eliminó el mecanismo de huellas digitales en Claude Desktop y borrará todos los datos recopilados durante la prueba.",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "sourceLabel": "BleepingComputer",
+      "id": "258ec3f9d377",
+      "title": "¡La empresa A no tiene escrúpulos! Después de usar gratis las herramientas de código abierto, bloquean al autor. El autor de AlphaFold2 también cuestiona si Claude filtrará información.",
+      "summary": "Cambió a DeepSeek durante la noche.",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520049.html",
+      "sourceLabel": "QbitAI",
       "publisher": "",
       "region": "global",
       "country": "global",
@@ -247,111 +351,9 @@
         "claude"
       ],
       "source": "lab",
-      "published": "2026-12-29T09:43:10-05:00",
-      "title_orig": "Hidden Claude Code data collector used on less than 10% of users",
-      "summary_orig": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
-    },
-    {
-      "id": "739ad02d4903",
-      "title": "Desarrolla aplicaciones directamente en el iPhone: la nueva función de OpenAI elimina la necesidad de un Mac",
-      "summary": "OpenAI ha vuelto a reducir la barrera de entrada para programar.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/520014.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-29T04:56:02+00:00",
-      "title_orig": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "summary_orig": "OpenAI又把编程门槛打下来了！"
-    },
-    {
-      "id": "d5b41dcab224",
-      "title": "Google DeepMind añade medidas de protección criptoanalíticas a Gemini Carbon y Neon",
-      "summary": "Google DeepMind añade salvaguardas de criptoanálisis a Gemini Carbon y Neon para impedir romper criptografía, permitiendo solo revisiones de seguridad y estudios académicos.",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-      "sourceLabel": "MarkTechPost",
-      "publisher": "",
-      "region": "west",
-      "country": "uk",
-      "models": [
-        "gemini"
-      ],
-      "source": "lab",
-      "published": "2026-12-29T03:48:13+00:00",
-      "title_orig": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "summary_orig": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost ."
-    },
-    {
-      "id": "1cccb1e64b28",
-      "title": "¡El autor de «El talento enterrado ayer» de DeepSeek se niega a dormir! Este año han llegado muchas tarjetas de Huawei. Parece que estamos en la edad de oro de la humanidad.",
-      "summary": "Un día para el agente equivale a un año en la Tierra.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519988.html",
-      "sourceLabel": "QbitAI",
-      "publisher": "",
-      "region": "china",
-      "country": "china",
-      "models": [
-        "deepseek"
-      ],
-      "source": "lab",
-      "published": "2026-12-29T02:51:21+00:00",
-      "title_orig": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "summary_orig": "“Agent一天，地上一年”"
-    },
-    {
-      "id": "c7432ebaf234",
-      "title": "Cuando OpenAI publique su hoja de ruta: 5 lecciones para los fundadores de empresas de IA en 2027",
-      "summary": "OpenAI y Anthropic se expanden, y un VC y dos ejecutivos tech ofrecen cinco lecciones para que fundadores de IA compitan y triunfen en 2027.",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "sourceLabel": "TechCrunch AI",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "gpt"
-      ],
-      "source": "lab",
-      "published": "2026-12-28T20:33:01+00:00",
-      "title_orig": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary_orig": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-    },
-    {
-      "id": "1ebbb40dc603",
-      "title": "Mistral AI informa de una vulneración de la seguridad que afecta a los usuarios de Vibe",
-      "summary": "Un intruso accedió a sandbox de Vibe a principios de noviembre, pudiendo exponer código fuente, archivos e historiales de sesión de clientes.",
-      "sourceUrl": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "sourceLabel": "SecurityWeek",
-      "publisher": "",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "lab",
-      "published": "2026-12-28T12:15:22+00:00",
-      "title_orig": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "summary_orig": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek ."
-    },
-    {
-      "id": "8cc8038d71f4",
-      "title": "IA: Víctima de un ciberataque, la empresa emergente francesa Mistral asegura haber controlado el incidente",
-      "summary": "Mistral, la startup francesa de IA, sufrió un ciberataque pero ya ha contenido el incidente.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSG5YUjdZMldFcV9yMC1GdWdJMzlYMXpNcDJULUpydEowTHo5d0RkSng3bzNSRDRkMk1lci13REhzUXJwb0h6ZDl6U2JqSzVmWDRiOWdVMkRaVUo0cDlHREJnamhZbHNJS3BwNHJCTEpic1F2M1RRNkN1b1ZWa1prMTJyaF9MVFNGdnBDWWVHeW1YU2owTDNKd2pyX2puRzU2UmF2WkdYSENNdUJPaUt3a0lVMHpmOFVxQ3RZcmZWLUhYbG01LUgyNDZPQjFleUxzbUR2YU1NLUl5VlVNbmx2MV82Z19UQVk0UDVRWnlKM3U1b3ZhSk56Q0F3?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "La Tribune",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "mistral"
-      ],
-      "source": "news",
-      "published": "2026-12-28T10:51:53+00:00",
-      "title_orig": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
-      "summary_orig": ""
+      "published": "2026-12-29T09:20:50+00:00",
+      "title_orig": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "summary_orig": "连夜换上DeepSeek"
     }
   ]
 }
