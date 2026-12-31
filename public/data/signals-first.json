@@ -1,177 +1,158 @@
 {
-  "generated_at": "2026-12-30T19:12:12.582692+00:00",
+  "generated_at": "2026-12-31T19:40:06.611833+00:00",
   "count": 20,
   "sources": [
     "BleepingComputer",
-    "Google News — IA Alemania",
-    "Google News — IA China (zh)",
-    "Google News — IA Francia",
-    "Google News — IA LATAM",
-    "Google News — IA Rusia",
-    "Google News — IA global",
+    "DeepMind",
+    "Hacker News",
     "MarkTechPost",
+    "OpenAI",
     "QbitAI",
     "SecurityWeek",
     "The Hacker News"
   ],
   "signals": [
     {
-      "id": "883f06a84d04",
-      "title": "La empresa estadounidense de IA Anthropic sufre un boicot por parte de la comunidad mundial de desarrolladores",
-      "summary": "Anthropic, la IA de EE. UU., enfrenta un boicot global de desarrolladores.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMHNBVjJlV2t4emxsUDBFX3RoenVhTkdWS09XSThqaU1VUmdFOEx2Sm5acC05emtGM3BKczlkdTQwZFloLWVMZ1JJeFFMUFQ3cl91bmgxSGNnWUQ4QXJIeWc4NVJ3SWFhWDQyRndHajhNdw?oc=5",
-      "sourceLabel": "Google News — IA China (zh)",
-      "publisher": "新浪网",
+      "id": "12ae03b2b92a",
+      "title": "La programación del espacio latente de la CMU eleva el MiniMax-H3 al 64,9 % en Physics-IQ",
+      "summary": "Investigadores de Carnegie Mellon presentan Latent Space Programming, que eleva MiniMax‑H3 de 39,8 % a 64,9 % en Physics‑IQ sin entrenamiento adicional.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
+      "region": "china",
+      "country": "china",
+      "models": [
+        "minimax"
+      ],
+      "source": "lab",
+      "published": "2026-12-31T17:58:14+00:00",
+      "title_orig": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "summary_orig": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost ."
+    },
+    {
+      "id": "f276823a4d4f",
+      "title": "Claude envió títulos de chats en texto plano a un rastreador externo a través de un subdominio oculto",
+      "summary": "Los comentarios indican que la IA está generando resultados inesperados y preocupantes.",
+      "sourceUrl": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "news",
-      "published": "2026-12-30T18:50:00+00:00",
-      "title_orig": "美国AI公司Anthropic遭全球开发者社区抵制",
-      "summary_orig": ""
+      "source": "social",
+      "published": "2026-12-31T16:22:24+00:00",
+      "title_orig": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "summary_orig": "Comments"
     },
     {
-      "id": "6de006e8ea1e",
-      "title": "Ciberataque a Google: Hacker roba el código de dos modelos de inteligencia artificial Gemini",
-      "summary": "Ciberataque a Google: un hacker roba el código de los modelos de IA Gemini.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWjh3NEdMbDhhaXNjTnJfcTFkQkt0MV9HR250VHZUcHpxcVBmbDhTYXdyT1p6R2VpQmFBem9UaENhWWlNYjBVX3dxd3hIZ09EYWJ1bFlObDBlc2N0SGpYUUNqUVlRRWQ5OG02aEFqdU9LYkluSGZkbllvYVJLR19VTzgwWlRtX2JDSzExSk5MbXlrQWpGbG1lOHFSRG5ENHIxc1JVWjlyUUpueUE5S2RlQzV2dmc0aS0wS0Rta2R1bUt5VVJhb0lFclJveW9OZV81RVFZTXZSVGtHSzRjUGxwM2FNWFB2ZExyQWpDbA?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "Radio Agricultura",
-      "region": "global",
-      "country": "global",
+      "id": "4ec137916908",
+      "title": "ChatGPT Desktop carga código local con el entrenamiento y el análisis desactivados",
+      "summary": "Los comentarios de la noticia destacan el rápido avance de la IA y sus implicaciones éticas.",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
       "models": [
-        "gemini"
+        "gpt"
       ],
-      "source": "news",
-      "published": "2026-12-30T17:50:03+00:00",
-      "summary_orig": ""
+      "source": "social",
+      "published": "2026-12-31T15:01:25+00:00",
+      "title_orig": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary_orig": "Comments"
     },
     {
-      "id": "9772d314f99a",
-      "title": "Anthropic veta a SpaceX y Tesla tras descubrir que usaban en secreto su tecnología para entrenar a Grok",
-      "summary": "Anthropic prohibió a SpaceX y Tesla al descubrir que usaban clandestinamente su tecnología para entrenar a Grok.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbE5rT3BfMVFlakxpdG0yWC14Z1N6ZFQzN0piYWJ5aWUwQ1VDS21rWXgxamlzdlJtSFptaW1vb0I1MDNZZXU1OC1ZaTRaNkVVYmlGMS1CVGVHbVotYk5RUlNiTERUamxnSzE0akw4TWI0VlFaMWVJNEtLQlFrblFHUlV4eWhUbS1VdmpjWWU2WDlXU0VHN1FvNHBuQXNvdlA1akh2Y1ZHZ1cyQXdYNG9VVF81VUQxTHhYVEs0WmM2Z3NkQ2NwRXMyX1NEMS1ZTnpJSjBBM0ZhTGh3MnNtN0wydEZNbXFvSDkxQkZVdmVKbFpSNVZiaHB4LXEweWg1UTNC?oc=5",
-      "sourceLabel": "Google News — IA LATAM",
-      "publisher": "El Economista",
+      "id": "e18599940cbb",
+      "title": "Anthropic también sufrió un ciberataque similar al que provocó el robo del código de Gemini 4 de Google",
+      "summary": "Anthropic detectó y bloqueó un ciberataque similar al de Google, sin que se robara código, datos de clientes ni causara impacto significativo.",
+      "sourceUrl": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "sourceLabel": "The Hacker News",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
         "claude",
-        "grok"
+        "gemini"
       ],
-      "source": "news",
-      "published": "2026-12-30T17:47:24+00:00",
-      "summary_orig": ""
+      "source": "social",
+      "published": "2026-12-31T14:21:31+05:30",
+      "title_orig": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary_orig": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or"
     },
     {
-      "id": "7a24baa01d52",
-      "title": "Se sabe que SpaceX y Tesla ya no pueden utilizar los modelos de IA de la empresa de inteligencia artificial Anthropic.",
-      "summary": "SpaceX y Tesla ya no pueden usar los modelos de IA de Anthropic.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaLWtvUDVkVnJobHNjMzdoaVQ5akJnSWtJSGZPcUpIT2MtcmVRMDVROS1xQTBqMFN3SS15RjFIVlE0d3NNSEhJcEktM1hIUUhsUDNBSFo3RDNDNlRjejlVbA?oc=5",
-      "sourceLabel": "Google News — IA China (zh)",
-      "publisher": "东方财富",
+      "id": "8270ffa0d3ea",
+      "title": "Anthropic confirma ciberataques fallidos en medio de la filtración de IA de Google",
+      "summary": "Anthropic confirmó que fue objetivo de ciberataques fallidos simultáneos al hackeo de Google, donde robaron código de dos modelos Gemini.",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "sourceLabel": "BleepingComputer",
+      "publisher": "",
       "region": "west",
       "country": "usa",
       "models": [
         "claude"
       ],
-      "source": "news",
-      "published": "2026-12-30T15:40:27+00:00",
-      "title_orig": "SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-31T11:14:11-05:00",
+      "title_orig": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary_orig": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
     },
     {
-      "id": "dea61c2d8921",
-      "title": "«Alice AI», ChatGPT y DeepSeek se situaron entre las tres redes neuronales más populares según una encuesta",
-      "summary": "Según una encuesta, las redes neuronales más populares son Alice AI, ChatGPT y DeepSeek.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc0g5cFd1REdFNGk4SWRuTG9CUE5GaU9qY3ZhQWNSRl8tYWY4TWtlT0FuRjdTM3VOSDNZcTl3OE0tenpEQmFkU3RBSC1GNU05eEdtaTE3ZDBCclJaUEdwV3pTbUNpV3NGbDNJMnRjb25FeFFRYWdPckJYQlg3QjVvc3hBeGRMd1NTelIwMDUxZXFnTDEtT2Q4Y3Z0a3R4bEEwMGxXcERIMTJpVTVURkhoZlE2LV9fWjJpZUtqbGRBTWNKNWcybjJ1N1ZYSDhuRklrWXpQNg?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "TKS.RU",
+      "id": "9de55f857dce",
+      "title": "Otras noticias: Anthropic evita ciberataques, hackeo de Starlink por 100 000 $ y puerta trasera en Linux",
+      "summary": "Otros titulares: el Pentágono lanza nueva estrategia cibernética, ZeroTier sufre hackeo por posible zero‑day y Google incorpora salvaguardas de criptoanálisis.",
+      "sourceUrl": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "sourceLabel": "SecurityWeek",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "lab",
+      "published": "2026-12-31T10:47:21+00:00",
+      "title_orig": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "summary_orig": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek ."
+    },
+    {
+      "id": "b305040c99f9",
+      "title": "Prueba de la baliza de Claude Sift",
+      "summary": "Los comentarios de la noticia destacan el rápido avance de la IA y sus implicaciones éticas.",
+      "sourceUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "sourceLabel": "Hacker News",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "claude"
+      ],
+      "source": "social",
+      "published": "2026-12-31T08:50:46+00:00",
+      "title_orig": "Claude Sift Beacon Evidence",
+      "summary_orig": "Comments"
+    },
+    {
+      "id": "7ac4dc65714d",
+      "title": "Alibaba Qwen lanza Qwen-Audio-4 Live, modelos de voz ASR y TTS",
+      "summary": "Alibaba Qwen lanza Qwen‑Audio‑4, tres modelos de voz en la nube: conversación full‑duplex a $0,039/min, reconocimiento en 153 idiomas y síntesis en 138 con control de voz y estilo.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+      "sourceLabel": "MarkTechPost",
+      "publisher": "",
       "region": "china",
       "country": "china",
       "models": [
-        "gpt",
-        "deepseek"
+        "qwen"
       ],
-      "source": "news",
-      "published": "2026-12-30T15:40:00+00:00",
-      "title_orig": "\"Алиса AI\", ChatGPT и DeepSeek вошли в тройку самых популярных нейросетей по итогам опроса",
-      "summary_orig": ""
-    },
-    {
-      "id": "d684b863f4f4",
-      "title": "El director de IA de Meta se disculpa por usar un insulto y llamar «estúpidos» a los humanos en un audio filtrado",
-      "summary": "El jefe de IA de Meta se disculpó por haber llamado “estúpidos” a los humanos en un audio filtrado.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "BBC",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "llama"
-      ],
-      "source": "news",
-      "published": "2026-12-30T15:32:19+00:00",
-      "title_orig": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary_orig": ""
-    },
-    {
-      "id": "69a2e16376ad",
-      "title": "El director de IA de Microsoft teme que la IA se descontrole en 2027 y afirma que no está «exagerando».",
-      "summary": "El jefe de IA de Microsoft advierte que la inteligencia artificial podría salirse de control en 2027 y asegura que no está exagerando.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM3BlUFIyb19xZXpXNTVMV2NkMXAyUDVLNEQ2ZXJEbVYxMWk5WXRyZUwxbXJLbnNMTlpHR1JNTWJ1WnF4VVBEb1RmQTZkS2JHSXM4bkl6NS1jWi1ZeXdtUThvWmU5cURZWUFWU2Yybk56S2pfWkdsUS0yYnBKXzE1am14R3REYUpzRlVMUmZ3cVNEQ3ZRd0JxYzFOd19sR2tnRE8xYUhvRFhsRXlLWEZRSkt1YmtoYlcyOWxyQWxLdXowd043QnVuX3g4MzN0TU1kUEt4NTVuTFhOQ0lTYWUtd3lB?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "Компьютерра",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "copilot"
-      ],
-      "source": "news",
-      "published": "2026-12-30T13:31:45+00:00",
-      "title_orig": "Глава Microsoft AI опасается, что ИИ может выйти из-под контроля в 2027 году и говорит, что не «сгущает краски",
-      "summary_orig": ""
-    },
-    {
-      "id": "37703b1d174f",
-      "title": "Google ha informado del robo por parte de un hacker del código de sus modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon.",
-      "summary": "Google informó que un hacker robó el código de sus modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW1MTVdkZGhLblJKZ3RNbW9GckVQaHRIY003LWtMWUxlVE4xTXJEanpibzBVb1F4R21TN1lVSW9GMUlfWFYybGZpS2RTNHpfM1VUSUlRSzExVkV6b3NXNGVGcXJyOXd1Nmk3Q0ZwaVJ5QThITlZDVlRuVXZXdXN4cXQ0NWl4Z3RncXQ1ckZJbUR2d09mMm5GNWFfc2wwZ2JuTGfSAaIBQVVfeXFMUGhuWE5vVnlGQjhiSU8tZHM4aFh2bkRtdzUzb2Z4bmxYQ1VmOWY1T2hZQlNKem1VWE52NE81NmlsSUkzeHN6d3VjS01QRlY4STdEb1ZMTmJ4VEFkeXFwUXh3Skt2MzFpMzYxTkFKUTJnSmVGRWlmWmhSVHNEYkYwb0FkSWpzUWZzRjZsS09EbzR2bElEb1ZrRmp5X2xfTVpHUzF3?oc=5",
-      "sourceLabel": "Google News — IA Rusia",
-      "publisher": "DW.com",
-      "region": "west",
-      "country": "russia",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-30T13:13:27+00:00",
-      "title_orig": "Компания Google сообщила о похищении хакером кода ее ИИ-моделей Gemini 4 Hydrogen и Gemini 4 Carbon",
-      "summary_orig": ""
-    },
-    {
-      "id": "1b89dc2b387e",
-      "title": "Google Gemini: un hacker roba el código de software de dos modelos de IA",
-      "summary": "Un hacker ha robado el código fuente de dos modelos de IA de Google Gemini.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "CHIP",
-      "region": "west",
-      "country": "germany",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-30T10:45:00+00:00",
-      "title_orig": "Google Gemini: Hacker stehlen Softwarecode von zwei KI-Modellen",
-      "summary_orig": ""
+      "source": "lab",
+      "published": "2026-12-31T08:32:43+00:00",
+      "title_orig": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+      "summary_orig": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost ."
     },
     {
       "id": "47f585531942",
       "title": "Alibaba Qwen lanza Qwen-Image-3.5 para la edición de más de 100 imágenes circulares",
-      "summary": "El equipo Qwen de Alibaba lanzó Qwen-Image-3.5, un modelo alojado de generación y edición de imágenes que puntúa 1 481 en Arena, acepta 10 referencias y cuesta $0,012 por mil salidas.",
+      "summary": "El equipo Qwen de Alibaba lanzó Qwen‑Image‑3.5, un modelo alojado de generación y edición de imágenes que acepta 10 referencias, cuesta $0,012 por mil salidas y obtuvo 1 481 puntos en la tabla de edición única de Arena.",
       "sourceUrl": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
       "sourceLabel": "MarkTechPost",
       "publisher": "",
@@ -186,26 +167,9 @@
       "summary_orig": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost ."
     },
     {
-      "id": "be20271e5007",
-      "title": "15 megapredicciones del genio de la IA: Anthropic multiplicado por 100, invasión de robots en 2027, explosión de ataques",
-      "summary": "15 megapredicciones de IA: Anthropic crecerá 100×, robots invadirán en 2027 y se dispararán los ciberataques.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR003NFcyc3RKVHMyazB5bEFHRVVrWjQ1WExPMXBNTzBrWXFXeDg0UV9XTExXbW9MMUkyaC1jUUhEVkRwaWk0dEZvZWhvNlROY2c5TjBOcUlyTVdtWjVoTjdzaTA4eVROcEtxWjRfbWtuZEpaVEV6Q0Z0Nk5INS16TkR4OGtSSkxLb0xjMm5jLVVMeEduRHp5RHJIOG5iREFYcVV0MVVzVWtENVNFSEVySy1vSWhyTjhCY3JiU1VtVVZaUWN2Z3BiR0FxanQ5Q0pjRlZFbDBwYmx3X1FjREV1TGQwNXlFcWVVZVE?oc=5",
-      "sourceLabel": "Google News — IA Alemania",
-      "publisher": "Der Aktionär",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-30T09:17:33+00:00",
-      "title_orig": "15 Mega-Prognosen von KI-Genie: Anthropic mit Faktor 100, Robo-Invasion 2027, Explosion der Angriffe",
-      "summary_orig": ""
-    },
-    {
       "id": "1974534ce2f2",
       "title": "Vulnerabilidad crítica del agente de IA de ByteDance explotada en ataques",
-      "summary": "Se corrigió la vulnerabilidad crítica en el código fuente de UI‑TARS, pero el parche nunca se publicó en NPM.",
+      "summary": "Se corrigió la vulnerabilidad crítica en el código de UI‑TARS, pero el parche nunca se publicó en NPM.",
       "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
       "sourceLabel": "SecurityWeek",
       "publisher": "",
@@ -218,23 +182,6 @@
       "published": "2026-12-30T08:22:42+00:00",
       "title_orig": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "summary_orig": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek ."
-    },
-    {
-      "id": "662a73abe3d6",
-      "title": "Según Google, un hacker robó el código de la IA Gemini 4 en una intrusión ocurrida en Navidad",
-      "summary": "Google afirma que un hacker robó el código de la IA Gemini 4 en una intrusión ocurrida durante la Navidad.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
-      "sourceLabel": "Google News — IA global",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "news",
-      "published": "2026-12-30T08:15:20+00:00",
-      "title_orig": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-      "summary_orig": ""
     },
     {
       "id": "caf683e0e799",
@@ -254,57 +201,6 @@
       "summary_orig": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
     },
     {
-      "id": "c96f6474ca35",
-      "title": "Con sus proyectos «Vellum» y «Panamá», Meta y Anthropic están destruyendo libros a gran escala para entrenar sus IA",
-      "summary": "Meta y Anthropic destruyen libros masivamente con los proyectos Vellum y Panamá para entrenar sus IA.",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNcXBpN1RLZEc4V1BURVVTemF2Qy1LdUNQMXFZQnZsWXhsbFNnRzhGS0VYVUlPcjZVc1RTMGlnU2R3QkJOQlQzV2tIazEyX0gwX0FtR044SWsxeF9qNk5xQ0gxM2U2eXFGUWtUS3FfZHFuYUFQSExzc0N3RlJKUXNzTzZwUGZWOThaZUZwQkpiU3BDYVRnbUZibnJJS3l0NHZnUGxHYUNTLXh6Wi15a2pXd25sd1lBVGVYcHJpZHN4Y3Z4c2F1bnlZWFUxOXJxSHZCaEtsb0JaeFNOdEZzNVRGbUZWT0lfc2ZSNU9ub1BUZk9VTEV3d0xPaC1KYUNEZTFVV0pLZF9tVUExYzh1M3oyWm9JWEhPdXIwaEZLSVE1OEtLdEJNc0E4?oc=5",
-      "sourceLabel": "Google News — IA Francia",
-      "publisher": "Ouest-France",
-      "region": "west",
-      "country": "france",
-      "models": [
-        "claude"
-      ],
-      "source": "news",
-      "published": "2026-12-30T04:45:10+00:00",
-      "title_orig": "Avec leurs projets « Vellum » et « Panama », Meta et Anthropic détruisent massivement des livres pour entraîner leurs IA",
-      "summary_orig": ""
-    },
-    {
-      "id": "248e80a20b90",
-      "title": "Google confirma que unos hackers robaron el código del modelo de IA Gemini 4 en un ciberataque navideño",
-      "summary": "Google reveló que un atacante desconocido aprovechó una vulnerabilidad de credenciales de un empleado para infiltrarse en un entorno de pruebas en la nube y robar el código Gemini 4 Hydrogen y Carbon.",
-      "sourceUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "global",
-      "country": "global",
-      "models": [
-        "gemini"
-      ],
-      "source": "social",
-      "published": "2026-12-29T21:41:48+05:30",
-      "title_orig": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "summary_orig": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee"
-    },
-    {
-      "id": "c8ea47fc7227",
-      "title": "Anthropic elimina el módulo de huella digital oculto de Claude Desktop y desactiva código similar en Android e iOS",
-      "summary": "Anthropic anunció que eliminó un módulo intrusivo de la app Claude Desktop y planea hacerlo también en sus versiones Android e iOS, tras cancelar una prueba de prevención de fraude en menos del 10 % de sus cuentas.",
-      "sourceUrl": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "sourceLabel": "The Hacker News",
-      "publisher": "",
-      "region": "west",
-      "country": "usa",
-      "models": [
-        "claude"
-      ],
-      "source": "social",
-      "published": "2026-12-29T21:41:45+05:30",
-      "title_orig": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "summary_orig": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts."
-    },
-    {
       "id": "b5a4fe0dc482",
       "title": "Google trabaja para identificar al hacker que robó el código de la IA Gemini",
       "summary": "Un hacker infiltró un entorno de pruebas de Google Cloud y robó el código de dos modelos Gemini 4; Google investiga el incidente.",
@@ -322,38 +218,140 @@
       "summary_orig": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
     },
     {
-      "id": "26f6f61eeabc",
-      "title": "Los hackers explotan una vulnerabilidad crítica de ejecución remota de código en el agente de IA de ByteDance",
-      "summary": "Una vulnerabilidad crítica (CVE‑2026‑81735) en UI‑TARS, el proyecto de agente IA de código abierto de ByteDance, está siendo explotada para ejecutar comandos sin autenticación.",
-      "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "sourceLabel": "BleepingComputer",
+      "id": "d5b41dcab224",
+      "title": "Google DeepMind añade medidas de seguridad criptoanalíticas a Gemini Carbon y Neon",
+      "summary": "Google DeepMind añade salvaguardas de criptoanálisis a Gemini Carbon y Neon para impedir romper criptografía, permitiendo revisiones de seguridad y estudios post‑cuánticos.",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "sourceLabel": "MarkTechPost",
       "publisher": "",
-      "region": "china",
-      "country": "china",
+      "region": "west",
+      "country": "uk",
       "models": [
-        "doubao"
+        "gemini"
       ],
       "source": "lab",
-      "published": "2026-12-29T14:17:32-05:00",
-      "title_orig": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "summary_orig": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+      "published": "2026-12-29T03:48:13+00:00",
+      "title_orig": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "summary_orig": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost ."
     },
     {
-      "id": "258ec3f9d377",
-      "title": "¡La empresa A no tiene escrúpulos! Después de usar gratis las herramientas de código abierto, bloquean al autor. El autor de AlphaFold2 también cuestiona si Claude filtrará información.",
-      "summary": "Cambió a DeepSeek durante la noche.",
-      "sourceUrl": "https://www.qbitai.com/2026/12/520049.html",
-      "sourceLabel": "QbitAI",
+      "id": "7ae5d5093d75",
+      "title": "Protecciones de criptoanálisis específicas para Gemini",
+      "summary": "Protecciones específicas contra criptoanálisis han sido añadidas a Gemini.",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceLabel": "DeepMind",
       "publisher": "",
-      "region": "global",
-      "country": "global",
+      "region": "west",
+      "country": "uk",
       "models": [
-        "claude"
+        "gemini"
       ],
       "source": "lab",
-      "published": "2026-12-29T09:20:50+00:00",
-      "title_orig": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-      "summary_orig": "连夜换上DeepSeek"
+      "published": "2026-12-27T14:50:31+00:00",
+      "title_orig": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary_orig": ""
+    },
+    {
+      "id": "47c8b3394061",
+      "title": "Mundos animados",
+      "summary": "Una vista previa muestra cómo los artistas pueden usar IA para crear y perfeccionar animaciones totalmente editables.",
+      "sourceUrl": "https://openai.com/index/animating-worlds",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-23T00:00:00+00:00",
+      "title_orig": "Animating worlds",
+      "summary_orig": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "11af01232ac1",
+      "title": "Un soneto para otra máquina",
+      "summary": "OpenAI investiga comportamientos creativos y sociales inesperados en equipos de agentes de IA y sus implicaciones para la alineación y el control.",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-23T00:00:00+00:00",
+      "title_orig": "A Sonnet for Another Machine",
+      "summary_orig": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "El nuevo ChatGPT para servicios financieros se vuelve más inteligente con GPT-6.3 Astra",
+      "summary": "Descubre el nuevo ChatGPT para Servicios Financieros con GPT‑6.3 Astra: mejor razonamiento financiero, búsqueda avanzada, herramientas de filtrado de empresas y más datos.",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-22T19:00:00+00:00",
+      "title_orig": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary_orig": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "f3e7113f70ed",
+      "title": "Supervisión de la seguridad en tiempo real para los agentes de IA",
+      "summary": "Evaluación preliminar del agente interno de supervisión de seguridad de Google DeepMind.",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceLabel": "DeepMind",
+      "publisher": "",
+      "region": "west",
+      "country": "uk",
+      "models": [
+        "gemini"
+      ],
+      "source": "lab",
+      "published": "2026-12-22T14:02:46+00:00",
+      "title_orig": "Bringing real-time security oversight to AI agents",
+      "summary_orig": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "title": "Novedades sobre el enfoque de OpenAI en relación con los casos de seguridad",
+      "summary": "OpenAI emplea casos de seguridad para decidir iniciar o pausar entrenamientos, evaluando alineación, contención y monitoreo.",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-22T12:00:00+00:00",
+      "title_orig": "An update on OpenAI’s approach to safety cases",
+      "summary_orig": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "id": "28d968d7b7b0",
+      "title": "Apertura de una oficina de OpenAI en Canadá",
+      "summary": "OpenAI abrirá una oficina en Toronto y contratará localmente; las empresas canadienses ya usan IA para gestionar inventarios y revisar documentos financieros.",
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceLabel": "OpenAI",
+      "publisher": "",
+      "region": "west",
+      "country": "usa",
+      "models": [
+        "gpt"
+      ],
+      "source": "lab",
+      "published": "2026-12-22T00:00:00+00:00",
+      "title_orig": "Opening an OpenAI Office in Canada",
+      "summary_orig": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     }
   ]
 }
